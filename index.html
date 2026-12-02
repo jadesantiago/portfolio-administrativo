@@ -48,12 +48,6 @@ main { width: min(100% - 32px, 1180px); margin: 0 auto; }
 .texto p { margin: 0; max-width: 46ch; font-size: 17px; }
 .dest { color: var(--acc); }
 .org { white-space: nowrap; }
-.destaque { position: relative; width: min(100%, 480px); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(44, 59, 77, .22); text-align: left; display: block; text-decoration: none !important; }
-.destaque img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .4s; }
-.destaque:hover img { transform: scale(1.03); }
-.destaque::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 35%, rgba(15, 23, 32, .88)); }
-.destaque .selo { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 1; background: #fff; color: var(--ink); font-size: 13px; border-radius: 999px; padding: 2px 12px; line-height: 1.8; box-shadow: 0 2px 8px rgba(0,0,0,.15); white-space: nowrap; }
-.destaque .leg { position: absolute; left: 14px; right: 14px; bottom: 10px; z-index: 1; color: #fff; font-size: 15px; line-height: 1.5; font-weight: 600; }
 .pequeno { font-size: 14px; color: var(--muted); }
 
 /* seções */
@@ -84,9 +78,8 @@ h2.esq { font-size: 28px; margin: 0 0 28px; font-weight: 700; }
 .card .links { display: flex; gap: 14px; font-size: 14px; margin-top: 2px; flex-wrap: wrap; }
 
 /* sobre */
-.sobre { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 64px; align-items: start; }
+.sobre { display: block; }
 .sobre p { margin: 0 0 20px; max-width: 52ch; }
-.sobre img { width: 230px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; }
 
 /* experiência */
 .exp { display: grid; grid-template-columns: 230px 1fr; column-gap: 40px; }
@@ -113,7 +106,6 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
   .eu img { width: 240px; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sobre { grid-template-columns: 1fr; gap: 20px; }
-  .sobre img { width: 100%; max-width: 320px; }
 }
 @media (max-width: 600px) {
   .marca { position: absolute; }
@@ -126,7 +118,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
   .exp .trilha::before { top: -54px; }
   .fotos img { height: 180px; }
 }
-@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } .card, .card *, .card .prev::after, .destaque img { transition: none !important; } .card:hover { transform: none; } .card:hover .prev img { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } .card, .card *, .card .prev::after { transition: none !important; } .card:hover { transform: none; } .card:hover .prev img { transform: none; } }
 </style>
 </head>
 <body>
@@ -140,18 +132,12 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       <img src="site/fotos/jade-escritorio.webp" alt="Jade Pereira trabalhando no notebook" width="300" height="375" fetchpriority="high">
       <span class="oi">Oi! Eu sou</span>
       <h1>Jade Pereira :)<span class="cursor" aria-hidden="true"></span></h1>
-      <span class="sub">automação com Python 🐍</span>
+      <span class="sub">Automação e Inteligência Artificial</span>
     </div>
 
     <div class="texto">
       <p>Já estagiei na <span class="org dest">💧 Águas de Pará de Minas</span> e na <span class="org dest">🏛️ Prefeitura de Pará de Minas</span>.</p>
       <p>Hoje, levo <span class="dest">automação pro escritório</span>: transformo rotinas administrativas repetitivas em <span class="dest">um clique</span>.</p>
-      <p>Meu projeto mais completo:</p>
-      <a class="destaque" href="projetos/06-mrp-previsao-compras/saida/painel.html">
-        <img src="site/previews/06-mrp.webp" alt="Painel de previsão de compras com uma fábrica de ração desenhada em 3D" width="800" height="500">
-        <span class="selo">🏭 Painel interativo</span>
-        <span class="leg">Previsão de compras pela estrutura do produto, com o equipamento em 3D</span>
-      </a>
       <p class="pequeno">E também no <a href="https://github.com/Jadokih">GitHub</a>.</p>
     </div>
   </div>
@@ -159,12 +145,12 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
   <section id="projetos">
     <div class="titulo">
       <h2>Projetos</h2>
-      <p>Automações para o escritório de uma indústria · código aberto no <a href="https://github.com/Jadokih/portfolio-administrativo">GitHub</a></p>
+      <p>Código aberto no <a href="https://github.com/Jadokih/portfolio-administrativo">GitHub</a></p>
     </div>
     <div class="cards">
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/01-conferencia-nfe/saida/painel.html" aria-label="Abrir o painel de conferência de NF-e"><img src="site/previews/01-nfe.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/01-conferencia-nfe/saida/painel.html" aria-label="Abrir o painel de conferência de NF-e"><img src="site/previews/01-nfe.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>01 · Conferência de NF-e</span><span>Fiscal</span></span>
           <p class="prob">Conferir nota fiscal contra o pedido de compra, uma por uma?</p>
@@ -174,7 +160,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html" aria-label="Abrir o painel de conciliação bancária"><img src="site/previews/02-conciliacao.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html" aria-label="Abrir o painel de conciliação bancária"><img src="site/previews/02-conciliacao.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>02 · Conciliação bancária</span><span>Financeiro</span></span>
           <p class="prob">Extrato do banco que não fecha com o contas a pagar?</p>
@@ -184,7 +170,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir relatório ↗" href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html" aria-label="Abrir o relatório comercial"><img src="site/previews/03-relatorio.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir relatório ↗" href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html" aria-label="Abrir o relatório comercial"><img src="site/previews/03-relatorio.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>03 · Relatório comercial</span><span>Comercial</span></span>
           <p class="prob">O relatório da diretoria consome o fechamento do mês?</p>
@@ -194,7 +180,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/04-vencimentos-rh-sst/saida/painel.html" aria-label="Abrir o painel de vencimentos de RH e SST"><img src="site/previews/04-rh-sst.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/04-vencimentos-rh-sst/saida/painel.html" aria-label="Abrir o painel de vencimentos de RH e SST"><img src="site/previews/04-rh-sst.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>04 · Vencimentos de RH e SST</span><span>RH</span></span>
           <p class="prob">ASO e treinamentos de NR vencendo sem ninguém perceber?</p>
@@ -204,7 +190,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/05-mapa-cotacoes/saida/painel.html" aria-label="Abrir o mapa de cotações"><img src="site/previews/05-cotacoes.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/05-mapa-cotacoes/saida/painel.html" aria-label="Abrir o mapa de cotações"><img src="site/previews/05-cotacoes.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>05 · Mapa de cotações</span><span>Compras</span></span>
           <p class="prob">A cotação vai para o menor preço no papel?</p>
@@ -214,7 +200,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/06-mrp-previsao-compras/saida/painel.html" aria-label="Abrir o painel de previsão de compras"><img src="site/previews/06-mrp.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/06-mrp-previsao-compras/saida/painel.html" aria-label="Abrir o painel de previsão de compras"><img src="site/previews/06-mrp.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>06 · Previsão de compras (MRP)</span><span>PCP</span></span>
           <p class="prob">Material faltando quando a produção vai fabricar?</p>
@@ -224,7 +210,7 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
       </article>
 
       <article class="card">
-        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/07-leitura-propostas-pdf/saida/painel.html" aria-label="Abrir o painel de leitura de propostas em PDF"><img src="site/previews/07-leitura-pdf.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <a class="prev" data-rotulo="abrir painel ↗" href="projetos/07-leitura-propostas-pdf/saida/painel.html" aria-label="Abrir o painel de leitura de propostas em PDF"><img src="site/previews/07-leitura-pdf.webp" alt="" width="800" height="500"></a>
         <div class="corpo">
           <span class="nome"><span>07 · Leitura de PDF</span><span>Compras</span></span>
           <p class="prob">Redigitando propostas de fornecedores que chegam em PDF?</p>
@@ -244,7 +230,6 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
         <p>Nos dois lugares, vi o mesmo problema: tempo demais gasto com formulário, planilha e papel. Então comecei a <span class="dest">automatizar</span>.</p>
         <p>Hoje uso <span class="dest">Python</span> para transformar rotinas administrativas em processos de um clique, sempre com testes que conferem as contas.</p>
       </div>
-      <img src="site/fotos/jade-retrato.webp" alt="Retrato de Jade Pereira" loading="lazy" width="190" height="285">
     </div>
   </section>
 
@@ -259,16 +244,18 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
         <div class="quando">JUN 2025 – JUN 2026</div>
         <ul>
           <li>Criei um bot de WhatsApp que coleta os dados das nascentes do município de forma automatizada, já com o georreferenciamento de cada nascente.</li>
+          <li>Criei painéis internos de acompanhamento da tramitação dos processos e das etapas de cada um, organizando todas as informações em um só lugar.</li>
           <li>Cuidei de documentos e processos de licenciamento ambiental.</li>
           <li>Fiz o atendimento ao público do setor.</li>
         </ul>
-        <div class="ferr"><span>WhatsApp</span><span>automação</span><span>georreferenciamento</span></div>
+        <div class="ferr"><span>WhatsApp</span><span>automação</span><span>georreferenciamento</span><span>painéis</span></div>
       </div>
     </div>
 
     <div class="exp">
       <div class="lado"><b>💧 Águas de Pará de Minas</b><span>JUN 2023 – JUN 2025</span></div>
       <div class="trilha">
+        <div class="fotos"><img src="site/fotos/jade-retrato.webp" alt="Retrato de Jade Pereira com a camisa do uniforme" loading="lazy" width="611" height="917"></div>
         <div class="cargo">Estágio · Sustentabilidade</div>
         <div class="quando">JUN 2023 – JUN 2025</div>
         <ul>
@@ -298,6 +285,6 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 40px
   </section>
 </main>
 
-<footer>Criado por Jade Pereira com HTML e CSS.<br>Os projetos usam uma empresa fictícia: os dados são inventados.</footer>
+<footer>Criado por Jade Pereira com HTML e CSS.</footer>
 </body>
 </html>
