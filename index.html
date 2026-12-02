@@ -1,125 +1,293 @@
 <!doctype html>
 <html lang="pt-BR">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfólio de automação administrativa</title>
-<meta name="description" content="Sete projetos em Python que automatizam rotinas administrativas de uma indústria: fiscal, financeiro, comercial, RH e segurança do trabalho, compras e PCP.">
-<link rel="icon" href="base-de-dados/logo_metalurgica_modelo.svg">
+<title>Jade Pereira</title>
+<meta name="description" content="Jade Pereira: automação administrativa com Python. Projetos de NF-e, conciliação bancária, relatórios, RH e segurança do trabalho, cotações, MRP e leitura de PDF.">
+<meta property="og:title" content="Jade Pereira · automação administrativa">
+<meta property="og:description" content="Rotinas de escritório transformadas em um clique, com Python.">
+<meta property="og:image" content="site/fotos/jade-escritorio.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Geist:wght@400;600;700&display=swap">
 <style>
 :root {
-  color-scheme: light;
-  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0;
-  --brand: #1f5130; --accent: #2a8550;
-  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+  --ink: #2c3b4d; --muted: #6b7684; --line: #e5e7eb; --soft: #f7f7f8;
+  --acc: #a35139; --dot: #f6a35c;
+  --mono: "Geist Mono", ui-monospace, Consolas, monospace;
+  --sans: "Geist", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); margin: 0; }
-.pagina { max-width: 1120px; margin: 0 auto; padding: 40px 16px 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
-a { color: var(--accent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-header { display: grid; gap: 14px; border-bottom: 3px solid var(--brand); padding-bottom: 28px; }
-.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
-h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.15; margin: 0; letter-spacing: -.015em; text-wrap: balance; max-width: 22ch; }
-.lead { font-size: 18px; color: var(--muted); margin: 0; max-width: 68ch; }
-.empresa { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--muted); }
-.empresa img { height: 36px; width: auto; }
-.fluxo { background: var(--soft); border-radius: 10px; padding: 16px 20px; font-size: 15px; display: grid; gap: 6px; }
-.fluxo b { font-weight: 600; }
-.fluxo .passos { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-family: var(--mono); font-size: 13px; }
-.fluxo .passos span { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; }
-.projetos { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
-.proj { border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: grid; gap: 10px; align-content: start; }
-.proj:hover { border-color: var(--accent); }
-.num { font-family: var(--mono); font-size: 13px; color: var(--accent); }
-.proj h2 { font-size: 19px; line-height: 1.3; margin: 0; text-wrap: balance; }
-.proj p { margin: 0; color: var(--muted); font-size: 15px; }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tags span { font-size: 12px; background: var(--soft); border-radius: 999px; padding: 2px 10px; color: var(--muted); }
-.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.links a { font-size: 14px; text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; }
-.links a.principal { background: var(--brand); border-color: var(--brand); color: #fff; }
-.links a:hover { border-color: var(--accent); }
-.links a.principal:hover { background: var(--accent); }
-h3 { font-size: 15px; margin: 0 0 6px; }
-.sobre { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; font-size: 15px; color: var(--muted); }
-.sobre p { margin: 0; }
-footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--ink); font: 15px/2 var(--mono); -webkit-font-smoothing: antialiased; }
+a { color: var(--acc); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 4px; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* topo */
+.marca { position: fixed; top: 14px; left: 18px; z-index: 10; color: var(--ink); line-height: .9; font-family: var(--sans); text-decoration: none !important; }
+.marca small { display: block; font-size: 13px; font-weight: 600; letter-spacing: -.01em; }
+.marca b { display: block; font-size: 25px; font-weight: 700; letter-spacing: -.04em; }
+.aviso { text-align: center; padding: 18px 16px 0; font-size: 13px; }
+.aviso a { color: var(--ink); } .aviso a span { color: var(--acc); }
+
+main { width: min(100% - 32px, 980px); margin: 0 auto; }
+
+/* hero */
+.hero { min-height: calc(100vh - 60px); display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 56px; align-items: center; padding: 48px 0 72px; }
+.eu { display: grid; justify-items: center; text-align: center; gap: 2px; }
+.eu img { width: 300px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 58% 30%; border-radius: 16px; box-shadow: 0 10px 30px rgba(44, 59, 77, .18); margin-bottom: 18px; }
+.eu .oi { font-size: 13px; }
+.eu h1 { margin: 0; font-size: 30px; line-height: 1.3; font-weight: 400; letter-spacing: .02em; }
+.cursor { display: inline-block; width: 2px; height: 1.05em; background: var(--ink); vertical-align: -3px; margin-left: 2px; animation: pisca 1s steps(1) infinite; }
+@keyframes pisca { 50% { opacity: 0; } }
+.eu .sub { font-size: 13px; color: var(--muted); }
+.texto { text-align: center; display: grid; gap: 18px; justify-items: center; }
+.texto p { margin: 0; max-width: 46ch; }
+.dest { color: var(--acc); }
+.org { white-space: nowrap; }
+.destaque { position: relative; width: min(100%, 420px); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(44, 59, 77, .22); text-align: left; display: block; text-decoration: none !important; }
+.destaque img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .4s; }
+.destaque:hover img { transform: scale(1.03); }
+.destaque::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 35%, rgba(15, 23, 32, .88)); }
+.destaque .selo { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 1; background: #fff; color: var(--ink); font-size: 12px; border-radius: 999px; padding: 2px 12px; line-height: 1.8; box-shadow: 0 2px 8px rgba(0,0,0,.15); white-space: nowrap; }
+.destaque .leg { position: absolute; left: 14px; right: 14px; bottom: 10px; z-index: 1; color: #fff; font-size: 14px; line-height: 1.5; font-weight: 600; }
+.pequeno { font-size: 13px; color: var(--muted); }
+
+/* seções */
+section { padding: 56px 0; }
+.titulo { text-align: center; margin-bottom: 28px; }
+.titulo h2 { margin: 0; font-size: 24px; line-height: 1.4; font-weight: 700; }
+.titulo p { margin: 4px 0 0; color: var(--muted); }
+h2.esq { font-size: 22px; margin: 0 0 18px; font-weight: 700; }
+
+/* projetos */
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; background: #fff; transition: box-shadow .2s, transform .2s; }
+.card:hover { box-shadow: 0 10px 26px rgba(44, 59, 77, .14); transform: translateY(-2px); }
+.card .prev { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--soft); }
+.card .prev img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.card .corpo { padding: 14px 16px 14px; display: grid; gap: 8px; align-content: start; line-height: 1.6; }
+.card .nome { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+.card .prob { margin: 0; font-weight: 600; font-size: 14.5px; }
+.card .sol { margin: 0; font-size: 13.5px; color: #4a5868; }
+.card .links { display: flex; gap: 14px; font-size: 13px; margin-top: 2px; flex-wrap: wrap; }
+
+/* sobre */
+.sobre { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 48px; align-items: start; }
+.sobre p { margin: 0 0 18px; max-width: 42ch; }
+.sobre img { width: 190px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; }
+
+/* experiência */
+.exp { display: grid; grid-template-columns: 160px 1fr; column-gap: 28px; }
+.exp .lado { text-align: right; padding-top: 2px; position: sticky; top: 16px; align-self: start; }
+.exp .lado b { display: block; font-size: 15px; line-height: 1.5; }
+.exp .lado span { font-size: 12px; color: var(--muted); }
+.exp .trilha { border-left: 1px solid #d4d4d8; padding: 0 0 56px 24px; position: relative; min-width: 0; }
+.exp .trilha::before { content: ""; position: absolute; left: -5px; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: var(--dot); }
+.exp:last-of-type .trilha { padding-bottom: 8px; }
+.fotos { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 14px; scrollbar-width: thin; }
+.fotos img { height: 220px; width: auto; border-radius: 4px; flex: none; }
+.cargo { font-weight: 700; font-size: 15px; line-height: 1.5; }
+.quando { font-size: 12px; color: var(--muted); }
+.exp ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 14px; }
+.exp li { position: relative; padding-left: 16px; font-size: 13.5px; line-height: 1.9; color: #3f4d5e; }
+.exp li::before { content: "▸"; position: absolute; left: 0; color: var(--dot); font-size: 11px; }
+.ferr { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.ferr span { font-size: 11.5px; border: 1px solid var(--line); border-radius: 999px; padding: 0 9px; color: var(--muted); }
+
+footer { text-align: center; font-size: 12px; color: var(--muted); padding: 40px 16px 48px; line-height: 1.8; }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: 36px; min-height: 0; padding-top: 56px; }
+  .eu img { width: 240px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sobre { grid-template-columns: 1fr; gap: 20px; }
+  .sobre img { width: 100%; max-width: 320px; }
+}
+@media (max-width: 600px) {
+  .marca { position: absolute; }
+  .aviso { padding-top: 64px; }
+  .cards { grid-template-columns: 1fr; }
+  .exp { grid-template-columns: 1fr; }
+  .exp .lado { text-align: left; position: static; padding: 0 0 8px 24px; border-left: 1px solid #d4d4d8; }
+  .exp .trilha::before { top: -30px; }
+  .fotos img { height: 180px; }
+}
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } .card, .destaque img { transition: none; } }
 </style>
+</head>
+<body>
 
-<div class="pagina">
-  <header>
-    <div class="eyebrow">Portfólio · automação administrativa</div>
-    <h1>Rotinas de escritório de uma indústria, automatizadas e testadas</h1>
-    <p class="lead">Sete projetos em Python para fiscal, financeiro, comercial, RH e segurança do trabalho, compras e PCP. Cada um resolve um problema do dia a dia, entrega uma planilha e um painel, e vem com testes que provam que as contas estão certas.</p>
-    <div class="empresa"><img src="base-de-dados/logo_metalurgica_modelo.svg" alt="">Todos usam a mesma empresa fictícia: a Metalúrgica Modelo Ltda., de Pará de Minas (MG).</div>
-  </header>
+<a class="marca" href="#" aria-label="Jade Pereira, início"><small>jade</small><b>pereira</b></a>
+<p class="aviso">📂 Todos os projetos abertos no <a href="https://github.com/Jadokih/portfolio-administrativo"><span>GitHub</span> →</a></p>
 
-  <div class="fluxo">
-    <b>Os projetos se ligam como numa empresa de verdade</b>
-    <div class="passos"><span>06 MRP</span>→<span>07 leitura de PDF</span>→<span>05 mapa de cotações</span>→<span>01 conferência de NF-e</span>→<span>02 conciliação bancária</span></div>
+<main>
+  <div class="hero">
+    <div class="eu">
+      <img src="site/fotos/jade-escritorio.webp" alt="Jade Pereira trabalhando no notebook" width="300" height="375" fetchpriority="high">
+      <span class="oi">Oi! Eu sou</span>
+      <h1>Jade Pereira :)<span class="cursor" aria-hidden="true"></span></h1>
+      <span class="sub">automação com Python 🐍</span>
+    </div>
+
+    <div class="texto">
+      <p>Já estagiei na <span class="org dest">💧 Águas de Pará de Minas</span> e na <span class="org dest">🏛️ Prefeitura de Pará de Minas</span>.</p>
+      <p>Hoje, levo <span class="dest">automação pro escritório</span>: transformo rotinas administrativas repetitivas em <span class="dest">um clique</span>.</p>
+      <p>Meu projeto mais completo:</p>
+      <a class="destaque" href="projetos/06-mrp-previsao-compras/saida/painel.html">
+        <img src="site/previews/06-mrp.webp" alt="Painel de previsão de compras com uma fábrica de ração desenhada em 3D" width="800" height="500">
+        <span class="selo">🏭 Painel interativo</span>
+        <span class="leg">Previsão de compras pela estrutura do produto, com o equipamento em 3D</span>
+      </a>
+      <p class="pequeno">E também no <a href="https://github.com/Jadokih">GitHub</a>.</p>
+    </div>
   </div>
 
-  <main class="projetos">
-    <article class="proj">
-      <span class="num">01</span>
-      <h2>Conferência automática de NF-e de entrada</h2>
-      <p>Lê os XML das notas dos fornecedores, confere com o cadastro e com o pedido de compra, e só libera para o contas a pagar o que está certo.</p>
-      <div class="tags"><span>Fiscal</span><span>XML NF-e</span><span>Excel</span></div>
-      <div class="links"><a class="principal" href="projetos/01-conferencia-nfe/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/01-conferencia-nfe">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">02</span>
-      <h2>Contas a pagar com conciliação bancária</h2>
-      <p>Casa cada lançamento do extrato com o título certo e aponta o que não fechou: pagamento em dobro, conta esquecida, tarifa que ninguém lançou.</p>
-      <div class="tags"><span>Financeiro</span><span>Extrato OFX</span><span>Excel</span></div>
-      <div class="links"><a class="principal" href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/02-contas-a-pagar-conciliacao">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">03</span>
-      <h2>Relatório comercial para a diretoria</h2>
-      <p>Relatório mensal que se escreve sozinho: indicadores, gráficos e um texto que muda conforme os números do mês.</p>
-      <div class="tags"><span>Comercial</span><span>PDF</span><span>Excel</span></div>
-      <div class="links"><a class="principal" href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html">Abrir o relatório</a><a href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.pdf">PDF</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/03-relatorio-comercial">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">04</span>
-      <h2>Vencimentos de RH e segurança do trabalho</h2>
-      <p>ASO e treinamentos de NR de cada funcionário: quem está impedido hoje, agenda de 90 dias com turmas agrupadas, avisos por setor e arquivo para o Outlook.</p>
-      <div class="tags"><span>RH</span><span>SST</span><span>Agenda ICS</span></div>
-      <div class="links"><a class="principal" href="projetos/04-vencimentos-rh-sst/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/04-vencimentos-rh-sst">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">05</span>
-      <h2>Mapa comparativo de cotações</h2>
-      <p>Compara propostas pelo custo de verdade (condição de pagamento, frete e prazo de entrega), testa todas as divisões da compra e recomenda a melhor.</p>
-      <div class="tags"><span>Compras</span><span>Valor presente</span><span>Excel</span></div>
-      <div class="links"><a class="principal" href="projetos/05-mapa-cotacoes/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/05-mapa-cotacoes">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">06</span>
-      <h2>Previsão de compras pela estrutura do produto (MRP)</h2>
-      <p>Da carteira de pedidos até o que comprar, quanto e em que dia pedir. O painel mostra cada equipamento em 3D, com as peças pintadas pela situação de compra.</p>
-      <div class="tags"><span>PCP</span><span>MRP</span><span>Three.js</span></div>
-      <div class="links"><a class="principal" href="projetos/06-mrp-previsao-compras/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/06-mrp-previsao-compras">Código e explicação</a></div>
-    </article>
-    <article class="proj">
-      <span class="num">07</span>
-      <h2>Leitura de propostas de fornecedores em PDF</h2>
-      <p>Lê propostas em qualquer layout, converte unidades, confere as contas e lança no mapa de cotações sem digitação. Cada valor lido aparece marcado na página.</p>
-      <div class="tags"><span>Compras</span><span>PDF</span><span>Extração de dados</span></div>
-      <div class="links"><a class="principal" href="projetos/07-leitura-propostas-pdf/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/07-leitura-propostas-pdf">Código e explicação</a></div>
-    </article>
-  </main>
+  <section id="projetos">
+    <div class="titulo">
+      <h2>Projetos</h2>
+      <p>Automações para o escritório de uma indústria · código aberto no <a href="https://github.com/Jadokih/portfolio-administrativo">GitHub</a></p>
+    </div>
+    <div class="cards">
 
-  <section class="sobre">
-    <div><h3>Testado</h3><p>Cada projeto tem um script de testes que confere os resultados por outro caminho: consultas SQL independentes, força bruta, contas feitas à mão.</p></div>
-    <div><h3>Problemas reais plantados</h3><p>A base fictícia traz de propósito nota com preço errado, boleto pago duas vezes, exame vencido e compra sem cotação. O <a href="https://github.com/Jadokih/portfolio-administrativo/blob/main/base-de-dados/GABARITO_ARMADILHAS.md">gabarito</a> lista todos.</p></div>
-    <div><h3>Tecnologias</h3><p>Python (sqlite3, openpyxl, pypdf), HTML, CSS e SVG nos painéis, Three.js no 3D. Formatos: Excel, PDF, CSV, OFX, ICS e XML de NF-e.</p></div>
+      <article class="card">
+        <a class="prev" href="projetos/01-conferencia-nfe/saida/painel.html" aria-label="Abrir o painel de conferência de NF-e"><img src="site/previews/01-nfe.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>01 · Conferência de NF-e</span><span>Fiscal</span></span>
+          <p class="prob">Conferir nota fiscal contra o pedido de compra, uma por uma?</p>
+          <p class="sol">Confiro todos os XML de uma vez e só libero para pagar o que bate com o pedido.</p>
+          <div class="links"><a href="projetos/01-conferencia-nfe/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/01-conferencia-nfe">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html" aria-label="Abrir o painel de conciliação bancária"><img src="site/previews/02-conciliacao.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>02 · Conciliação bancária</span><span>Financeiro</span></span>
+          <p class="prob">Extrato do banco que não fecha com o contas a pagar?</p>
+          <p class="sol">Casa cada lançamento com o título certo e aponta pagamento em dobro, conta esquecida e tarifa não lançada.</p>
+          <div class="links"><a href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/02-contas-a-pagar-conciliacao">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html" aria-label="Abrir o relatório comercial"><img src="site/previews/03-relatorio.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>03 · Relatório comercial</span><span>Comercial</span></span>
+          <p class="prob">O relatório da diretoria consome o fechamento do mês?</p>
+          <p class="sol">Gero o relatório com gráficos e o texto já escrito, em PDF, num clique.</p>
+          <div class="links"><a href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html">ver relatório →</a><a href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.pdf">PDF</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/03-relatorio-comercial">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/04-vencimentos-rh-sst/saida/painel.html" aria-label="Abrir o painel de vencimentos de RH e SST"><img src="site/previews/04-rh-sst.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>04 · Vencimentos de RH e SST</span><span>RH</span></span>
+          <p class="prob">ASO e treinamentos de NR vencendo sem ninguém perceber?</p>
+          <p class="sol">Mostro quem está impedido hoje e já agrupo as reciclagens dos próximos 90 dias em turmas.</p>
+          <div class="links"><a href="projetos/04-vencimentos-rh-sst/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/04-vencimentos-rh-sst">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/05-mapa-cotacoes/saida/painel.html" aria-label="Abrir o mapa de cotações"><img src="site/previews/05-cotacoes.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>05 · Mapa de cotações</span><span>Compras</span></span>
+          <p class="prob">A cotação vai para o menor preço no papel?</p>
+          <p class="sol">Comparo pelo custo real (prazo de pagamento, frete e entrega) e recomendo a melhor divisão da compra.</p>
+          <div class="links"><a href="projetos/05-mapa-cotacoes/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/05-mapa-cotacoes">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/06-mrp-previsao-compras/saida/painel.html" aria-label="Abrir o painel de previsão de compras"><img src="site/previews/06-mrp.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>06 · Previsão de compras (MRP)</span><span>PCP</span></span>
+          <p class="prob">Material faltando quando a produção vai fabricar?</p>
+          <p class="sol">A partir dos pedidos, calculo o que comprar, quanto e em que dia pedir, com o equipamento em 3D.</p>
+          <div class="links"><a href="projetos/06-mrp-previsao-compras/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/06-mrp-previsao-compras">código</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="prev" href="projetos/07-leitura-propostas-pdf/saida/painel.html" aria-label="Abrir o painel de leitura de propostas em PDF"><img src="site/previews/07-leitura-pdf.webp" alt="" loading="lazy" width="800" height="500"></a>
+        <div class="corpo">
+          <span class="nome"><span>07 · Leitura de PDF</span><span>Compras</span></span>
+          <p class="prob">Redigitando propostas de fornecedores que chegam em PDF?</p>
+          <p class="sol">Leio qualquer layout, confiro as contas e lanço no mapa de cotações sem digitar nada.</p>
+          <div class="links"><a href="projetos/07-leitura-propostas-pdf/saida/painel.html">ver painel →</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/07-leitura-propostas-pdf">código</a></div>
+        </div>
+      </article>
+
+    </div>
   </section>
 
-  <footer>Dados fictícios: nomes, CNPJs e CPFs foram gerados por script e não identificam ninguém. · <a href="https://github.com/Jadokih/portfolio-administrativo">Repositório no GitHub</a></footer>
-</div>
+  <section id="sobre">
+    <div class="sobre">
+      <div>
+        <h2 class="esq">Sobre mim:</h2>
+        <p>Comecei pelo <span class="dest">meio ambiente</span>: sustentabilidade na Águas de Pará de Minas e licenciamento ambiental na Prefeitura.</p>
+        <p>Nos dois lugares, vi o mesmo problema: tempo demais gasto com formulário, planilha e papel. Então comecei a <span class="dest">automatizar</span>.</p>
+        <p>Hoje uso <span class="dest">Python</span> para transformar rotinas administrativas em processos de um clique, sempre com testes que conferem as contas.</p>
+      </div>
+      <img src="site/fotos/jade-retrato.webp" alt="Retrato de Jade Pereira" loading="lazy" width="190" height="285">
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2 class="esq">Minha experiência:</h2>
+
+    <div class="exp">
+      <div class="lado"><b>🏛️ Prefeitura de Pará de Minas</b><span>JUN 2025 – JUN 2026</span></div>
+      <div class="trilha">
+        <div class="fotos"><img src="site/fotos/jade-bot-whatsapp.webp" alt="Jade apresentando o bot de WhatsApp para coleta de dados de nascentes" loading="lazy" width="516" height="917"></div>
+        <div class="cargo">Estágio · Licenciamento Ambiental</div>
+        <div class="quando">JUN 2025 – JUN 2026</div>
+        <ul>
+          <li>Criei um bot de WhatsApp que coleta os dados das nascentes do município de forma automatizada, já com o georreferenciamento de cada nascente.</li>
+          <li>Cuidei de documentos e processos de licenciamento ambiental.</li>
+          <li>Fiz o atendimento ao público do setor.</li>
+        </ul>
+        <div class="ferr"><span>WhatsApp</span><span>automação</span><span>georreferenciamento</span></div>
+      </div>
+    </div>
+
+    <div class="exp">
+      <div class="lado"><b>💧 Águas de Pará de Minas</b><span>JUN 2023 – JUN 2025</span></div>
+      <div class="trilha">
+        <div class="cargo">Estágio · Sustentabilidade</div>
+        <div class="quando">JUN 2023 – JUN 2025</div>
+        <ul>
+          <li>Reduzi em 90% o tempo gasto com tarefas repetitivas do setor, automatizando o trabalho que antes era feito à mão.</li>
+          <li>Criei automações de formulários.</li>
+          <li>Montei visualizações de dados.</li>
+          <li>Organizei os dados e os arquivos do setor.</li>
+        </ul>
+        <div class="ferr"><span>formulários</span><span>visualização de dados</span><span>organização de arquivos</span></div>
+      </div>
+    </div>
+
+    <div class="exp">
+      <div class="lado"><b>🎓 UFV · Simpósio de Integração Acadêmica</b><span>2025</span></div>
+      <div class="trilha">
+        <div class="fotos"><img src="site/fotos/jade-simposio-ufv.webp" alt="Jade ao lado do pôster do FichAI no Simpósio de Integração Acadêmica da UFV" loading="lazy" width="688" height="917"></div>
+        <div class="cargo">FichAI · fichamento de artigos científicos com IA</div>
+        <div class="quando">SIA UFV 2025</div>
+        <ul>
+          <li>Desenvolvi uma ferramenta gratuita que faz o fichamento de artigos científicos em lote: extrai os metadados, gera resumos e exporta tudo para planilha.</li>
+          <li>Processei 30 artigos em cerca de 5 minutos, uma média de 10 segundos por artigo.</li>
+          <li>Apresentei o trabalho em pôster no Simpósio de Integração Acadêmica da UFV.</li>
+        </ul>
+        <div class="ferr"><span>Python</span><span>Streamlit</span><span>LangChain</span><span>Google Gemini</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Criado por Jade Pereira com HTML e CSS.<br>Os projetos usam uma empresa fictícia: os dados são inventados.</footer>
+</body>
+</html>
