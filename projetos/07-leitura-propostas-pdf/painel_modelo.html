@@ -1,0 +1,331 @@
+<title>Leitura de propostas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: números da leitura; os PDFs recebidos; a página lida com cada campo marcado ao lado do que foi extraído; as linhas lançadas no mapa e o resultado do mapa. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0; --grid: #e9eeea;
+  --brand: #1f5130; --accent: #2a8550; --pick: #e0f0e5;
+  --cab: #257de0; --cond: #f47230; --item: #00b894;
+  --erro: #b3261e; --erro-bg: #f8dfdb; --conf: #a86a00; --conf-bg: #fbefcc; --ok: #2b7a4b; --ok-bg: #e0f0e5;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1320px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: flex; justify-content: space-between; align-items: end; gap: 16px 24px; flex-wrap: wrap; border-bottom: 3px solid var(--brand); padding-bottom: 16px; }
+.topo .esq { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.logo { height: 42px; width: auto; display: block; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -.01em; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpi { padding: 14px 16px; background: var(--soft); border-radius: 10px; min-width: 0; display: grid; gap: 2px; align-content: start; }
+.kpi .rotulo { font-size: 12px; color: var(--muted); }
+.kpi .valor { font-family: var(--mono); font-size: clamp(19px, 2vw, 26px); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--c, var(--ink)); }
+.kpi .sub { font-size: 12px; color: var(--muted); }
+.kpi.destaque { background: var(--brand); } .kpi.destaque * { color: #fff !important; } .kpi.destaque .rotulo, .kpi.destaque .sub { opacity: .8; }
+
+.docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+.doc { text-align: left; border: 1px solid var(--line); background: var(--bg); border-radius: 10px; padding: 12px 14px; cursor: pointer; display: grid; gap: 4px; min-width: 0; }
+.doc:hover { border-color: var(--accent); }
+.doc[aria-pressed="true"] { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); background: var(--soft); }
+.doc .arq { font-family: var(--mono); font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.doc .nome { font-weight: 600; font-size: 14px; }
+.doc .linha { display: flex; justify-content: space-between; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+
+.grade { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.quadro { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.quadro.largo { grid-column: 1 / -1; }
+.quadro h2 { font-size: 15px; font-weight: 600; }
+.quadro h3 { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-top: 6px; }
+.desc { margin: 0; color: var(--muted); font-size: 13px; }
+.barra-ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: var(--bg); padding: 5px 11px; font-size: 13px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--brand); color: #fff; }
+.seg button:disabled { color: var(--line); cursor: default; }
+a.botao { font-size: 13px; color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 5px 11px; }
+a.botao:hover { border-color: var(--accent); }
+
+.folha { background: #eef2ef; border-radius: 8px; padding: 18px; position: sticky; top: 12px; }
+.folha svg { display: block; width: 100%; height: auto; max-height: 78vh; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 6px 20px rgba(23,34,27,.10); }
+.folha svg text { white-space: pre; fill: #2a2f2c; }
+.folha .cx { fill-opacity: .16; stroke-width: 1.2; transition: opacity .15s; cursor: default; }
+.folha .cx.cab { fill: var(--cab); stroke: var(--cab); } .folha .cx.cond { fill: var(--cond); stroke: var(--cond); } .folha .cx.item { fill: var(--item); stroke: var(--item); }
+.folha .cx.alerta { fill: var(--erro); fill-opacity: .10; stroke: var(--erro); stroke-dasharray: 3 2; stroke-width: 1.6; }
+.folha svg.foco .cx { opacity: .12; } .folha svg.foco .cx.on { opacity: 1; fill-opacity: .32; stroke-width: 2; }
+.folha .aviso-scan { font: 600 13px var(--sans); fill: var(--erro); }
+.legenda { display: flex; gap: 6px 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { width: 12px; height: 10px; border-radius: 2px; display: inline-block; opacity: .55; }
+
+.selo { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; background: var(--cbg); color: var(--c); }
+.s-ok { --c: var(--ok); --cbg: var(--ok-bg); } .s-conf { --c: var(--conf); --cbg: var(--conf-bg); } .s-erro { --c: var(--erro); --cbg: var(--erro-bg); }
+.s-neutro { --c: var(--muted); --cbg: var(--soft); }
+
+.campos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.campo { border-left: 3px solid var(--k); padding: 6px 10px; background: var(--soft); border-radius: 0 6px 6px 0; display: grid; gap: 1px; min-width: 0; cursor: default; }
+.campo:hover, .campo.on { background: var(--pick); }
+.campo .r { font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; gap: 6px; }
+.campo .v { font-family: var(--mono); font-size: 14px; overflow-wrap: anywhere; }
+.campo .l { font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.k-cab { --k: var(--cab); } .k-cond { --k: var(--cond); }
+
+.tabela { overflow: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 7px 8px; border-bottom: 1px solid var(--line); background: var(--bg); white-space: nowrap; }
+td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub, th .sub { display: block; font-size: 12px; color: var(--muted); }
+th.n { font-family: var(--sans); }
+tbody tr.marca:hover, tbody tr.on { background: var(--pick); }
+td.esc { background: var(--ok-bg); font-weight: 600; }
+.alertas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.alertas li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; font-size: 13px; padding: 6px 8px; border-radius: 6px; }
+.alertas li:hover, .alertas li.on { background: var(--soft); }
+.vazio { color: var(--muted); font-size: 13px; }
+.texto-mapa { margin: 0; font-size: 15px; line-height: 1.6; max-width: 90ch; }
+
+#dica { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.45; padding: 7px 10px; border-radius: 6px; max-width: 300px; }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 1080px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grade { grid-template-columns: minmax(0, 1fr); } .folha { position: static; } }
+@media (max-width: 640px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .campos { grid-template-columns: minmax(0, 1fr); } .meta { text-align: left; } .folha { padding: 8px; } }
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div class="esq"><!--__LOGO__--><div><div class="eyebrow">Compras · leitura de propostas em PDF</div><h1 id="titulo">Propostas</h1></div></div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section class="quadro largo">
+    <h2>PDFs recebidos</h2>
+    <p class="desc">Cada fornecedor mandou a proposta num layout diferente. Escolha um para ver o que foi lido.</p>
+    <div class="docs" id="docs"></div>
+  </section>
+
+  <div class="grade">
+    <section class="quadro">
+      <div class="barra-ctl">
+        <h2 id="pag-titulo">Página lida</h2>
+        <div class="seg" id="paginas" role="group" aria-label="Página"></div>
+      </div>
+      <p class="desc" id="pag-desc">A página redesenhada com o texto e a posição que o programa tirou do PDF. Cada caixa é um valor lido. Passe o mouse numa caixa ou num campo ao lado.</p>
+      <div class="folha" id="folha"></div>
+      <div class="legenda"><span><i style="background:var(--cab)"></i>identificação</span><span><i style="background:var(--cond)"></i>condições comerciais</span><span><i style="background:var(--item)"></i>itens</span><span><i style="background:transparent;border:1.5px dashed var(--erro);opacity:1"></i>para conferir</span></div>
+    </section>
+
+    <section class="quadro" id="lido">
+      <h2 id="lido-titulo">O que foi lido</h2>
+      <div id="lido-corpo"></div>
+    </section>
+  </div>
+
+  <section class="quadro largo">
+    <h2>Linhas lançadas no mapa de cotações</h2>
+    <p class="desc">A aba Propostas da planilha, preenchida a partir dos PDFs, já na unidade da solicitação. Quem conferir vê de onde veio cada número.</p>
+    <div class="tabela"><table id="propostas"></table></div>
+  </section>
+
+  <section class="quadro largo">
+    <h2>Resultado do mapa com as propostas lidas</h2>
+    <p class="texto-mapa" id="texto-mapa"></p>
+    <p class="desc">Preço por unidade da solicitação em cada proposta. Em verde, o fornecedor que o mapa escolheu para o item.</p>
+    <div class="tabela"><table id="matriz"></table></div>
+  </section>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">ler_propostas_pdf.py</span> · o mapa é o do projeto 5</p>
+</div>
+<div id="dica" hidden></div>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+const brl = v => v == null ? "—" : (+v).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const brl0 = v => (+v).toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const num = (v, c = 2) => v == null ? "—" : (+v).toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const qtd = v => v == null ? "—" : (+v).toLocaleString("pt-BR", { maximumFractionDigits: 3 });
+const dt = s => s ? String(s).slice(0, 10).split("-").reverse().join("/") : "—";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const K = DADOS.k, DOCS = DADOS.docs;
+const SOL = Object.fromEntries(DADOS.solicitacao.itens.map(i => [i.codigo, i]));
+const GRUPO = { fornecedor: "cab", numero: "cab", data: "cab", validade: "cab", pagamento: "cond", entrega: "cond", frete: "cond", ipi: "cond", total: "cond" };
+const SELO_DOC = { "pronta": ["s-ok", "pronta"], "conferir": ["s-conf", "conferir"], "sem texto": ["s-erro", "sem texto"], "não lida": ["s-erro", "não lida"] };
+const SELO_ITEM = { "ok": ["s-ok", "ok"], "aviso": ["s-conf", "aviso"], "conferir": ["s-conf", "conferir"], "erro": ["s-erro", "erro"], "não cotado": ["s-neutro", "não cotado"] };
+const SELO_NIVEL = { erro: ["s-erro", "erro"], alerta: ["s-conf", "conferir"], aviso: ["s-conf", "aviso"], info: ["s-neutro", "info"] };
+const selo = ([c, t]) => `<span class="selo ${c}">${esc(t)}</span>`;
+const nomeCurto = n => n.replace(/ Ltda\.?$/, "");
+
+/* tooltip */
+const dica = $("dica");
+function mostrarDica(html, x, y) {
+  dica.innerHTML = html; dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.min(window.innerWidth - r.width - 8, x + 14) + "px";
+  dica.style.top = (y + 16 + r.height > window.innerHeight ? y - r.height - 10 : y + 16) + "px";
+}
+document.addEventListener("mousemove", e => { const a = e.target.closest("[data-dica]"); a ? mostrarDica(a.dataset.dica, e.clientX, e.clientY) : (dica.hidden = true); });
+
+/* cabeçalho e números */
+$("titulo").textContent = `Propostas da ${DADOS.solicitacao.numero}`;
+$("meta").innerHTML = `Referência ${dt(DADOS.hoje)} · ${DADOS.solicitacao.itens.length} materiais pedidos<br>gerado em ${esc(DADOS.gerado_em)}`;
+const kpis = [
+  { r: "Linhas lançadas no mapa", v: K.linhas, s: `de ${K.pdfs} PDFs, sem digitar`, d: true },
+  { r: "PDFs recebidos", v: K.pdfs, s: `${K.prontas} prontos · ${K.lidos - K.prontas} para conferir · ${K.sem_texto} sem texto` },
+  { r: "Valores lidos", v: K.campos, s: "campos do cabeçalho e dos itens" },
+  { r: "Pontos para conferir", v: K.conferir, s: "contas, quantidades, digitalizado", c: K.conferir ? "var(--conf)" : "" },
+  { r: "Compra recomendada", v: K.recomendado ? brl0(K.recomendado) : "—", s: "pelo mapa, com as propostas lidas" },
+];
+$("kpis").innerHTML = kpis.map(k => `<div class="kpi${k.d ? " destaque" : ""}" style="${k.c ? `--c:${k.c}` : ""}"><span class="rotulo">${k.r}</span><span class="valor">${k.v}</span><span class="sub">${k.s}</span></div>`).join("");
+
+/* lista de PDFs */
+let atual = 0, pagina = 0;
+$("docs").innerHTML = DOCS.map((d, i) => `<button class="doc" data-i="${i}" aria-pressed="false">
+  <span class="arq">${esc(d.arquivo)}</span>
+  <span class="nome">${esc(d.fornecedor ? nomeCurto(d.fornecedor.nome) : "Fornecedor não identificado")}</span>
+  <span class="linha">${selo(SELO_DOC[d.status])}<span>${d.paginas.length} ${d.paginas.length > 1 ? "páginas" : "página"} · ${d.itens.filter(i => i.preco != null).length} itens com preço</span></span>
+</button>`).join("");
+$("docs").addEventListener("click", e => { const b = e.target.closest(".doc"); if (b) escolher(+b.dataset.i); });
+
+/* página redesenhada */
+const FAM = { sans: "Arial, Helvetica, sans-serif", serif: "Georgia, 'Times New Roman', serif", mono: "'Courier New', Courier, monospace" };
+function caixasDoc(d) {
+  const out = [];
+  d.campos.forEach(c => c.caixas.forEach(b => out.push({ ...b, g: GRUPO[c.id] || "cab", chave: "c:" + c.id, dica: `<b>${esc(c.campo)}</b><br>${esc(fmtValor(c))}${c.nota ? "<br>" + esc(c.nota) : ""}` })));
+  d.itens.forEach((it, i) => Object.entries(it.caixas).forEach(([col, bs]) => bs.forEach(b => out.push({ ...b, g: "item", chave: "i:" + i,
+    dica: `<b>${esc(it.material || "sem material")}</b> · ${esc(col)}<br>${esc(it.descricao)}${it.preco_nosso != null ? `<br>lançado: ${num(it.preco_nosso)} por ${esc(SOL[it.material]?.unidade || "")}` : ""}` }))));
+  d.alertas.forEach((a, i) => a.caixas.forEach(b => out.push({ ...b, g: "alerta", chave: "a:" + i, dica: `<b>Conferir</b><br>${esc(a.texto)}` })));
+  return out;
+}
+function desenharPagina() {
+  const d = DOCS[atual], pg = d.paginas[pagina];
+  const W = pg.w, H = pg.h;
+  // recorta a folha na altura em que há texto (a parte de baixo do A4 costuma estar vazia)
+  let y0 = 0, y1 = H;
+  if (pg.pedacos.length) {
+    y0 = Math.max(0, Math.min(...pg.pedacos.map(p => p.y - p.fs)) - 28);
+    y1 = Math.min(H, Math.max(...pg.pedacos.map(p => p.y)) + 32);
+  }
+  let s = `<svg viewBox="0 ${y0} ${W} ${y1 - y0}" role="img" aria-label="Página ${pagina + 1} de ${esc(d.arquivo)}">`;
+  if (pg.imagem) {
+    s += `<image href="${pg.imagem}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMin meet"/>`;
+    s += `<rect x="${W * 0.08}" y="${H * 0.62}" width="${W * 0.84}" height="58" rx="6" fill="#fff" stroke="var(--erro)"/>`;
+    s += `<text class="aviso-scan" x="${W / 2}" y="${H * 0.62 + 25}" text-anchor="middle">Página sem texto: é uma imagem escaneada.</text>`;
+    s += `<text x="${W / 2}" y="${H * 0.62 + 44}" text-anchor="middle" style="font:12px var(--sans);fill:var(--muted)">O programa não lê imagem: passar OCR ou digitar a proposta.</text>`;
+  }
+  for (const p of pg.pedacos)
+    s += `<text x="${p.x}" y="${p.y}" font-size="${p.fs}" font-family="${FAM[p.f]}"${p.b ? ' font-weight="700"' : ""}>${esc(p.t)}</text>`;
+  for (const b of caixasDoc(d).filter(b => b.p === pagina))
+    s += `<rect class="cx ${b.g}" data-chave="${b.chave}" data-dica="${esc(b.dica)}" x="${b.x - 2}" y="${b.y - 1}" width="${b.w + 4}" height="${b.h + 2}" rx="2"/>`;
+  $("folha").innerHTML = s + "</svg>";
+  $("paginas").innerHTML = d.paginas.map((_, i) => `<button data-p="${i}" aria-pressed="${i === pagina}">Página ${i + 1}</button>`).join("");
+}
+$("paginas").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { pagina = +b.dataset.p; desenharPagina(); } });
+
+/* destaque: campo/item/alerta <-> caixas na página */
+function focar(chave) {
+  const svg = $("folha").querySelector("svg");
+  document.querySelectorAll("[data-chave].on").forEach(el => el.classList.remove("on"));
+  if (!chave) { svg && svg.classList.remove("foco"); return; }
+  const d = DOCS[atual];
+  // se o valor está em outra página, troca de página
+  const alvo = caixasDoc(d).find(b => b.chave === chave);
+  if (alvo && alvo.p !== pagina) { pagina = alvo.p; desenharPagina(); }
+  const s2 = $("folha").querySelector("svg");
+  s2.classList.add("foco");
+  document.querySelectorAll(`[data-chave="${chave}"]`).forEach(el => el.classList.add("on"));
+}
+document.addEventListener("mouseover", e => { const el = e.target.closest("[data-chave]"); focar(el ? el.dataset.chave : null); });
+
+function fmtValor(c) {
+  const v = c.valor;
+  if (v == null) return c.id === "ipi" ? "por item" : "não encontrado";
+  if (c.id === "data" || c.id === "validade") return dt(v);
+  if (c.id === "frete") return v ? brl(v) : "R$ 0,00 (CIF)";
+  if (c.id === "total") return brl(v);
+  if (c.id === "ipi") return num(v) + "%";
+  if (c.id === "entrega") return v + " dias";
+  return v;
+}
+const SELO_CAMPO = { ok: ["s-ok", "ok"], conferir: ["s-conf", "conferir"], erro: ["s-erro", "erro"] };
+
+function painelLido() {
+  const d = DOCS[atual];
+  $("lido-titulo").textContent = d.fornecedor ? `O que foi lido · ${nomeCurto(d.fornecedor.nome)}` : "O que foi lido";
+  let h = "";
+  if (!d.campos.length && !d.itens.length) {
+    h += `<p class="vazio">Nada para ler: o PDF não tem camada de texto.</p>`;
+  } else {
+    h += `<h3>Cabeçalho e condições</h3><div class="campos">` + d.campos.map(c => `<div class="campo k-${GRUPO[c.id] || "cab"}" data-chave="c:${c.id}">
+      <span class="r">${esc(c.campo)} ${c.status !== "ok" ? selo(SELO_CAMPO[c.status]) : ""}</span>
+      <span class="v">${esc(fmtValor(c))}</span>
+      <span class="l">${c.lido ? `no PDF: “${esc(c.lido)}”` : ""}${c.nota ? (c.lido ? " · " : "") + esc(c.nota) : ""}</span></div>`).join("") + `</div>`;
+    h += `<h3>Itens</h3><div class="tabela"><table><thead><tr><th>Material</th><th>No PDF</th><th class="n">Lançado</th><th>Situação</th></tr></thead><tbody>` +
+      d.itens.map((it, i) => {
+        const s = SOL[it.material];
+        const como = it.ligado_por ? `${it.ligado_por === "código do cliente" ? "pelo código" : "pela descrição"}${it.ligado_por === "descrição" ? " · " + Math.round(it.confianca * 100) + "%" : ""}` : "";
+        return `<tr class="marca" data-chave="i:${i}">
+          <td><b>${esc(it.material || "—")}</b><span class="sub">${esc(s ? s.descricao : "")}${como ? " · " + como : ""}</span></td>
+          <td>${esc(it.descricao)}<span class="sub mono">${qtd(it.quantidade)} ${esc(it.unidade)} × ${it.preco != null ? num(it.preco) : "—"}</span></td>
+          <td class="n">${it.preco_nosso != null ? num(it.preco_nosso) : "—"}<span class="sub">${it.preco_nosso != null && s ? "por " + esc(s.unidade) : ""}</span></td>
+          <td>${selo(SELO_ITEM[it.status])}${it.avisos.length ? `<span class="sub">${it.avisos.map(esc).join("<br>")}</span>` : ""}</td></tr>`;
+      }).join("") + `</tbody></table></div>`;
+  }
+  h += `<h3>Para conferir</h3>`;
+  h += d.alertas.length ? `<ul class="alertas">` + d.alertas.map((a, i) => `<li data-chave="a:${i}">${selo(SELO_NIVEL[a.nivel])}<span>${esc(a.texto)}</span></li>`).join("") + `</ul>`
+    : `<p class="vazio">Nada a conferir: todas as contas batem.</p>`;
+  $("lido-corpo").innerHTML = h;
+}
+
+function escolher(i) {
+  atual = i; pagina = 0;
+  document.querySelectorAll(".doc").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
+  const d = DOCS[i];
+  $("pag-titulo").textContent = d.paginas.length > 1 ? "Páginas lidas" : "Página lida";
+  desenharPagina(); painelLido();
+}
+
+/* linhas lançadas */
+const fornNome = Object.fromEntries(DOCS.filter(d => d.fornecedor).map(d => [d.fornecedor.id, nomeCurto(d.fornecedor.nome)]));
+$("propostas").innerHTML = `<thead><tr><th>Fornecedor</th><th>Material</th><th class="n">Preço lançado</th><th>Pagamento</th><th class="n">Entrega</th><th class="n">Frete</th><th>Validade</th><th>Lido no PDF</th><th>Situação</th></tr></thead><tbody>` +
+  DADOS.propostas.map(p => `<tr>
+    <td>${esc(fornNome[p.fornecedor_id] || p.fornecedor_id)}<span class="sub mono">${esc(p.fornecedor_id)}</span></td>
+    <td><b>${esc(p.material_codigo)}</b><span class="sub">${esc(SOL[p.material_codigo]?.descricao || "")}</span></td>
+    <td class="n">${num(p.preco_unitario)}<span class="sub">por ${esc(SOL[p.material_codigo]?.unidade || "")}</span></td>
+    <td>${esc(p.condicao_pagamento)}</td><td class="n">${p.prazo_entrega_dias} dias</td>
+    <td class="n">${p.frete_total_proposta ? brl(p.frete_total_proposta) : "CIF"}</td><td>${dt(p.validade_proposta)}</td>
+    <td><span class="mono" style="font-size:12px">${esc(p._lido)}</span><span class="sub">${esc(p._descricao)}</span></td>
+    <td>${selo(SELO_ITEM[p._status])}${p._avisos ? `<span class="sub">${esc(p._avisos)}</span>` : ""}</td></tr>`).join("") + `</tbody>`;
+
+/* resultado do mapa */
+const M = DADOS.mapa;
+$("texto-mapa").textContent = M.texto;
+const fs = M.fornecedores;
+const preco = {};
+DADOS.propostas.forEach(p => { (preco[p.material_codigo] ||= {})[p.fornecedor_id] = p.preco_unitario; });
+$("matriz").innerHTML = `<thead><tr><th>Material</th><th class="n">Quantidade</th>${fs.map(f => `<th class="n">${esc(nomeCurto(f.nome))}<span class="sub" style="font-weight:400">${esc(f.condicao)} · ${f.prazo} dias</span></th>`).join("")}</tr></thead><tbody>` +
+  DADOS.solicitacao.itens.map(it => `<tr><td><b>${esc(it.codigo)}</b><span class="sub">${esc(it.descricao)} · precisa em ${dt(it.necessario)}</span></td>
+    <td class="n">${qtd(it.quantidade)} ${esc(it.unidade)}</td>
+    ${fs.map(f => { const v = preco[it.codigo]?.[f.id]; const atrasa = f.atrasa.includes(it.codigo);
+      return `<td class="n${M.escolha[it.codigo] === f.id ? " esc" : ""}" ${v != null ? `data-dica="${esc(nomeCurto(f.nome))} · ${esc(it.codigo)}<br>${num(v)} por ${esc(it.unidade)}${atrasa ? "<br>chega depois do necessário" : ""}"` : ""}>${v != null ? num(v) : "não cotou"}${atrasa ? '<span class="sub" style="color:var(--erro)">chega tarde</span>' : ""}</td>`; }).join("")}</tr>`).join("") +
+  `<tr><td><b>Total da proposta</b><span class="sub">com frete</span></td><td></td>${fs.map(f => `<td class="n"><b>${brl0(f.total)}</b></td>`).join("")}</tr></tbody>`;
+
+escolher(Math.max(0, DOCS.findIndex(d => d.status === "conferir")));
+</script>

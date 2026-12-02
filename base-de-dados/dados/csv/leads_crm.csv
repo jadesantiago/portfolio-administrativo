@@ -1,0 +1,321 @@
+﻿lead_id,data_entrada,empresa,contato,cidade,uf,origem,interesse,capacidade_desejada_t_h,valor_estimado,etapa,vendedor_id,data_ultimo_contato,motivo_perda,cliente_id
+L0001,2025-05-30,Avícola Buriti,Patrícia Lacerda Rocha,Montes Claros,MG,Feira agropecuária,Fábrica completa,3,944600.0,Perdido,V01,2025-08-04,Preço acima do concorrente,
+L0002,2025-09-11,Nutrição Animal Mata Verde,Daniel Dias Ferreira,Patos de Minas,MG,Site (formulário),Fábrica completa,8,622000.0,Perdido,V01,2025-10-23,Comprou equipamento usado,
+L0003,2025-06-16,Laticínios Alvorada Ltda.,Viviane Oliveira Machado,Lucas do Rio Verde,MT,WhatsApp,Peças de reposição,,4900.0,Ganho,V02,2025-08-01,,C0008
+L0004,2025-12-23,Suinocultura Alvorada,Daniel Santos Cardoso,Sorriso,MT,Indicação de cliente,Equipamento avulso,,105900.0,Perdido,V02,2026-03-12,Comprou equipamento usado,
+L0005,2025-06-19,Casa do Produtor Palmital,Vinícius Almeida Oliveira,Pitangui,MG,Site (formulário),Peças de reposição,,6800.0,Perdido,V01,2025-10-03,Prazo de entrega,
+L0006,2025-05-12,Cooperativa dos Produtores Mata Verde,Patrícia Vieira Lima,Barreiras,BA,Site (formulário),Equipamento avulso,,84100.0,Perdido,V03,2025-07-08,Sem retorno do cliente,
+L0007,2025-12-08,Agropecuária Santa Helena Ltda.,Otávio Nogueira Melo,Pará de Minas,MG,WhatsApp,Fábrica completa,30,355500.0,Ganho,V01,2026-02-25,,C0006
+L0008,2025-05-12,Laticínios Santa Helena,Vinícius Almeida Ribeiro,Divinópolis,MG,Feira agropecuária,Equipamento avulso,,114900.0,Perdido,V01,2025-09-05,Sem retorno do cliente,
+L0009,2026-04-14,Confinamento Lagoa Seca,Ana Rezende Ribeiro,Lavras,MG,WhatsApp,Fábrica completa,10,231200.0,Proposta enviada,V01,2026-06-14,,
+L0010,2025-04-11,Granja de Suínos Sucupira,Priscila Queiroz Oliveira,Montes Claros,MG,Site (formulário),Peças de reposição,,17900.0,Perdido,V01,2025-05-21,Sem retorno do cliente,
+L0011,2025-05-12,Agro Pontal,Lucas Rocha Andrade,Pará de Minas,MG,WhatsApp,Peças de reposição,,15100.0,Perdido,V01,2025-08-03,Preço acima do concorrente,
+L0012,2025-03-24,Avícola Lagoa Seca Ltda.,Débora Nogueira Rocha,Ribeirão Preto,SP,Feira agropecuária,Equipamento avulso,,78000.0,Ganho,V03,2025-07-18,,C0030
+L0013,2026-11-02,Nutrição Animal Bela Vista,Tatiane Souza Pinto,Lucas do Rio Verde,MT,WhatsApp,Peças de reposição,,6500.0,Proposta enviada,V02,2026-11-16,,
+L0014,2025-11-24,Cooperativa dos Produtores Capim Branco,Roberto Teixeira Rocha,Sorriso,MT,Site (formulário),Equipamento avulso,,18100.0,Proposta enviada,V02,2026-02-11,,
+L0015,2025-06-12,Suinocultura Pontal,Vinícius Melo Almeida,Pitangui,MG,Site (formulário),Equipamento avulso,,150500.0,Perdido,V01,2025-08-09,Comprou equipamento usado,
+L0016,2026-07-14,Nutrição Animal Pedra Branca,Roberto Andrade Fonseca,Patos de Minas,MG,Indicação de cliente,Fábrica completa,5,1146500.0,Perdido,V01,2026-11-11,Projeto adiado pelo cliente,
+L0017,2026-04-30,Rações Nova Aurora,Juliana Lacerda Moreira,Divinópolis,MG,WhatsApp,Peças de reposição,,4600.0,Perdido,V01,2026-06-17,Comprou equipamento usado,
+L0018,2026-08-24,Agropecuária Pedra Branca Ltda.,Fábio Pinto Almeida,Toledo,PR,Feira agropecuária,Equipamento avulso,,134300.0,Ganho,V03,2026-11-03,,C0019
+L0019,2025-12-29,Nutrição Animal Santa Helena,Priscila Oliveira Silva,Pará de Minas,MG,WhatsApp,Peças de reposição,,19700.0,Perdido,V01,2026-01-17,Prazo de entrega,
+L0020,2026-04-09,Nutrição Animal Sucupira Ltda.,Marcos Gomes Santos,Patos de Minas,MG,Prospecção ativa,Peças de reposição,,14600.0,Ganho,V01,2026-07-03,,C0031
+L0021,2025-03-13,Cooperativa dos Produtores Rio Claro,Renata Queiroz Souza,Pará de Minas,MG,WhatsApp,Equipamento avulso,,62000.0,Perdido,V01,2025-04-29,Sem retorno do cliente,
+L0022,2025-12-05,Confinamento Esperança,Lucas Duarte Silva,Pitangui,MG,Feira agropecuária,Peças de reposição,,8400.0,Perdido,V01,2026-03-25,Sem retorno do cliente,
+L0023,2026-11-02,Fazenda Santa Luzia,Diego Lacerda Campos,Linhares,ES,WhatsApp,Equipamento avulso,,103200.0,Proposta enviada,V03,2026-11-09,,
+L0024,2025-07-22,Cooperativa dos Produtores Vale Verde,Fábio Pinto Xavier,Toledo,PR,Site (formulário),Fábrica completa,8,1097600.0,Perdido,V03,2025-09-29,Preço acima do concorrente,
+L0025,2026-09-21,Agropecuária Pontal,Henrique Gomes Ribeiro,Araxá,MG,Site (formulário),Equipamento avulso,,17500.0,Perdido,V02,2026-10-28,Projeto adiado pelo cliente,
+L0026,2025-06-02,Avícola Santa Fé,Fábio Duarte Rocha,Dourados,MS,Site (formulário),Peças de reposição,,6300.0,Perdido,V02,2025-07-12,Prazo de entrega,
+L0027,2025-06-27,Agropecuária Água Limpa,Diego Rezende Dias,Ribeirão Preto,SP,Prospecção ativa,Fábrica completa,3,2551500.0,Perdido,V03,2025-10-21,Comprou equipamento usado,
+L0028,2026-08-04,Agro Serra Azul Ltda.,Eduarda Souza Oliveira,Itaúna,MG,Instagram,Peças de reposição,,25000.0,Ganho,V01,2026-08-29,,C0026
+L0029,2025-12-30,Fazenda Bela Vista,Isabela Queiroz Fonseca,Linhares,ES,Instagram,Fábrica completa,3,2549600.0,Negociação,V03,2026-02-28,,
+L0030,2026-03-17,Agro Três Irmãos,Fábio Lacerda Almeida,Uberlândia,MG,Site (formulário),Fábrica completa,10,2563500.0,Proposta enviada,V02,2026-06-26,,
+L0031,2026-07-06,Agropecuária Chapadão,Alexandre Ferreira Melo,Ituiutaba,MG,Site (formulário),Fábrica completa,5,1460300.0,Perdido,V02,2026-10-24,Projeto adiado pelo cliente,
+L0032,2026-01-26,Confinamento Campo Belo,Ana Martins Queiroz,Formiga,MG,Instagram,Peças de reposição,,3300.0,Perdido,V01,2026-04-11,Prazo de entrega,
+L0033,2026-09-14,Avícola Vereda,Tatiane Ribeiro Almeida,Ribeirão Preto,SP,Feira agropecuária,Fábrica completa,10,998000.0,Perdido,V03,2026-09-30,Preço acima do concorrente,
+L0034,2026-10-15,Casa do Produtor Três Irmãos,Isabela Duarte Almeida,Pará de Minas,MG,Site (formulário),Equipamento avulso,,25800.0,Perdido,V01,2026-11-17,Sem retorno do cliente,
+L0035,2026-01-07,Casa do Produtor Ouro Verde,Cristiano Fonseca Barbosa,Dourados,MS,Feira agropecuária,Fábrica completa,2,1653300.0,Perdido,V02,2026-01-12,Comprou equipamento usado,
+L0036,2026-07-20,Granja de Suínos Jatobá,Priscila Freitas Costa,Pará de Minas,MG,Feira agropecuária,Equipamento avulso,,65400.0,Perdido,V01,2026-10-05,Preço acima do concorrente,
+L0037,2025-02-19,Suinocultura Buriti Ltda.,Ana Freitas Xavier,Bom Despacho,MG,WhatsApp,Equipamento avulso,,91100.0,Ganho,V01,2025-06-17,,C0067
+L0038,2025-04-22,Suinocultura Barreiro,Vinícius Dias Guimarães,Presidente Prudente,SP,Prospecção ativa,Fábrica completa,20,545600.0,Perdido,V03,2025-07-01,Comprou equipamento usado,
+L0039,2025-10-14,Nutrição Animal São José Ltda.,Renata Moreira Barbosa,Paracatu,MG,Prospecção ativa,Fábrica completa,30,1852700.0,Ganho,V01,2025-11-21,,C0064
+L0040,2026-09-29,Rações Lagoa Seca,Juliana Pinto Moreira,Toledo,PR,WhatsApp,Equipamento avulso,,71300.0,Perdido,V03,2026-11-25,Projeto adiado pelo cliente,
+L0041,2025-10-15,Agro Primavera Ltda.,Vinícius Fonseca Vieira,Uberaba,MG,WhatsApp,Equipamento avulso,,39900.0,Ganho,V02,2025-11-08,,C0012
+L0042,2025-08-15,Nutrição Animal Santa Fé Ltda.,João Nogueira Barbosa,Uberlândia,MG,WhatsApp,Peças de reposição,,7900.0,Ganho,V02,2025-10-18,,C0069
+L0043,2025-09-22,Suinocultura Chapadão,Marcos Andrade Moreira,Pará de Minas,MG,Site (formulário),Fábrica completa,30,1968400.0,Perdido,V01,2025-10-13,Sem retorno do cliente,
+L0044,2025-04-02,Suinocultura Sol Nascente,Henrique Melo Santos,Ribeirão Preto,SP,Feira agropecuária,Peças de reposição,,7500.0,Perdido,V03,2025-06-04,Preço acima do concorrente,
+L0045,2026-09-14,Agropecuária Esperança Ltda.,Eduarda Lima Santos,Rondonópolis,MT,Indicação de cliente,Fábrica completa,30,589700.0,Ganho,V02,2026-09-16,,C0054
+L0046,2026-10-06,Agropecuária Alvorada,Bruno Melo Pinto,Toledo,PR,Site (formulário),Peças de reposição,,16900.0,Proposta enviada,V03,2026-11-27,,
+L0047,2026-07-06,Cooperativa Agropecuária de Pará de Minas,Otávio Dias Cardoso,Pitangui,MG,Indicação de cliente,Equipamento avulso,,83600.0,Ganho,V01,2026-07-22,,C0072
+L0048,2025-09-08,Agro Monte Alegre,Diego Fonseca Lacerda,Uberlândia,MG,Site (formulário),Equipamento avulso,,130900.0,Perdido,V02,2025-11-04,Financiamento negado,
+L0049,2026-01-06,Granja Ipê Amarelo,Carla Campos Gomes,Barreiras,BA,Feira agropecuária,Equipamento avulso,,167100.0,Perdido,V03,2026-03-09,Preço acima do concorrente,
+L0050,2026-11-02,Cooperativa dos Produtores Santa Helena,Roberto Ribeiro Almeida,Uberaba,MG,WhatsApp,Fábrica completa,3,1836300.0,Proposta enviada,V02,2026-11-23,,
+L0051,2026-03-30,Nutrição Animal Nova Aurora Ltda.,Vanessa Lima Queiroz,Luís Eduardo Magalhães,BA,Indicação de cliente,Equipamento avulso,,83800.0,Ganho,V03,2026-05-08,,C0074
+L0052,2026-10-23,Casa do Produtor Pontal,Wagner Rezende Rocha,Uberaba,MG,Indicação de cliente,Equipamento avulso,,141100.0,Qualificado,V02,2026-11-26,,
+L0053,2025-06-12,Fazenda Cachoeira,Carla Dias Fonseca,Uberlândia,MG,Instagram,Fábrica completa,2,2170700.0,Perdido,V02,2025-08-16,Financiamento negado,
+L0054,2025-02-10,Granja de Suínos Paraíso,Camila Costa Campos,Uberlândia,MG,Prospecção ativa,Equipamento avulso,,23100.0,Proposta enviada,V02,2025-05-01,,
+L0055,2026-01-27,Fazenda Monte Alegre,Eduarda Melo Silva,Cascavel,PR,Prospecção ativa,Equipamento avulso,,97100.0,Perdido,V03,2026-02-19,Financiamento negado,
+L0056,2025-03-24,Nutrição Animal Campo Belo,Débora Melo Xavier,Itaúna,MG,Site (formulário),Peças de reposição,,24100.0,Perdido,V01,2025-05-26,Comprou equipamento usado,
+L0057,2025-03-31,Rações Santa Helena,Viviane Oliveira Martins,Bom Despacho,MG,WhatsApp,Equipamento avulso,,28000.0,Perdido,V01,2025-06-02,Projeto adiado pelo cliente,
+L0058,2025-07-09,Confinamento Pontal Ltda.,Camila Duarte Souza,Patos de Minas,MG,Feira agropecuária,Peças de reposição,,15800.0,Ganho,V01,2025-07-29,,C0011
+L0059,2025-06-02,Nutrição Animal Pontal,Leandro Fonseca Lima,Pará de Minas,MG,Indicação de cliente,Peças de reposição,,15500.0,Negociação,V01,2025-06-26,,
+L0060,2025-01-30,Rações Pontal Ltda.,Viviane Campos Silva,Rio Verde,GO,Prospecção ativa,Peças de reposição,,9100.0,Ganho,V02,2025-05-17,,C0002
+L0061,2026-09-22,Fazenda Vale Verde,Patrícia Lima Vieira,Patos de Minas,MG,Prospecção ativa,Peças de reposição,,15400.0,Perdido,V01,2026-10-12,Comprou equipamento usado,
+L0062,2025-02-21,Casa do Produtor Lagoa Seca,Sérgio Silva Lacerda,Unaí,MG,Feira agropecuária,Fábrica completa,10,1318400.0,Perdido,V01,2025-04-09,Preço acima do concorrente,
+L0063,2025-11-13,Avícola Santa Luzia Ltda.,Sérgio Rocha Silva,Governador Valadares,MG,Instagram,Fábrica completa,3,1653800.0,Ganho,V01,2025-12-02,,C0024
+L0064,2025-12-22,Granja Bom Jardim,Marcos Lima Cardoso,Governador Valadares,MG,WhatsApp,Equipamento avulso,,96300.0,Negociação,V01,2026-02-07,,
+L0065,2025-09-17,Cooperativa dos Produtores Esperança,Gabriela Silva Rocha,Divinópolis,MG,WhatsApp,Equipamento avulso,,134300.0,Perdido,V01,2025-12-27,Sem retorno do cliente,
+L0066,2026-05-18,Agropecuária Horizonte,Natália Dias Guimarães,Paracatu,MG,WhatsApp,Equipamento avulso,,110800.0,Perdido,V01,2026-05-20,Projeto adiado pelo cliente,
+L0067,2026-05-25,Avícola Mata Verde Ltda.,Ana Fonseca Almeida,Ribeirão Preto,SP,WhatsApp,Equipamento avulso,,108200.0,Ganho,V03,2026-08-18,,C0071
+L0068,2025-04-18,Nutrição Animal Vereda,Wesley Barbosa Nogueira,Linhares,ES,Indicação de cliente,Fábrica completa,5,359500.0,Perdido,V03,2025-08-10,Projeto adiado pelo cliente,
+L0069,2026-06-22,Cooperativa dos Produtores Jatobá,Renata Teixeira Cardoso,Patos de Minas,MG,Site (formulário),Fábrica completa,3,2310500.0,Perdido,V01,2026-10-07,Prazo de entrega,
+L0070,2025-02-27,Cooperativa Agropecuária de Governador Valadares,Viviane Campos Fonseca,Itaúna,MG,Instagram,Peças de reposição,,19600.0,Ganho,V01,2025-05-13,,C0028
+L0071,2025-02-24,Cooperativa dos Produtores Santa Luzia,Viviane Silva Martins,Unaí,MG,WhatsApp,Equipamento avulso,,38500.0,Proposta enviada,V01,2025-04-12,,
+L0072,2026-09-14,Suinocultura Santa Fé,Gabriela Campos Gomes,Jataí,GO,Site (formulário),Peças de reposição,,19600.0,Perdido,V02,2026-10-29,Sem retorno do cliente,
+L0073,2025-04-15,Casa do Produtor Pedra Branca Ltda.,Otávio Santos Machado,Itaúna,MG,Feira agropecuária,Fábrica completa,8,1874200.0,Ganho,V01,2025-05-26,,C0062
+L0074,2025-03-17,Rações Capim Branco,Camila Xavier Lacerda,Rondonópolis,MT,Feira agropecuária,Peças de reposição,,6300.0,Perdido,V02,2025-04-29,Prazo de entrega,
+L0075,2026-08-21,Avícola São José,Patrícia Lima Almeida,Rio Verde,GO,Indicação de cliente,Fábrica completa,20,2072200.0,Perdido,V02,2026-10-17,Preço acima do concorrente,
+L0076,2026-08-24,Agro Sol Nascente,Roberto Xavier Dias,Uberlândia,MG,Instagram,Equipamento avulso,,151500.0,Negociação,V02,2026-11-01,,
+L0077,2026-11-18,Granja Gameleira,Eduarda Pinto Santos,Montes Claros,MG,Prospecção ativa,Fábrica completa,30,992700.0,Qualificado,V01,2026-11-21,,
+L0078,2025-04-28,Rações Bom Jardim,Tatiane Xavier Guimarães,Divinópolis,MG,Site (formulário),Peças de reposição,,8700.0,Proposta enviada,V01,2025-07-18,,
+L0079,2026-04-27,Avícola Recanto Ltda.,Wesley Duarte Freitas,Pará de Minas,MG,WhatsApp,Equipamento avulso,,38800.0,Ganho,V01,2026-05-12,,C0041
+L0080,2026-06-01,Confinamento Ouro Verde,Carla Teixeira Machado,Bom Despacho,MG,Instagram,Equipamento avulso,,76500.0,Perdido,V01,2026-09-29,Projeto adiado pelo cliente,
+L0081,2026-03-16,Cooperativa dos Produtores São José,Alexandre Machado Lima,Cascavel,PR,Instagram,Equipamento avulso,,38500.0,Perdido,V03,2026-05-09,Preço acima do concorrente,
+L0082,2026-08-17,Suinocultura Vale Verde,Luciana Guimarães Souza,Cascavel,PR,Instagram,Equipamento avulso,,58900.0,Proposta enviada,V03,2026-08-22,,
+L0083,2026-05-06,Agro Água Limpa,Viviane Teixeira Costa,Paracatu,MG,Site (formulário),Peças de reposição,,16900.0,Perdido,V01,2026-06-24,Sem retorno do cliente,
+L0084,2026-07-09,Granja Jatobá Ltda.,Fernanda Campos Lacerda,Uberlândia,MG,Site (formulário),Fábrica completa,20,1745900.0,Ganho,V02,2026-10-29,,C0049
+L0085,2026-01-26,Fazenda São José,Aline Barbosa Almeida,Governador Valadares,MG,Indicação de cliente,Peças de reposição,,14200.0,Perdido,V01,2026-04-10,Prazo de entrega,
+L0086,2026-03-30,Suinocultura Horizonte,Aline Rocha Silva,Unaí,MG,Site (formulário),Fábrica completa,1,1938800.0,Negociação,V01,2026-07-24,,
+L0087,2026-03-16,Rações Mata Verde,Cristiano Costa Almeida,Itaúna,MG,Indicação de cliente,Peças de reposição,,21700.0,Perdido,V01,2026-06-10,Preço acima do concorrente,
+L0088,2026-07-28,Confinamento Vale Verde,Fernanda Costa Martins,Itaúna,MG,WhatsApp,Equipamento avulso,,39100.0,Perdido,V01,2026-08-22,Financiamento negado,
+L0089,2026-06-29,Cooperativa Agropecuária de Governador Valadares,Tatiane Ribeiro Costa,Lavras,MG,WhatsApp,Equipamento avulso,,140300.0,Ganho,V01,2026-07-04,,C0028
+L0090,2026-02-10,Granja Jatobá Ltda.,Kátia Cardoso Ribeiro,Araxá,MG,Site (formulário),Peças de reposição,,15300.0,Ganho,V02,2026-03-21,,C0049
+L0091,2025-03-25,Rações Jatobá,Camila Melo Nogueira,Cascavel,PR,Site (formulário),Equipamento avulso,,15400.0,Perdido,V03,2025-04-06,Preço acima do concorrente,
+L0092,2026-08-17,Avícola Jatobá,Henrique Vieira Lima,Pará de Minas,MG,Indicação de cliente,Peças de reposição,,6300.0,Negociação,V01,2026-10-27,,
+L0093,2026-11-05,Rações Buriti,Ana Martins Guimarães,Ribeirão Preto,SP,WhatsApp,Fábrica completa,2,1669100.0,Proposta enviada,V03,2026-11-17,,
+L0094,2026-09-09,Nutrição Animal Buriti,Mariana Souza Lima,Bom Despacho,MG,Feira agropecuária,Equipamento avulso,,110100.0,Perdido,V01,2026-10-19,Comprou equipamento usado,
+L0095,2025-02-03,Laticínios São José Ltda.,Carla Ferreira Martins,Patos de Minas,MG,Site (formulário),Equipamento avulso,,68200.0,Ganho,V01,2025-02-20,,C0043
+L0096,2026-08-17,Cooperativa dos Produtores Santa Fé,Roberto Rezende Fonseca,Patos de Minas,MG,Prospecção ativa,Peças de reposição,,12000.0,Perdido,V01,2026-08-26,Prazo de entrega,
+L0097,2025-12-22,Granja Chapadão,Otávio Costa Silva,Uberlândia,MG,Site (formulário),Peças de reposição,,19800.0,Perdido,V02,2026-04-13,Prazo de entrega,
+L0098,2025-03-03,Agropecuária Pedra Branca Ltda.,Larissa Xavier Souza,Toledo,PR,Feira agropecuária,Peças de reposição,,7200.0,Ganho,V03,2025-05-11,,C0019
+L0099,2025-12-26,Agropecuária Recanto Ltda.,Kátia Souza Guimarães,Goiânia,GO,Feira agropecuária,Peças de reposição,,10400.0,Ganho,V02,2026-01-09,,C0058
+L0100,2025-09-18,Agropecuária Estrela do Sul,Mariana Souza Rocha,Luís Eduardo Magalhães,BA,Feira agropecuária,Fábrica completa,8,746400.0,Perdido,V03,2026-01-01,Sem retorno do cliente,
+L0101,2026-01-22,Casa do Produtor Sucupira,Wagner Pinto Moreira,Divinópolis,MG,Feira agropecuária,Equipamento avulso,,78300.0,Perdido,V01,2026-03-02,Preço acima do concorrente,
+L0102,2025-01-20,Nutrição Animal São José Ltda.,Tatiane Pinto Rocha,Lavras,MG,WhatsApp,Peças de reposição,,18800.0,Ganho,V01,2025-04-22,,C0064
+L0103,2025-02-07,Nutrição Animal Santa Fé Ltda.,Thiago Machado Teixeira,Governador Valadares,MG,Indicação de cliente,Peças de reposição,,7400.0,Ganho,V01,2025-04-23,,C0069
+L0104,2025-06-09,Agro Rio Claro,Priscila Queiroz Cardoso,Uberlândia,MG,WhatsApp,Peças de reposição,,22100.0,Perdido,V02,2025-08-29,Financiamento negado,
+L0105,2026-01-22,Granja Nova Aurora,Henrique Fonseca Rocha,Pitangui,MG,Indicação de cliente,Fábrica completa,5,2376900.0,Proposta enviada,V01,2026-05-18,,
+L0106,2026-02-16,Laticínios Estrela do Sul,Daniel Lima Machado,Unaí,MG,Feira agropecuária,Fábrica completa,1,982000.0,Perdido,V01,2026-06-13,Comprou equipamento usado,
+L0107,2025-05-26,Granja Buriti – Lucas Vieira Fonseca,Eduarda Vieira Costa,Jataí,GO,Site (formulário),Peças de reposição,,13700.0,Ganho,V02,2025-07-24,,C0038
+L0108,2025-08-01,Agropecuária Três Irmãos Ltda.,Vanessa Gomes Xavier,Itaúna,MG,WhatsApp,Fábrica completa,8,238400.0,Ganho,V01,2025-11-15,,C0016
+L0109,2025-03-03,Avícola Paraíso,Eduarda Campos Duarte,Toledo,PR,Prospecção ativa,Fábrica completa,1,2211600.0,Proposta enviada,V03,2025-06-01,,
+L0110,2026-08-19,Cooperativa Agropecuária de Pará de Minas,Márcio Silva Barbosa,Bom Despacho,MG,WhatsApp,Equipamento avulso,,70400.0,Ganho,V01,2026-10-15,,C0072
+L0111,2025-02-10,Laticínios Horizonte,Aline Guimarães Andrade,Unaí,MG,WhatsApp,Peças de reposição,,14100.0,Perdido,V01,2025-02-24,Projeto adiado pelo cliente,
+L0112,2025-09-16,Granja de Suínos Capim Branco,Sabrina Ferreira Ribeiro,Lavras,MG,Site (formulário),Equipamento avulso,,123800.0,Perdido,V01,2025-11-14,Preço acima do concorrente,
+L0113,2025-09-16,Suinocultura Bela Vista,Paulo Freitas Andrade,Governador Valadares,MG,Indicação de cliente,Equipamento avulso,,121700.0,Perdido,V01,2025-10-11,Projeto adiado pelo cliente,
+L0114,2025-07-07,Agro Alvorada,Henrique Ferreira Duarte,Pitangui,MG,Prospecção ativa,Fábrica completa,20,660400.0,Proposta enviada,V01,2025-09-23,,
+L0115,2026-02-11,Fazenda Nova Aurora,Diego Rocha Queiroz,Pará de Minas,MG,Site (formulário),Fábrica completa,20,1924000.0,Perdido,V01,2026-04-15,Financiamento negado,
+L0116,2025-02-17,Granja de Suínos Horizonte,Fábio Cardoso Dias,Uberlândia,MG,Indicação de cliente,Fábrica completa,10,2320700.0,Perdido,V02,2025-04-19,Projeto adiado pelo cliente,
+L0117,2026-04-20,Casa do Produtor Rio Claro Ltda.,Viviane Cardoso Ribeiro,Ribeirão Preto,SP,Instagram,Equipamento avulso,,62100.0,Ganho,V03,2026-06-30,,C0078
+L0118,2025-09-15,Agropecuária São José,Marcos Fonseca Duarte,Luís Eduardo Magalhães,BA,Feira agropecuária,Fábrica completa,10,1509000.0,Perdido,V03,2025-10-29,Comprou equipamento usado,
+L0119,2025-09-15,Cooperativa dos Produtores Água Limpa,Vinícius Campos Martins,Patos de Minas,MG,Prospecção ativa,Peças de reposição,,16100.0,Negociação,V01,2025-11-08,,
+L0120,2026-07-31,Laticínios Chapadão,Henrique Rocha Freitas,Rio Verde,GO,Indicação de cliente,Peças de reposição,,24300.0,Perdido,V02,2026-09-30,Projeto adiado pelo cliente,
+L0121,2025-04-22,Granja Santa Helena Ltda.,Roberto Martins Vieira,Divinópolis,MG,Site (formulário),Equipamento avulso,,106800.0,Ganho,V01,2025-05-04,,C0046
+L0122,2025-01-15,Agropecuária Pedra Branca Ltda.,Wagner Dias Ribeiro,Toledo,PR,Site (formulário),Equipamento avulso,,178800.0,Ganho,V03,2025-02-09,,C0019
+L0123,2026-09-15,Confinamento Rio Claro Ltda.,Otávio Nogueira Vieira,Paracatu,MG,WhatsApp,Peças de reposição,,4900.0,Ganho,V01,2026-11-17,,C0020
+L0124,2026-02-05,Confinamento Sucupira,Wagner Almeida Melo,Uberaba,MG,WhatsApp,Fábrica completa,20,613800.0,Negociação,V02,2026-03-11,,
+L0125,2025-01-16,Agropecuária Ouro Verde – Isabela Pinto Silva,Renata Machado Barbosa,Patos de Minas,MG,Site (formulário),Fábrica completa,20,2508500.0,Ganho,V01,2025-04-18,,C0076
+L0126,2025-03-17,Granja de Suínos Santa Helena,Juliana Souza Oliveira,Itaúna,MG,Site (formulário),Equipamento avulso,,131400.0,Perdido,V01,2025-06-08,Prazo de entrega,
+L0127,2026-09-07,Laticínios Pontal – Luciana Silva Andrade,Carla Fonseca Melo,Uberaba,MG,Site (formulário),Equipamento avulso,,78200.0,Ganho,V02,2026-11-08,,C0070
+L0128,2026-01-07,Avícola Bela Vista,Daniel Martins Barbosa,Pará de Minas,MG,Site (formulário),Equipamento avulso,,50100.0,Perdido,V01,2026-02-03,Sem retorno do cliente,
+L0129,2026-06-01,Granja de Suínos Pontal,Sabrina Costa Duarte,Uberlândia,MG,Instagram,Equipamento avulso,,59500.0,Perdido,V02,2026-09-24,Prazo de entrega,
+L0130,2025-09-09,Rações Gameleira,Juliana Teixeira Gomes,Toledo,PR,Indicação de cliente,Peças de reposição,,21400.0,Proposta enviada,V03,2025-12-20,,
+L0131,2026-10-01,Confinamento Monte Alegre,Fernanda Andrade Fonseca,Uberlândia,MG,Site (formulário),Peças de reposição,,22000.0,Proposta enviada,V02,2026-11-15,,
+L0132,2026-02-25,Laticínios Água Limpa Ltda.,Daniel Vieira Gomes,Lucas do Rio Verde,MT,Site (formulário),Equipamento avulso,,29500.0,Ganho,V02,2026-03-16,,C0015
+L0133,2025-12-01,Fazenda Serra Azul Ltda.,Diego Xavier Duarte,Paracatu,MG,WhatsApp,Peças de reposição,,6300.0,Ganho,V01,2026-01-18,,C0063
+L0134,2025-06-16,Cooperativa dos Produtores Sucupira,Marcos Rezende Guimarães,Jataí,GO,Indicação de cliente,Fábrica completa,5,920000.0,Perdido,V02,2025-08-03,Preço acima do concorrente,
+L0135,2025-06-30,Agropecuária Ouro Verde – Isabela Pinto Silva,Larissa Lacerda Rezende,Divinópolis,MG,Feira agropecuária,Peças de reposição,,5500.0,Ganho,V01,2025-07-04,,C0076
+L0136,2025-01-28,Rações Primavera,Priscila Dias Cardoso,Pitangui,MG,WhatsApp,Equipamento avulso,,156600.0,Perdido,V01,2025-02-10,Prazo de entrega,
+L0137,2026-05-04,Granja Pontal,Aline Xavier Costa,Lavras,MG,WhatsApp,Fábrica completa,8,643400.0,Perdido,V01,2026-06-26,Projeto adiado pelo cliente,
+L0138,2025-04-24,Granja Santa Luzia,Natália Guimarães Costa,Pará de Minas,MG,Instagram,Fábrica completa,8,1716900.0,Perdido,V01,2025-04-25,Projeto adiado pelo cliente,
+L0139,2026-06-15,Laticínios Rio Claro,Wagner Silva Oliveira,Dourados,MS,WhatsApp,Equipamento avulso,,74900.0,Perdido,V02,2026-08-09,Financiamento negado,
+L0140,2026-11-26,Agropecuária Serra Azul,Kátia Pinto Machado,Pará de Minas,MG,Site (formulário),Equipamento avulso,,67000.0,Qualificado,V01,2026-11-30,,
+L0141,2025-04-09,Suinocultura Rio Claro,Sérgio Melo Lima,Unaí,MG,WhatsApp,Fábrica completa,8,282100.0,Perdido,V01,2025-05-26,Prazo de entrega,
+L0142,2026-08-07,Confinamento Nova Aurora Ltda.,Paulo Silva Lima,Unaí,MG,Site (formulário),Fábrica completa,15,725300.0,Ganho,V01,2026-08-11,,C0009
+L0143,2025-12-02,Granja Santa Fé Ltda.,Aline Fonseca Vieira,Lavras,MG,WhatsApp,Peças de reposição,,18100.0,Ganho,V01,2026-01-13,,C0040
+L0144,2025-03-28,Avícola Santa Luzia Ltda.,Eduarda Machado Rocha,Formiga,MG,WhatsApp,Peças de reposição,,7100.0,Ganho,V01,2025-06-04,,C0024
+L0145,2026-08-24,Cooperativa dos Produtores Chapadão,Sabrina Duarte Queiroz,Presidente Prudente,SP,Indicação de cliente,Peças de reposição,,20400.0,Perdido,V03,2026-08-24,Sem retorno do cliente,
+L0146,2025-05-21,Nutrição Animal Chapadão,Renata Dias Souza,Cascavel,PR,WhatsApp,Equipamento avulso,,100000.0,Proposta enviada,V03,2025-07-11,,
+L0147,2025-08-26,Granja de Suínos Rio Claro Ltda.,Bruno Melo Moreira,Sorriso,MT,Indicação de cliente,Equipamento avulso,,96400.0,Ganho,V02,2025-10-21,,C0044
+L0148,2026-02-17,Agro Estrela do Sul,Camila Campos Moreira,Unaí,MG,WhatsApp,Peças de reposição,,18100.0,Perdido,V01,2026-04-02,Comprou equipamento usado,
+L0149,2025-03-06,Casa do Produtor Rio Claro Ltda.,Cristiano Gomes Barbosa,Ribeirão Preto,SP,Feira agropecuária,Equipamento avulso,,40700.0,Ganho,V03,2025-04-22,,C0078
+L0150,2025-10-29,Suinocultura Esperança,Eduarda Almeida Fonseca,Patos de Minas,MG,WhatsApp,Peças de reposição,,17300.0,Perdido,V01,2026-01-04,Projeto adiado pelo cliente,
+L0151,2026-06-01,Agro Vale Verde,Fábio Melo Queiroz,Pará de Minas,MG,Feira agropecuária,Peças de reposição,,12600.0,Perdido,V01,2026-06-20,Projeto adiado pelo cliente,
+L0152,2026-04-02,Agro Bela Vista,Carla Nogueira Dias,Paracatu,MG,WhatsApp,Fábrica completa,20,721300.0,Perdido,V01,2026-05-21,Sem retorno do cliente,
+L0153,2025-01-22,Granja Capim Branco,Daniel Oliveira Rezende,Rio Verde,GO,Indicação de cliente,Equipamento avulso,,157800.0,Perdido,V02,2025-04-15,Prazo de entrega,
+L0154,2026-07-13,Agropecuária Boa Vista,Cristiano Oliveira Dias,Unaí,MG,Site (formulário),Peças de reposição,,15100.0,Perdido,V01,2026-09-14,Projeto adiado pelo cliente,
+L0155,2025-08-21,Nutrição Animal Estrela do Sul,Natália Lima Rocha,Pará de Minas,MG,Indicação de cliente,Peças de reposição,,16400.0,Perdido,V01,2025-12-15,Preço acima do concorrente,
+L0156,2026-10-12,Confinamento Cachoeira,Bruno Lacerda Fonseca,Jataí,GO,Site (formulário),Peças de reposição,,18000.0,Proposta enviada,V02,2026-11-12,,
+L0157,2026-04-15,Fazenda Alvorada Ltda.,Lucas Teixeira Lacerda,Uberlândia,MG,Prospecção ativa,Peças de reposição,,18900.0,Ganho,V02,2026-05-06,,C0003
+L0158,2026-05-25,Fazenda Paraíso,Camila Moreira Pinto,Luís Eduardo Magalhães,BA,Indicação de cliente,Equipamento avulso,,70400.0,Perdido,V03,2026-08-30,Comprou equipamento usado,
+L0159,2025-02-24,Agropecuária Vale Verde Ltda.,Diego Dias Machado,Montes Claros,MG,WhatsApp,Peças de reposição,,22000.0,Ganho,V01,2025-05-09,,C0039
+L0160,2025-05-20,Agro Santa Helena,Patrícia Teixeira Machado,Rondonópolis,MT,Instagram,Peças de reposição,,9500.0,Perdido,V02,2025-08-19,Projeto adiado pelo cliente,
+L0161,2025-05-21,Granja de Suínos Rio Claro Ltda.,Camila Dias Cardoso,Lucas do Rio Verde,MT,Indicação de cliente,Fábrica completa,3,1374800.0,Ganho,V02,2025-05-29,,C0044
+L0162,2026-11-06,Cooperativa dos Produtores Palmital,Ana Barbosa Lacerda,Sorriso,MT,WhatsApp,Peças de reposição,,6300.0,Proposta enviada,V02,2026-11-10,,
+L0163,2025-02-19,Agro Serra Azul Ltda.,Carla Queiroz Pinto,Bom Despacho,MG,Site (formulário),Equipamento avulso,,119200.0,Ganho,V01,2025-04-19,,C0026
+L0164,2025-08-29,Confinamento Santa Helena,Leandro Santos Lima,Dourados,MS,Site (formulário),Peças de reposição,,23500.0,Negociação,V02,2025-09-18,,
+L0165,2026-02-26,Rações Horizonte,Leandro Santos Ferreira,Pará de Minas,MG,Instagram,Peças de reposição,,9000.0,Perdido,V01,2026-05-26,Comprou equipamento usado,
+L0166,2025-03-03,Cooperativa dos Produtores Sol Nascente,Daniel Lima Martins,Rondonópolis,MT,Site (formulário),Equipamento avulso,,21200.0,Perdido,V02,2025-06-24,Prazo de entrega,
+L0167,2025-03-24,Rações Campo Belo,Bruno Xavier Melo,Rondonópolis,MT,Instagram,Equipamento avulso,,43200.0,Perdido,V02,2025-07-12,Financiamento negado,
+L0168,2026-10-19,Fazenda Bom Jardim,Kátia Cardoso Pinto,Lavras,MG,Indicação de cliente,Equipamento avulso,,139200.0,Negociação,V01,2026-11-06,,
+L0169,2026-08-19,Cooperativa dos Produtores Horizonte,Camila Dias Campos,Uberlândia,MG,Prospecção ativa,Equipamento avulso,,80300.0,Perdido,V02,2026-09-21,Projeto adiado pelo cliente,
+L0170,2026-09-02,Agro Gameleira,Tatiane Costa Silva,Dourados,MS,Indicação de cliente,Fábrica completa,15,661900.0,Perdido,V02,2026-09-30,Comprou equipamento usado,
+L0171,2025-11-17,Avícola Santa Luzia Ltda.,Gustavo Almeida Duarte,Uberlândia,MG,Prospecção ativa,Fábrica completa,8,1347700.0,Ganho,V02,2026-02-22,,C0024
+L0172,2026-08-24,Agropecuária Pedra Branca Ltda.,Kátia Guimarães Freitas,Cascavel,PR,WhatsApp,Peças de reposição,,23500.0,Ganho,V03,2026-09-10,,C0019
+L0173,2025-06-23,Granja de Suínos Boa Vista,Vinícius Lacerda Lima,Itaúna,MG,WhatsApp,Peças de reposição,,24200.0,Proposta enviada,V01,2025-07-20,,
+L0174,2025-03-24,Granja Buriti – Lucas Vieira Fonseca,Vinícius Machado Lima,Rio Verde,GO,Site (formulário),Peças de reposição,,16900.0,Ganho,V02,2025-04-16,,C0038
+L0175,2025-09-02,Confinamento Pontal Ltda.,Patrícia Ribeiro Vieira,Lavras,MG,Indicação de cliente,Peças de reposição,,15900.0,Ganho,V01,2025-12-30,,C0011
+L0176,2026-01-05,Laticínios Aroeira,Priscila Fonseca Souza,Lavras,MG,Instagram,Equipamento avulso,,173900.0,Perdido,V01,2026-01-29,Preço acima do concorrente,
+L0177,2026-11-02,Cooperativa dos Produtores Primavera,Kátia Barbosa Vieira,Itaúna,MG,Indicação de cliente,Equipamento avulso,,165000.0,Proposta enviada,V01,2026-11-24,,
+L0178,2025-05-05,Fazenda Ouro Verde Ltda.,Carla Gomes Ribeiro,Rio Verde,GO,WhatsApp,Equipamento avulso,,169600.0,Ganho,V02,2025-07-03,,C0001
+L0179,2026-09-14,Fazenda Capim Branco Ltda.,Rafael Lacerda Ribeiro,Uberlândia,MG,WhatsApp,Equipamento avulso,,109800.0,Ganho,V02,2026-11-04,,C0045
+L0180,2026-03-20,Granja de Suínos Vale Verde,Sérgio Cardoso Nogueira,Dourados,MS,Site (formulário),Equipamento avulso,,89500.0,Perdido,V02,2026-06-01,Preço acima do concorrente,
+L0181,2025-05-26,Granja São José,Otávio Rezende Gomes,Pará de Minas,MG,Feira agropecuária,Peças de reposição,,13900.0,Perdido,V01,2025-07-29,Sem retorno do cliente,
+L0182,2026-05-20,Confinamento Jatobá,Leandro Melo Barbosa,Linhares,ES,Site (formulário),Fábrica completa,15,1850700.0,Ganho,V03,2026-05-31,,
+L0183,2026-03-02,Rações Barreiro Ltda.,Sérgio Andrade Guimarães,Uberlândia,MG,Indicação de cliente,Peças de reposição,,11100.0,Ganho,V02,2026-05-21,,C0052
+L0184,2025-11-05,Laticínios São José Ltda.,Simone Moreira Santos,Divinópolis,MG,Indicação de cliente,Peças de reposição,,24400.0,Ganho,V01,2025-12-16,,C0043
+L0185,2026-10-19,Nutrição Animal Esperança,Débora Ribeiro Rezende,Ituiutaba,MG,Feira agropecuária,Fábrica completa,15,856200.0,Perdido,V02,2026-11-17,Preço acima do concorrente,
+L0186,2025-07-14,Granja de Suínos Alvorada,Larissa Santos Rocha,Governador Valadares,MG,Site (formulário),Equipamento avulso,,107100.0,Perdido,V01,2025-08-29,Sem retorno do cliente,
+L0187,2025-05-12,Avícola Sol Nascente,Camila Duarte Costa,Goiânia,GO,Instagram,Fábrica completa,5,1344200.0,Perdido,V02,2025-07-13,Financiamento negado,
+L0188,2026-11-19,Agro Santa Luzia,Natália Andrade Lacerda,Dourados,MS,Prospecção ativa,Equipamento avulso,,87600.0,Novo,V02,2026-11-27,,
+L0189,2026-02-02,Agropecuária Vale Verde Ltda.,Otávio Machado Vieira,Patos de Minas,MG,WhatsApp,Peças de reposição,,18200.0,Ganho,V01,2026-04-27,,C0039
+L0190,2026-03-04,Casa do Produtor Bela Vista,Tatiane Dias Duarte,Cascavel,PR,Feira agropecuária,Equipamento avulso,,62300.0,Negociação,V03,2026-06-30,,
+L0191,2026-04-27,Laticínios Barreiro,Márcio Guimarães Melo,Paracatu,MG,WhatsApp,Fábrica completa,15,1309700.0,Proposta enviada,V01,2026-07-31,,
+L0192,2025-05-16,Agropecuária Capim Branco – Aline Pinto Melo,Fábio Oliveira Almeida,Pará de Minas,MG,Feira agropecuária,Equipamento avulso,,141800.0,Ganho,V01,2025-06-12,,C0075
+L0193,2025-08-15,Nutrição Animal São José Ltda.,Carla Moreira Rezende,Itaúna,MG,Indicação de cliente,Fábrica completa,3,232500.0,Ganho,V01,2025-09-14,,C0064
+L0194,2026-10-02,Confinamento Nova Aurora Ltda.,Eduarda Queiroz Teixeira,Divinópolis,MG,Instagram,Peças de reposição,,11800.0,Ganho,V01,2026-11-29,,C0009
+L0195,2026-08-17,Nutrição Animal Horizonte,Cristiano Andrade Queiroz,Itaúna,MG,Feira agropecuária,Fábrica completa,3,2336000.0,Perdido,V01,2026-10-02,Sem retorno do cliente,
+L0196,2025-04-08,Agropecuária Aroeira,João Fonseca Machado,Goiânia,GO,WhatsApp,Peças de reposição,,19700.0,Perdido,V02,2025-05-16,Sem retorno do cliente,
+L0197,2026-09-21,Granja Recanto Ltda.,Camila Andrade Ferreira,Pitangui,MG,Instagram,Equipamento avulso,,69900.0,Ganho,V01,2026-09-28,,C0022
+L0198,2025-09-01,Confinamento Pedra Branca,Vinícius Andrade Queiroz,Unaí,MG,WhatsApp,Fábrica completa,2,586700.0,Perdido,V01,2025-09-26,Projeto adiado pelo cliente,
+L0199,2025-04-10,Agro Ipê Amarelo,Luciana Silva Fonseca,Ituiutaba,MG,WhatsApp,Fábrica completa,2,608400.0,Perdido,V02,2025-06-27,Comprou equipamento usado,
+L0200,2025-06-09,Granja Três Irmãos,Bruno Guimarães Moreira,Goiânia,GO,Prospecção ativa,Fábrica completa,20,1113900.0,Perdido,V02,2025-07-14,Sem retorno do cliente,
+L0201,2025-03-07,Agro Paraíso,Sabrina Gomes Silva,Sorriso,MT,Instagram,Fábrica completa,2,1017400.0,Perdido,V02,2025-04-29,Financiamento negado,
+L0202,2026-02-09,Agropecuária Três Irmãos Ltda.,Mariana Rocha Oliveira,Ituiutaba,MG,Feira agropecuária,Fábrica completa,30,2067400.0,Ganho,V02,2026-02-28,,C0016
+L0203,2026-10-30,Laticínios Capim Branco,João Lima Costa,Dourados,MS,Site (formulário),Equipamento avulso,,39700.0,Perdido,V02,2026-11-16,Sem retorno do cliente,
+L0204,2025-07-22,Nutrição Animal Sol Nascente,Gustavo Lacerda Rocha,Formiga,MG,Indicação de cliente,Peças de reposição,,19000.0,Perdido,V01,2025-08-08,Preço acima do concorrente,
+L0205,2025-02-27,Laticínios Três Irmãos,Lucas Moreira Almeida,Dourados,MS,Prospecção ativa,Fábrica completa,3,1372900.0,Ganho,V02,2025-06-10,,
+L0206,2025-08-29,Rações Monte Alegre,Kátia Pinto Vieira,Luís Eduardo Magalhães,BA,Site (formulário),Fábrica completa,2,2368600.0,Perdido,V03,2025-10-14,Comprou equipamento usado,
+L0207,2026-06-11,Confinamento Capim Branco,Leandro Freitas Lima,Uberaba,MG,WhatsApp,Equipamento avulso,,32500.0,Perdido,V02,2026-07-07,Projeto adiado pelo cliente,
+L0208,2025-03-18,Rações Estrela do Sul,Rodrigo Costa Barbosa,Barreiras,BA,Site (formulário),Fábrica completa,8,1727400.0,Proposta enviada,V03,2025-04-18,,
+L0209,2025-08-04,Cooperativa dos Produtores Vereda,Fábio Fonseca Ribeiro,Luís Eduardo Magalhães,BA,Feira agropecuária,Peças de reposição,,12400.0,Proposta enviada,V03,2025-11-06,,
+L0210,2026-05-11,Casa do Produtor Paraíso,Gustavo Vieira Queiroz,Bom Despacho,MG,WhatsApp,Peças de reposição,,21400.0,Perdido,V01,2026-08-07,Prazo de entrega,
+L0211,2026-07-09,Fazenda Barreiro Ltda.,Márcio Queiroz Santos,Luís Eduardo Magalhães,BA,Site (formulário),Fábrica completa,2,923400.0,Ganho,V03,2026-07-17,,C0035
+L0212,2026-04-27,Rações Pontal Ltda.,Priscila Nogueira Campos,Goiânia,GO,WhatsApp,Peças de reposição,,7000.0,Ganho,V02,2026-07-05,,C0002
+L0213,2025-03-31,Cooperativa dos Produtores Lagoa Seca,Isabela Queiroz Campos,Montes Claros,MG,Site (formulário),Peças de reposição,,9600.0,Perdido,V01,2025-06-16,Prazo de entrega,
+L0214,2025-04-21,Confinamento Três Irmãos,Mariana Andrade Ribeiro,Rio Verde,GO,Feira agropecuária,Peças de reposição,,9300.0,Perdido,V02,2025-05-03,Comprou equipamento usado,
+L0215,2026-01-12,Cooperativa dos Produtores Alvorada,João Costa Moreira,Lucas do Rio Verde,MT,Prospecção ativa,Equipamento avulso,,20800.0,Perdido,V02,2026-01-18,Comprou equipamento usado,
+L0216,2025-12-08,Nutrição Animal Gameleira,Débora Fonseca Pinto,Patos de Minas,MG,Instagram,Fábrica completa,15,1275000.0,Perdido,V01,2026-02-13,Prazo de entrega,
+L0217,2025-05-30,Agro Serra Azul Ltda.,Patrícia Souza Martins,Formiga,MG,WhatsApp,Equipamento avulso,,32700.0,Ganho,V01,2025-07-04,,C0026
+L0218,2026-09-01,Confinamento Sol Nascente,Camila Barbosa Fonseca,Patos de Minas,MG,WhatsApp,Equipamento avulso,,74800.0,Perdido,V01,2026-11-21,Preço acima do concorrente,
+L0219,2026-04-03,Nutrição Animal Primavera Ltda.,Sabrina Machado Dias,Itaúna,MG,WhatsApp,Peças de reposição,,5700.0,Ganho,V01,2026-06-17,,C0048
+L0220,2025-07-04,Rações Paraíso,Cristiano Melo Martins,Divinópolis,MG,Site (formulário),Fábrica completa,30,276000.0,Perdido,V01,2025-10-31,Prazo de entrega,
+L0221,2026-01-07,Rações Sol Nascente,Wagner Lima Moreira,Governador Valadares,MG,WhatsApp,Equipamento avulso,,26500.0,Perdido,V01,2026-05-05,Prazo de entrega,
+L0222,2025-02-10,Agropecuária Lagoa Seca,João Vieira Ferreira,Itaúna,MG,Indicação de cliente,Peças de reposição,,15200.0,Perdido,V01,2025-04-15,Prazo de entrega,
+L0223,2025-06-23,Confinamento Paraíso,Cristiano Almeida Guimarães,Montes Claros,MG,WhatsApp,Fábrica completa,8,2589900.0,Perdido,V01,2025-07-02,Comprou equipamento usado,
+L0224,2025-04-25,Granja Barreiro,Eduarda Queiroz Souza,Cascavel,PR,WhatsApp,Peças de reposição,,11000.0,Perdido,V03,2025-05-18,Financiamento negado,
+L0225,2026-06-18,Confinamento São José,Wesley Rocha Lima,Lucas do Rio Verde,MT,WhatsApp,Peças de reposição,,9000.0,Perdido,V02,2026-10-02,Projeto adiado pelo cliente,
+L0226,2026-10-22,Cooperativa dos Produtores Ouro Verde,Thiago Almeida Machado,Bom Despacho,MG,Indicação de cliente,Equipamento avulso,,178900.0,Negociação,V01,2026-11-22,,
+L0227,2026-01-27,Agropecuária Rio Claro,Isabela Dias Moreira,Montes Claros,MG,Feira agropecuária,Fábrica completa,5,1304000.0,Perdido,V01,2026-03-22,Comprou equipamento usado,
+L0228,2026-09-21,Cooperativa dos Produtores Barreiro,Vinícius Costa Souza,Rondonópolis,MT,Instagram,Fábrica completa,20,1378800.0,Perdido,V02,2026-09-26,Sem retorno do cliente,
+L0229,2026-06-02,Granja Rio Claro,Daniel Moreira Vieira,Pitangui,MG,WhatsApp,Fábrica completa,5,2490800.0,Proposta enviada,V01,2026-09-16,,
+L0230,2025-10-13,Avícola Esperança – Fábio Almeida Souza,Henrique Melo Martins,Pará de Minas,MG,Indicação de cliente,Peças de reposição,,4700.0,Ganho,V01,2025-11-29,,C0004
+L0231,2025-12-25,Fazenda Palmital,Vanessa Vieira Andrade,Presidente Prudente,SP,Prospecção ativa,Peças de reposição,,11000.0,Perdido,V03,2026-03-15,Preço acima do concorrente,
+L0232,2026-09-18,Confinamento Gameleira,Kátia Andrade Queiroz,Lavras,MG,Feira agropecuária,Fábrica completa,3,2481500.0,Perdido,V01,2026-09-22,Projeto adiado pelo cliente,
+L0233,2026-03-20,Rações Recanto,Isabela Gomes Martins,Ituiutaba,MG,Instagram,Fábrica completa,3,224400.0,Negociação,V02,2026-04-08,,
+L0234,2026-09-28,Avícola Alvorada,Rodrigo Fonseca Melo,Divinópolis,MG,Site (formulário),Equipamento avulso,,52900.0,Perdido,V01,2026-11-30,Projeto adiado pelo cliente,
+L0235,2025-02-10,Avícola Rio Claro,Eduarda Silva Andrade,Pará de Minas,MG,Indicação de cliente,Fábrica completa,10,1041800.0,Perdido,V01,2025-05-19,Financiamento negado,
+L0236,2026-05-15,Cooperativa dos Produtores Estrela do Sul,Thiago Martins Lacerda,Uberlândia,MG,Feira agropecuária,Equipamento avulso,,70700.0,Perdido,V02,2026-06-03,Projeto adiado pelo cliente,
+L0237,2026-10-12,Avícola Três Irmãos – Renata Lacerda Campos,Alexandre Machado Almeida,Pará de Minas,MG,Feira agropecuária,Equipamento avulso,,60400.0,Ganho,V01,2026-10-21,,C0037
+L0238,2026-03-04,Suinocultura Paraíso,Simone Fonseca Lacerda,Itaúna,MG,Site (formulário),Peças de reposição,,17900.0,Perdido,V01,2026-04-15,Sem retorno do cliente,
+L0239,2025-04-28,Granja Lagoa Seca – Rodrigo Moreira Martins,Mariana Lima Santos,Lavras,MG,Indicação de cliente,Peças de reposição,,24000.0,Ganho,V01,2025-08-26,,C0023
+L0240,2025-10-15,Granja Água Limpa,Sérgio Guimarães Martins,Unaí,MG,WhatsApp,Equipamento avulso,,107500.0,Proposta enviada,V01,2025-12-04,,
+L0241,2025-02-17,Casa do Produtor Pedra Branca Ltda.,Carla Cardoso Guimarães,Montes Claros,MG,Prospecção ativa,Fábrica completa,8,963800.0,Ganho,V01,2025-06-16,,C0062
+L0242,2026-01-06,Confinamento Rio Claro Ltda.,Rodrigo Freitas Campos,Araxá,MG,Site (formulário),Peças de reposição,,7400.0,Ganho,V02,2026-03-17,,C0020
+L0243,2025-03-27,Casa do Produtor Sol Nascente,Camila Gomes Fonseca,Araxá,MG,Site (formulário),Peças de reposição,,17900.0,Proposta enviada,V02,2025-04-27,,
+L0244,2026-07-10,Suinocultura Buriti Ltda.,Natália Barbosa Almeida,Montes Claros,MG,WhatsApp,Peças de reposição,,14800.0,Ganho,V01,2026-08-15,,C0067
+L0245,2025-05-05,Confinamento Serra Azul,Tatiane Ribeiro Rocha,Dourados,MS,WhatsApp,Peças de reposição,,18300.0,Ganho,V02,2025-08-05,,
+L0246,2026-05-13,Granja Campo Belo,Viviane Dias Silva,Pará de Minas,MG,Instagram,Fábrica completa,15,1823100.0,Perdido,V01,2026-05-13,Prazo de entrega,
+L0247,2026-04-30,Cooperativa dos Produtores Serra Azul,Henrique Andrade Pinto,Pará de Minas,MG,Feira agropecuária,Equipamento avulso,,177700.0,Perdido,V01,2026-06-30,Financiamento negado,
+L0248,2025-07-22,Fazenda Campo Belo,Rodrigo Campos Machado,Araxá,MG,Prospecção ativa,Equipamento avulso,,169400.0,Perdido,V02,2025-11-02,Sem retorno do cliente,
+L0249,2025-08-22,Avícola Três Irmãos – Renata Lacerda Campos,Fábio Santos Lacerda,Araxá,MG,WhatsApp,Fábrica completa,5,1201700.0,Ganho,V02,2025-10-29,,C0037
+L0250,2025-03-31,Agropecuária Ouro Verde – Isabela Pinto Silva,Isabela Moreira Pinto,Pará de Minas,MG,WhatsApp,Peças de reposição,,10800.0,Ganho,V01,2025-05-08,,C0076
+L0251,2026-10-19,Avícola Primavera,Leandro Dias Oliveira,Unaí,MG,WhatsApp,Equipamento avulso,,101000.0,Negociação,V01,2026-11-08,,
+L0252,2025-01-20,Cooperativa Agropecuária de Governador Valadares,Roberto Queiroz Souza,Pará de Minas,MG,Feira agropecuária,Equipamento avulso,,52600.0,Ganho,V01,2025-02-05,,C0028
+L0253,2025-12-29,Agropecuária Santa Luzia,Ana Campos Andrade,Uberaba,MG,Feira agropecuária,Equipamento avulso,,35800.0,Perdido,V02,2026-03-03,Preço acima do concorrente,
+L0254,2026-06-01,Avícola Santa Luzia Ltda.,Gabriela Lima Campos,Governador Valadares,MG,Feira agropecuária,Fábrica completa,2,1264100.0,Ganho,V01,2026-07-01,,C0024
+L0255,2026-08-21,Granja de Suínos Campo Belo,João Almeida Xavier,Araxá,MG,Instagram,Peças de reposição,,10000.0,Perdido,V02,2026-09-23,Financiamento negado,
+L0256,2026-10-26,Fazenda Boa Vista,Rafael Melo Costa,Barreiras,BA,Indicação de cliente,Peças de reposição,,13700.0,Perdido,V03,2026-11-09,Prazo de entrega,
+L0257,2025-11-07,Rações Esperança,Sabrina Oliveira Melo,Rio Verde,GO,Feira agropecuária,Equipamento avulso,,86900.0,Perdido,V02,2025-11-10,Comprou equipamento usado,
+L0258,2025-03-10,Laticínios Mata Verde,Natália Ribeiro Rezende,Toledo,PR,Feira agropecuária,Equipamento avulso,,43100.0,Perdido,V03,2025-04-21,Comprou equipamento usado,
+L0259,2025-12-08,Cooperativa dos Produtores Pedra Branca,Leandro Martins Gomes,Sorriso,MT,Site (formulário),Fábrica completa,30,1856500.0,Proposta enviada,V02,2026-01-11,,
+L0260,2026-03-05,Cooperativa dos Produtores Bom Jardim,Patrícia Rocha Freitas,Dourados,MS,Prospecção ativa,Equipamento avulso,,84800.0,Perdido,V02,2026-04-09,Prazo de entrega,
+L0261,2026-09-15,Granja de Suínos Gameleira,Márcio Duarte Rezende,Sorriso,MT,Instagram,Equipamento avulso,,129100.0,Perdido,V02,2026-11-28,Prazo de entrega,
+L0262,2025-04-21,Agropecuária Pedra Branca Ltda.,Simone Barbosa Andrade,Cascavel,PR,Indicação de cliente,Equipamento avulso,,80800.0,Ganho,V03,2025-06-03,,C0019
+L0263,2025-10-06,Confinamento Barreiro,Otávio Almeida Duarte,Lucas do Rio Verde,MT,WhatsApp,Equipamento avulso,,156300.0,Perdido,V02,2025-11-01,Prazo de entrega,
+L0264,2026-08-27,Agropecuária Sucupira,Wagner Souza Dias,Rio Verde,GO,WhatsApp,Equipamento avulso,,175200.0,Perdido,V02,2026-11-24,Preço acima do concorrente,
+L0265,2025-04-28,GRANJA DE SUÍNOS LAGOA SECA LTDA.,Cristiano Freitas Santos,Patos de Minas,MG,Instagram,Peças de reposição,,24900.0,Ganho,V01,2025-08-06,,C0066
+L0266,2025-03-05,Agropecuária Ipê Amarelo Ltda.,Daniel Andrade Rocha,Formiga,MG,Indicação de cliente,Peças de reposição,,15200.0,Ganho,V01,2025-05-29,,C0051
+L0267,2025-08-15,Suinocultura Buriti Ltda.,Luciana Nogueira Rocha,Formiga,MG,WhatsApp,Peças de reposição,,5700.0,Ganho,V01,2025-11-12,,C0067
+L0268,2025-07-11,Suinocultura Água Limpa,Wesley Dias Andrade,Pitangui,MG,WhatsApp,Peças de reposição,,15200.0,Perdido,V01,2025-10-11,Comprou equipamento usado,
+L0269,2025-02-05,Granja de Suínos Barreiro,Márcio Martins Santos,Rio Verde,GO,Site (formulário),Fábrica completa,1,2278500.0,Proposta enviada,V02,2025-02-23,,
+L0270,2026-08-13,Cooperativa dos Produtores Cachoeira,Tatiane Dias Pinto,Jataí,GO,Prospecção ativa,Peças de reposição,,9800.0,Perdido,V02,2026-11-20,Prazo de entrega,
+L0271,2025-07-21,Cooperativa dos Produtores Nova Aurora,Luciana Guimarães Nogueira,Uberaba,MG,WhatsApp,Equipamento avulso,,57000.0,Perdido,V02,2025-09-17,Sem retorno do cliente,
+L0272,2025-07-18,Granja Sucupira,Larissa Rezende Oliveira,Barreiras,BA,Site (formulário),Fábrica completa,15,1978000.0,Perdido,V03,2025-08-22,Comprou equipamento usado,
+L0273,2025-06-10,Avícola Santa Luzia Ltda.,Diego Santos Almeida,Patos de Minas,MG,Site (formulário),Equipamento avulso,,47800.0,Ganho,V01,2025-09-21,,C0024
+L0274,2026-02-23,Granja de Suínos Aroeira,Rafael Rezende Teixeira,Unaí,MG,Prospecção ativa,Peças de reposição,,4100.0,Perdido,V01,2026-04-06,Preço acima do concorrente,
+L0275,2025-03-17,Confinamento Aroeira,João Machado Duarte,Pará de Minas,MG,Prospecção ativa,Equipamento avulso,,61600.0,Perdido,V01,2025-06-19,Financiamento negado,
+L0276,2026-08-10,Agropecuária Pedra Branca Ltda.,Mariana Vieira Santos,Cascavel,PR,Site (formulário),Equipamento avulso,,86000.0,Ganho,V03,2026-11-08,,C0019
+L0277,2026-02-09,Avícola Lagoa Seca Ltda.,Mariana Nogueira Lacerda,Presidente Prudente,SP,WhatsApp,Equipamento avulso,,151000.0,Ganho,V03,2026-05-26,,C0030
+L0278,2026-09-14,Laticínios Jatobá,Renata Duarte Freitas,Ribeirão Preto,SP,Feira agropecuária,Fábrica completa,10,496400.0,Perdido,V03,2026-10-06,Projeto adiado pelo cliente,
+L0279,2025-10-20,Confinamento Primavera,Ana Lima Guimarães,Unaí,MG,Site (formulário),Peças de reposição,,16100.0,Perdido,V01,2025-12-23,Sem retorno do cliente,
+L0280,2025-08-11,Avícola Cachoeira Ltda.,Rafael Vieira Rezende,Patos de Minas,MG,WhatsApp,Peças de reposição,,9800.0,Ganho,V01,2025-11-16,,C0055
+L0281,2026-05-11,Avícola Nova Aurora,Otávio Cardoso Rezende,Toledo,PR,Indicação de cliente,Peças de reposição,,7300.0,Perdido,V03,2026-08-29,Prazo de entrega,
+L0282,2026-01-16,Confinamento Nova Aurora Ltda.,Gabriela Ferreira Fonseca,Montes Claros,MG,WhatsApp,Peças de reposição,,9400.0,Ganho,V01,2026-02-07,,C0009
+L0283,2026-07-30,Casa do Produtor Recanto,Gabriela Xavier Santos,Uberaba,MG,Indicação de cliente,Equipamento avulso,,140100.0,Perdido,V02,2026-10-09,Comprou equipamento usado,
+L0284,2025-01-15,Agro São José,Gustavo Dias Freitas,Luís Eduardo Magalhães,BA,WhatsApp,Fábrica completa,5,2356700.0,Perdido,V03,2025-03-08,Prazo de entrega,
+L0285,2025-10-14,Fazenda Sol Nascente,Alexandre Lacerda Dias,Presidente Prudente,SP,Indicação de cliente,Equipamento avulso,,104500.0,Proposta enviada,V03,2025-10-26,,
+L0286,2025-07-02,Agropecuária Jatobá,Alexandre Duarte Lima,Montes Claros,MG,WhatsApp,Equipamento avulso,,30700.0,Perdido,V01,2025-10-03,Projeto adiado pelo cliente,
+L0287,2025-08-15,Avícola Aroeira,Mariana Martins Souza,Campo Grande,MS,Instagram,Equipamento avulso,,16100.0,Ganho,V02,2025-12-07,,
+L0288,2026-06-26,Granja Esperança,Thiago Dias Ferreira,Unaí,MG,Instagram,Equipamento avulso,,147000.0,Perdido,V01,2026-08-23,Sem retorno do cliente,
+L0289,2026-09-17,Granja de Suínos Estrela do Sul,Gabriela Lima Moreira,Bom Despacho,MG,Instagram,Peças de reposição,,11200.0,Perdido,V01,2026-10-18,Prazo de entrega,
+L0290,2026-11-02,Agropecuária Buriti,Cristiano Barbosa Campos,Ribeirão Preto,SP,Prospecção ativa,Fábrica completa,2,2476800.0,Qualificado,V03,2026-11-19,,
+L0291,2025-04-28,Fazenda Chapadão,Mariana Gomes Vieira,Luís Eduardo Magalhães,BA,Site (formulário),Equipamento avulso,,20500.0,Proposta enviada,V03,2025-08-16,,
+L0292,2025-08-21,Suinocultura Mata Verde,Cristiano Vieira Moreira,Barreiras,BA,WhatsApp,Equipamento avulso,,85100.0,Proposta enviada,V03,2025-09-01,,
+L0293,2025-03-13,Agropecuária Gameleira,Juliana Barbosa Moreira,Araxá,MG,Prospecção ativa,Fábrica completa,8,1428300.0,Perdido,V02,2025-06-24,Comprou equipamento usado,
+L0294,2025-11-05,Laticínios Bom Jardim,Priscila Pinto Cardoso,Luís Eduardo Magalhães,BA,WhatsApp,Fábrica completa,5,465500.0,Perdido,V03,2026-01-24,Sem retorno do cliente,
+L0295,2026-03-25,Granja Santa Helena Ltda.,Rafael Silva Queiroz,Itaúna,MG,Feira agropecuária,Equipamento avulso,,133600.0,Ganho,V01,2026-04-06,,C0046
+L0296,2025-03-27,Agro Boa Vista,Patrícia Santos Costa,Uberaba,MG,WhatsApp,Equipamento avulso,,76900.0,Perdido,V02,2025-07-22,Preço acima do concorrente,
+L0297,2025-12-23,Laticínios Primavera,Larissa Machado Oliveira,Pará de Minas,MG,Indicação de cliente,Equipamento avulso,,110200.0,Perdido,V01,2026-02-16,Financiamento negado,
+L0298,2025-12-10,Cooperativa dos Produtores Gameleira,Márcio Cardoso Xavier,Pitangui,MG,Site (formulário),Equipamento avulso,,129500.0,Perdido,V01,2026-03-13,Preço acima do concorrente,
+L0299,2026-07-27,Laticínios Lagoa Seca,Marcos Guimarães Campos,Sorriso,MT,WhatsApp,Fábrica completa,5,1732500.0,Proposta enviada,V02,2026-07-27,,
+L0300,2025-11-07,Granja de Suínos Rio Claro LTDA,Débora Fonseca Cardoso,Lucas do Rio Verde,MT,Instagram,Equipamento avulso,,164700.0,Ganho,V02,2025-12-03,,C0085
+L0301,2025-05-05,Agro Horizonte,Otávio Gomes Duarte,Unaí,MG,Prospecção ativa,Peças de reposição,,18000.0,Perdido,V01,2025-08-28,Preço acima do concorrente,
+L0302,2025-08-29,Granja de Suínos Rio Claro Ltda.,Larissa Cardoso Rocha,Sorriso,MT,Indicação de cliente,Fábrica completa,5,384300.0,Ganho,V02,2025-10-10,,C0044
+L0303,2026-11-18,Cooperativa dos Produtores Boa Vista,Rodrigo Martins Barbosa,Pará de Minas,MG,WhatsApp,Equipamento avulso,,173800.0,Novo,V01,2026-11-30,,
+L0304,2026-04-02,Agropecuária Esperança Ltda.,Wesley Melo Santos,Lucas do Rio Verde,MT,WhatsApp,Fábrica completa,30,1544400.0,Ganho,V02,2026-05-14,,C0054
+L0305,2025-11-10,Cooperativa dos Produtores Campo Belo,Fábio Teixeira Lima,Montes Claros,MG,Site (formulário),Peças de reposição,,24800.0,Proposta enviada,V01,2025-12-23,,
+L0306,2026-09-09,Fazenda Lagoa Seca,Sérgio Machado Queiroz,Pará de Minas,MG,Indicação de cliente,Equipamento avulso,,88900.0,Perdido,V01,2026-11-01,Financiamento negado,
+L0307,2025-02-17,Granja de Suínos Nova Aurora,Lucas Melo Costa,Araxá,MG,WhatsApp,Equipamento avulso,,160900.0,Perdido,V02,2025-05-21,Projeto adiado pelo cliente,
+L0308,2026-03-02,Cooperativa dos Produtores Três Irmãos,Diego Lima Silva,Luís Eduardo Magalhães,BA,Site (formulário),Fábrica completa,8,2222300.0,Proposta enviada,V03,2026-03-16,,
+L0309,2026-11-23,Rações Ouro Verde,Márcio Lima Ferreira,Governador Valadares,MG,Indicação de cliente,Equipamento avulso,,154700.0,Novo,V01,2026-11-26,,
+L0310,2025-03-12,Laticínios São José Ltda.,Carla Ferreira Nogueira,Governador Valadares,MG,Indicação de cliente,Equipamento avulso,,176500.0,Ganho,V01,2025-05-03,,C0043
+L0311,2025-07-25,Suinocultura Três Irmãos,Bruno Gomes Guimarães,Patos de Minas,MG,Prospecção ativa,Fábrica completa,5,195300.0,Perdido,V01,2025-11-04,Prazo de entrega,
+L0312,2025-02-17,Nutrição Animal Boa Vista,Vanessa Machado Queiroz,Ituiutaba,MG,Prospecção ativa,Peças de reposição,,13100.0,Proposta enviada,V02,2025-03-01,,
+L0313,2025-03-27,Cooperativa dos Produtores Bela Vista,Vinícius Cardoso Teixeira,Pitangui,MG,WhatsApp,Fábrica completa,1,1040100.0,Perdido,V01,2025-07-10,Comprou equipamento usado,
+L0314,2026-08-05,Suinocultura Nova Aurora,Aline Barbosa Teixeira,Rio Verde,GO,Feira agropecuária,Peças de reposição,,9200.0,Perdido,V02,2026-09-26,Sem retorno do cliente,
+L0315,2026-10-26,Suinocultura Ipê Amarelo,Fábio Ferreira Pinto,Rio Verde,GO,Site (formulário),Equipamento avulso,,39100.0,Proposta enviada,V02,2026-11-07,,
+L0316,2025-03-10,Fazenda Estrela do Sul,Tatiane Guimarães Campos,Bom Despacho,MG,WhatsApp,Equipamento avulso,,107700.0,Perdido,V01,2025-04-09,Sem retorno do cliente,
+L0317,2025-08-21,Cooperativa dos Produtores Pontal,Natália Costa Martins,Linhares,ES,Feira agropecuária,Equipamento avulso,,41800.0,Perdido,V03,2025-10-01,Prazo de entrega,
+L0318,2025-07-31,Cooperativa dos Produtores Recanto,Lucas Martins Nogueira,Pitangui,MG,Site (formulário),Equipamento avulso,,118700.0,Perdido,V01,2025-10-29,Comprou equipamento usado,
+L0319,2026-04-16,Avícola Vale Verde – Sabrina Ribeiro Moreira,Natália Nogueira Lacerda,Unaí,MG,WhatsApp,Fábrica completa,8,1867600.0,Ganho,V01,2026-05-09,,C0032
+L0320,2026-09-29,Confinamento Alvorada,Isabela Martins Oliveira,Bom Despacho,MG,Indicação de cliente,Peças de reposição,,17000.0,Perdido,V01,2026-11-02,Preço acima do concorrente,

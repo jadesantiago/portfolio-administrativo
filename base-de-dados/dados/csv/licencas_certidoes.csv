@@ -1,0 +1,13 @@
+﻿licenca_id,documento,numero,orgao,data_emissao,data_validade,situacao_em_02_12_2026
+LIC01,Licença Ambiental Simplificada (LAS/RAS),LAS 0123/2023,Secretaria Municipal de Meio Ambiente,2023-03-14,2033-03-14,Em dia
+LIC02,Auto de Vistoria do Corpo de Bombeiros (AVCB),AVCB 2022/04417,Corpo de Bombeiros Militar de MG,2022-01-20,2027-01-20,Vence em até 90 dias
+LIC03,Alvará de localização e funcionamento,ALV 2026/0456,Prefeitura Municipal,2026-02-10,2027-02-10,Vence em até 90 dias
+LIC04,Outorga de uso de recursos hídricos – poço tubular,Portaria 1234/2021,IGAM,2021-06-01,2031-06-01,Em dia
+LIC05,Cadastro Técnico Federal (CTF/APP) – comprovante anual,CTF 7654321,IBAMA,2026-03-30,2027-03-31,Em dia
+LIC06,Certidão Negativa de Débitos Federais,—,Receita Federal / PGFN,2026-07-15,2027-01-11,Vence em até 90 dias
+LIC07,Certidão de Débitos Tributários Estaduais,—,SEF-MG,2026-09-10,2026-12-09,Vence em até 30 dias
+LIC08,Certificado de Regularidade do FGTS (CRF),—,Caixa,2026-10-20,2026-11-18,Vencida
+LIC09,Certidão Negativa de Débitos Trabalhistas (CNDT),—,Tribunal Superior do Trabalho,2026-08-01,2027-01-28,Vence em até 90 dias
+LIC10,Certidão Negativa de Débitos Municipais,—,Prefeitura Municipal,2026-06-01,2026-11-28,Vencida
+LIC11,Certificado digital e-CNPJ A1,—,Autoridade certificadora,2026-02-05,2027-02-05,Vence em até 90 dias
+LIC12,Cadastro no Cartão BNDES / credenciamento FINAME,FINAME 98765,BNDES,2024-05-20,2027-05-20,Em dia

@@ -1,0 +1,10 @@
+﻿condicionante_id,licenca_id,descricao,periodicidade,ultimo_cumprimento,proximo_prazo,responsavel_cargo,situacao_em_02_12_2026
+CD01,LIC01,Apresentar relatório anual de gestão de resíduos sólidos,Anual (até 31/03),2026-03-20,2027-03-31,Analista financeiro,Em dia
+CD02,LIC01,Manter manifestos de transporte de resíduos (MTR) arquivados e disponíveis,Contínua,2026-11-18,,Diretor industrial,Em dia
+CD03,LIC01,Monitoramento de ruído no limite da propriedade,Semestral,2026-05-10,2026-11-10,Assistente administrativo,Atrasada
+CD04,LIC01,Laudo de emissões atmosféricas da cabine de pintura,Anual,2025-12-15,2026-12-15,Assistente administrativo,Vence em até 30 dias
+CD05,LIC01,Limpeza da caixa separadora de água e óleo com comprovante,Trimestral,2026-09-05,2026-12-05,Diretor industrial,Vence em até 30 dias
+CD06,LIC01,Manter cortina arbórea na divisa com a área residencial,Contínua,2026-07-02,,Analista financeiro,Em dia
+CD07,LIC04,Declarar volume anual captado no poço (horímetro e hidrômetro),Anual (até 31/01),2026-01-22,2027-01-31,Assistente administrativo,Em dia
+CD08,LIC04,Análise físico-química e bacteriológica da água do poço,Semestral,2026-04-08,2026-10-08,Diretor industrial,Atrasada
+CD09,LIC05,Entregar Relatório Anual de Atividades Potencialmente Poluidoras (RAPP),Anual (até 31/03),2026-03-30,2027-03-31,Assistente administrativo,Em dia

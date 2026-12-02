@@ -1,0 +1,86 @@
+﻿cliente_id,razao_social,tipo_documento,documento,segmento,porte,cidade,uf,pais,vendedor_id,limite_credito,data_cadastro,email_financeiro
+C0001,Fazenda Ouro Verde Ltda.,CNPJ,04.121.430/0001-12,Bovinocultura de leite,Grande,Rio Verde,GO,Brasil,V02,1150000.0,2025-03-17,financeiro.ouroverde@example.com
+C0002,Rações Pontal Ltda.,CNPJ,37.085.386/0001-91,Fábrica de ração comercial,Grande,Rio Verde,GO,Brasil,V02,400000.0,2021-06-21,financeiro.pontal@example.com
+C0003,Fazenda Alvorada Ltda.,CNPJ,85.642.710/0001-78,Bovinocultura de leite,Grande,Bom Despacho,MG,Brasil,V01,1200000.0,2019-08-22,financeiro.alvorada@example.com
+C0004,Avícola Esperança – Fábio Almeida Souza,CPF (produtor rural),769.585.190-60,Avicultura,Grande,Araxá,MG,Brasil,V02,750000.0,2014-06-30,financeiro.esperanca@example.com
+C0005,Fazenda Pedra Branca – Marcos Barbosa Rocha,CPF (produtor rural),791.372.987-20,Bovinocultura de leite,Grande,Rondonópolis,MT,Brasil,V02,600000.0,2020-10-30,financeiro.pedrabranca@example.com
+C0006,Agropecuária Santa Helena Ltda.,CNPJ,26.079.113/0001-18,Bovinocultura de corte (confinamento),Grande,Montes Claros,MG,Brasil,V01,800000.0,2018-12-17,financeiro.santahelena@example.com
+C0007,Nutrição Animal Jatobá Ltda.,CNPJ,45.219.803/0001-70,Fábrica de ração comercial,Pequeno,Sorriso,MT,Brasil,V02,85000.0,2026-02-19,financeiro.animaljatoba@example.com
+C0008,Laticínios Alvorada Ltda.,CNPJ,29.586.398/0001-71,Bovinocultura de leite,Pequeno,Lucas do Rio Verde,MT,Brasil,V02,70000.0,2016-10-18,financeiro.alvorada@example.com
+C0009,Confinamento Nova Aurora Ltda.,CNPJ,34.269.276/0001-91,Bovinocultura de corte (confinamento),Médio,Lavras,MG,Brasil,V01,110000.0,2009-10-26,financeiro.novaaurora@example.com
+C0010,Agropecuária Barreiro Ltda.,CNPJ,88.498.556/0001-09,Bovinocultura de corte (confinamento),Médio,Bom Despacho,MG,Brasil,V01,230000.0,2022-12-21,financeiro.barreiro@example.com
+C0011,Confinamento Pontal Ltda.,CNPJ,01.332.796/0001-42,Bovinocultura de corte (confinamento),Médio,Uberaba,MG,Brasil,V02,230000.0,2009-09-14,financeiro.pontal@example.com
+C0012,Agro Primavera Ltda.,CNPJ,58.163.540/0001-76,Revenda agropecuária,Pequeno,Paracatu,MG,Brasil,V01,35000.0,2023-01-27,financeiro.primavera@example.com
+C0013,Fazenda Pontal Ltda.,CNPJ,21.153.277/0001-24,Bovinocultura de leite,Grande,Ribeirão Preto,SP,Brasil,V03,1050000.0,2011-12-09,financeiro.pontal@example.com
+C0014,Laticínios Serra Azul – Gabriela Freitas Santos,CPF (produtor rural),062.614.883-98,Bovinocultura de leite,Pequeno,Montes Claros,MG,Brasil,V01,60000.0,2025-01-13,financeiro.serraazul@example.com
+C0015,Laticínios Água Limpa Ltda.,CNPJ,13.516.199/0001-57,Bovinocultura de leite,Pequeno,Lucas do Rio Verde,MT,Brasil,V02,60000.0,2022-07-26,financeiro.agualimpa@example.com
+C0016,Agropecuária Três Irmãos Ltda.,CNPJ,74.643.972/0001-30,Bovinocultura de corte (confinamento),Médio,Uberaba,MG,Brasil,V02,190000.0,2022-08-08,financeiro.tresirmaos@example.com
+C0017,Cooperativa Agropecuária de Sorriso,CNPJ,15.669.796/0001-47,Cooperativa agropecuária,Médio,Sorriso,MT,Brasil,V02,230000.0,2016-04-11,financeiro.dosprodutoresmontealegre@example.com
+C0018,Agropecuária Santa Fé Ltda.,CNPJ,70567090000182,Bovinocultura de corte (confinamento),Grande,Sorriso,MT,Brasil,V02,1250000.0,2025-04-30,financeiro.santafe@example.com
+C0019,Agropecuária Pedra Branca Ltda.,CNPJ,40.330.132/0001-04,Bovinocultura de corte (confinamento),Pequeno,Cascavel,PR,Brasil,V03,55000.0,2024-02-28,financeiro.pedrabranca@example.com
+C0020,Confinamento Rio Claro Ltda.,CNPJ,31.111.960/0001-52,Bovinocultura de corte (confinamento),Pequeno,Pitangui,MG,Brasil,V01,70000.0,2017-04-28,financeiro.rioclaro@example.com
+C0021,Nutrição Animal Ouro Verde Ltda.,CNPJ,24.829.601/0001-70,Fábrica de ração comercial,Médio,Toledo,PR,Brasil,V03,230000.0,2023-04-07,financeiro.animalouroverde@example.com
+C0022,Granja Recanto Ltda.,CNPJ,78923524000141,Avicultura,Pequeno,Montes Claros,MG,Brasil,V01,35000.0,2017-01-23,financeiro.recanto@example.com
+C0023,Granja Lagoa Seca – Rodrigo Moreira Martins,CPF (produtor rural),414.881.813-06,Avicultura,Pequeno,Uberaba,MG,Brasil,V02,65000.0,2025-05-22,financeiro.lagoaseca@example.com
+C0024,Avícola Santa Luzia Ltda.,CNPJ,75.332.571/0001-22,Avicultura,Grande,Unaí,MG,Brasil,V01,1250000.0,2021-06-16,financeiro.santaluzia@example.com
+C0025,Casa do Produtor Aroeira Ltda.,CNPJ,42476134000123,Revenda agropecuária,Pequeno,Rio Verde,GO,Brasil,V02,80000.0,2015-05-18,financeiro.doprodutoraroeira@example.com
+C0026,Agro Serra Azul Ltda.,CNPJ,33.800.530/0001-73,Revenda agropecuária,Médio,Lavras,MG,Brasil,V01,130000.0,2020-09-07,financeiro.serraazul@example.com
+C0027,Fazenda Três Irmãos Ltda.,CNPJ,77.605.538/0001-54,Bovinocultura de leite,Grande,Unaí,MG,Brasil,V01,1000000.0,2010-10-25,financeiro.tresirmaos@example.com
+C0028,Cooperativa Agropecuária de Governador Valadares,CNPJ,90.727.615/0001-07,Cooperativa agropecuária,Grande,Governador Valadares,MG,Brasil,V04,750000.0,2015-03-30,financeiro.dosprodutoresparaiso@example.com
+C0029,Confinamento Santa Luzia Ltda.,CNPJ,75.262.394/0001-55,Bovinocultura de corte (confinamento),Pequeno,Pará de Minas,MG,Brasil,V01,60000.0,2026-07-27,financeiro.santaluzia@example.com
+C0030,Avícola Lagoa Seca Ltda.,CNPJ,99.745.358/0001-00,Avicultura,Pequeno,Presidente Prudente,SP,Brasil,V03,45000.0,2012-12-11,financeiro.lagoaseca@example.com
+C0031,Nutrição Animal Sucupira Ltda.,CNPJ,04.410.475/0001-07,Fábrica de ração comercial,Médio,Paracatu,MG,Brasil,V01,220000.0,2016-01-20,financeiro.animalsucupira@example.com
+C0032,Avícola Vale Verde – Sabrina Ribeiro Moreira,CPF (produtor rural),940.429.474-84,Avicultura,Pequeno,Uberlândia,MG,Brasil,V02,65000.0,2025-03-19,financeiro.valeverde@example.com
+C0033,Avícola Estrela do Sul Ltda.,CNPJ,19.568.080/0001-04,Avicultura,Pequeno,Pará de Minas,MG,Brasil,V01,30000.0,2011-12-12,financeiro.estreladosul@example.com
+C0034,Confinamento Chapadão Ltda.,CNPJ,03.927.330/0001-15,Bovinocultura de corte (confinamento),Médio,Luís Eduardo Magalhães,BA,Brasil,V03,160000.0,2020-04-20,financeiro.chapadao@example.com
+C0035,Fazenda Barreiro Ltda.,CNPJ,11.463.511/0001-66,Bovinocultura de leite,Pequeno,Luís Eduardo Magalhães,BA,Brasil,V03,30000.0,2009-11-16,financeiro.barreiro@example.com
+C0036,Suinocultura Boa Vista Ltda.,CNPJ,63.716.715/0001-65,Suinocultura,Grande,Luís Eduardo Magalhães,BA,Brasil,V03,750000.0,2025-03-26,financeiro.boavista@example.com
+C0037,Avícola Três Irmãos – Renata Lacerda Campos,CPF (produtor rural),057.929.923-63,Avicultura,Pequeno,Uberlândia,MG,Brasil,V02,75000.0,2013-04-08,financeiro.tresirmaos@example.com
+C0038,Granja Buriti – Lucas Vieira Fonseca,CPF (produtor rural),812.999.147-05,Avicultura,Pequeno,Jataí,GO,Brasil,V02,30000.0,2016-08-23,financeiro.buriti@example.com
+C0039,Agropecuária Vale Verde Ltda.,CNPJ,35.167.682/0001-06,Bovinocultura de corte (confinamento),Grande,Montes Claros,MG,Brasil,V01,700000.0,2011-01-17,financeiro.valeverde@example.com
+C0040,Granja Santa Fé Ltda.,CNPJ,66.282.909/0001-98,Avicultura,Grande,Formiga,MG,Brasil,V04,1500000.0,2012-06-18,financeiro.santafe@example.com
+C0041,Avícola Recanto Ltda.,CNPJ,70.950.601/0001-40,Avicultura,Médio,Paracatu,MG,Brasil,V01,280000.0,2009-03-31,financeiro.recanto@example.com
+C0042,Granja de Suínos Mata Verde – Rodrigo Moreira Lacerda,CPF (produtor rural),269.563.782-99,Suinocultura,Pequeno,Pará de Minas,MG,Brasil,V01,65000.0,2020-06-22,financeiro.desuinosmataverde@example.com
+C0043,Laticínios São José Ltda.,CNPJ,56.070.022/0001-82,Bovinocultura de leite,Pequeno,Itaúna,MG,Brasil,V01,60000.0,2016-07-04,financeiro.saojose@example.com
+C0044,Granja de Suínos Rio Claro Ltda.,CNPJ,50.135.100/0001-01,Suinocultura,Médio,Lucas do Rio Verde,MT,Brasil,V02,250000.0,2019-08-26,financeiro.desuinosrioclaro@example.com
+C0045,Fazenda Capim Branco Ltda.,CNPJ,16.585.098/0001-26,Bovinocultura de leite,Médio,Bom Despacho,MG,Brasil,V01,100000.0,2013-11-19,financeiro.capimbranco@example.com
+C0046,Granja Santa Helena Ltda.,CNPJ,21.520.511/0001-04,Avicultura,Pequeno,Pitangui,MG,Brasil,V01,40000.0,2011-08-15,financeiro.santahelena@example.com
+C0047,Casa do Produtor Santa Luzia Ltda.,CNPJ,23.861.352/0001-37,Revenda agropecuária,Médio,Uberaba,MG,Brasil,V02,140000.0,2013-11-06,financeiro.doprodutorsantaluzia@example.com
+C0048,Nutrição Animal Primavera Ltda.,CNPJ,87.760.405/0001-06,Fábrica de ração comercial,Pequeno,Araxá,MG,Brasil,V02,40000.0,2016-04-18,financeiro.animalprimavera@example.com
+C0049,Granja Jatobá Ltda.,CNPJ,12.974.476/0001-02,Avicultura,Médio,Montes Claros,MG,Brasil,V01,240000.0,2014-02-10,financeiro.jatoba@example.com
+C0050,Avícola Campo Belo Ltda.,CNPJ,57.096.056/0001-09,Avicultura,Pequeno,Pará de Minas,MG,Brasil,V01,45000.0,2024-02-05,financeiro.campobelo@example.com
+C0051,Agropecuária Ipê Amarelo Ltda.,CNPJ,96.444.694/0001-25,Bovinocultura de corte (confinamento),Grande,Divinópolis,MG,Brasil,V04,650000.0,2018-05-11,financeiro.ipeamarelo@example.com
+C0052,Rações Barreiro Ltda.,CNPJ,07.568.965/0001-24,Fábrica de ração comercial,Pequeno,Unaí,MG,Brasil,V01,85000.0,2021-08-11,financeiro.barreiro@example.com
+C0053,Granja Vereda Ltda.,CNPJ,09.876.953/0001-92,Avicultura,Médio,Montes Claros,MG,Brasil,V01,290000.0,2009-02-24,financeiro.vereda@example.com
+C0054,Agropecuária Esperança Ltda.,CNPJ,20.701.692/0001-02,Bovinocultura de corte (confinamento),Grande,Rondonópolis,MT,Brasil,V02,850000.0,2020-03-05,financeiro.esperanca@example.com
+C0055,Avícola Cachoeira Ltda.,CNPJ,17.746.643/0001-81,Avicultura,Pequeno,Formiga,MG,Brasil,V01,45000.0,2018-11-12,financeiro.cachoeira@example.com
+C0056,Avícola Bom Jardim Ltda.,CNPJ,34479672000143,Avicultura,Médio,Goiânia,GO,Brasil,V02,120000.0,2026-08-14,financeiro.bomjardim@example.com
+C0057,Granja Serra Azul Ltda.,CNPJ,68.692.271/0001-99,Avicultura,Pequeno,Pitangui,MG,Brasil,V01,45000.0,2025-10-08,financeiro.serraazul@example.com
+C0058,Agropecuária Recanto Ltda.,CNPJ,52.920.742/0001-39,Bovinocultura de corte (confinamento),Médio,Rio Verde,GO,Brasil,V02,250000.0,2019-07-15,financeiro.recanto@example.com
+C0059,Fazenda Rio Claro Ltda.,CNPJ,06.450.114/0001-10,Bovinocultura de leite,Médio,Patos de Minas,MG,Brasil,V01,230000.0,2026-08-11,financeiro.rioclaro@example.com
+C0060,Agropecuária Campo Belo Ltda.,CNPJ,07.485.148/0001-02,Bovinocultura de corte (confinamento),Pequeno,Sorriso,MT,Brasil,V02,30000.0,2025-03-10,financeiro.campobelo@example.com
+C0061,Confinamento Água Limpa – Tatiane Martins Andrade,CPF (produtor rural),195.961.010-48,Bovinocultura de corte (confinamento),Pequeno,Rondonópolis,MT,Brasil,V02,35000.0,2025-12-15,financeiro.agualimpa@example.com
+C0062,Casa do Produtor Pedra Branca Ltda.,CNPJ,57.539.210/0001-70,Revenda agropecuária,Médio,Unaí,MG,Brasil,V01,190000.0,2025-02-10,financeiro.doprodutorpedrabranca@example.com
+C0063,Fazenda Serra Azul Ltda.,CNPJ,04.995.314/0001-22,Bovinocultura de leite,Pequeno,Uberaba,MG,Brasil,V02,65000.0,2017-07-31,financeiro.serraazul@example.com
+C0064,Nutrição Animal São José Ltda.,CNPJ,42.474.480/0001-72,Fábrica de ração comercial,Pequeno,Paracatu,MG,Brasil,V01,50000.0,2017-06-28,financeiro.animalsaojose@example.com
+C0065,Agropecuária Paraíso Ltda.,CNPJ,52845618000156,Bovinocultura de corte (confinamento),Grande,Rondonópolis,MT,Brasil,V02,800000.0,2016-09-20,financeiro.paraiso@example.com
+C0066,GRANJA DE SUÍNOS LAGOA SECA LTDA.,CNPJ,42.669.814/0001-63,Suinocultura,Médio,Pará de Minas,MG,Brasil,V01,120000.0,2010-11-01,financeiro.desuinoslagoaseca@example.com
+C0067,Suinocultura Buriti Ltda.,CNPJ,63.886.918/0001-08,Suinocultura,Pequeno,Formiga,MG,Brasil,V01,85000.0,2010-07-08,financeiro.buriti@example.com
+C0068,Granja de Suínos Três Irmãos Ltda.,CNPJ,95.631.439/0001-29,Suinocultura,Médio,Barreiras,BA,Brasil,V03,180000.0,2011-06-27,financeiro.desuinostresirmaos@example.com
+C0069,Nutrição Animal Santa Fé Ltda.,CNPJ,72.466.412/0001-22,Fábrica de ração comercial,Grande,Montes Claros,MG,Brasil,V01,1200000.0,2026-07-17,financeiro.animalsantafe@example.com
+C0070,Laticínios Pontal – Luciana Silva Andrade,CPF (produtor rural),781.768.878-89,Bovinocultura de leite,Pequeno,Pará de Minas,MG,Brasil,V01,50000.0,2018-01-12,financeiro.pontal@example.com
+C0071,Avícola Mata Verde Ltda.,CNPJ,57.566.055/0001-80,Avicultura,Grande,Ribeirão Preto,SP,Brasil,V03,1200000.0,2023-11-28,financeiro.mataverde@example.com
+C0072,Cooperativa Agropecuária de Pará de Minas,CNPJ,78.531.624/0001-22,Cooperativa agropecuária,Médio,Pará de Minas,MG,Brasil,V01,240000.0,2014-11-04,financeiro.dosprodutoresburiti@example.com
+C0073,Casa do Produtor Capim Branco Ltda.,CNPJ,01.917.229/0001-58,Revenda agropecuária,Pequeno,Pará de Minas,MG,Brasil,V01,55000.0,2020-11-30,financeiro.doprodutorcapimbranco@example.com
+C0074,Nutrição Animal Nova Aurora Ltda.,CNPJ,45.791.016/0001-06,Fábrica de ração comercial,Médio,Barreiras,BA,Brasil,V03,150000.0,2020-11-27,financeiro.animalnovaaurora@example.com
+C0075,Agropecuária Capim Branco – Aline Pinto Melo,CPF (produtor rural),115.937.873-83,Bovinocultura de corte (confinamento),Pequeno,Patos de Minas,MG,Brasil,V01,60000.0,2024-08-19,financeiro.capimbranco@example.com
+C0076,Agropecuária Ouro Verde – Isabela Pinto Silva,CPF (produtor rural),877.132.744-48,Bovinocultura de corte (confinamento),Pequeno,Pitangui,MG,Brasil,V01,30000.0,2026-08-10,financeiro.ouroverde@example.com
+C0077,Suinocultura Pedra Branca Ltda.,CNPJ,31.433.591/0001-14,Suinocultura,Grande,Luís Eduardo Magalhães,BA,Brasil,V03,1200000.0,2015-07-06,financeiro.pedrabranca@example.com
+C0078,Casa do Produtor Rio Claro Ltda.,CNPJ,15.866.271/0001-00,Revenda agropecuária,Grande,Ribeirão Preto,SP,Brasil,V03,400000.0,2025-11-03,financeiro.doprodutorrioclaro@example.com
+C0079,Avícola Bom Jardim S.R.L.,NIT,2665403737,Bovinocultura de corte (confinamento),Grande,Santa Cruz de la Sierra,EX,Bolívia,V04,1250000.0,2022-09-26,financeiro.bomjardim@example.com
+C0080,Agroganadera dos Produtores Aroeira S.A.,RUC,80093313-5,Cooperativa agropecuária,Médio,Ciudad del Este,EX,Paraguai,V04,220000.0,2015-11-02,financeiro.dosprodutoresaroeira@example.com
+C0081,Avícola Palmital S.A.,RUC,80082610-8,Bovinocultura de corte (confinamento),Médio,Ciudad del Este,EX,Paraguai,V04,100000.0,2010-07-14,financeiro.palmital@example.com
+C0082,Avícola de Suínos Monte Alegre S.A.,RUC,80058915-2,Suinocultura,Médio,Santa Rita,EX,Paraguai,V04,180000.0,2014-03-07,financeiro.desuinosmontealegre@example.com
+C0083,Avícola Cachoeira S.A.,RUC,80033545-9,Avicultura,Médio,Santa Rita,EX,Paraguai,V04,280000.0,2014-04-17,financeiro.cachoeira@example.com
+C0084,Avícola Primavera S.A.,RUC,80044628-9,Bovinocultura de corte (confinamento),Médio,Ciudad del Este,EX,Paraguai,V04,230000.0,2025-05-12,financeiro.primavera@example.com
+C0085,Granja de Suínos Rio Claro LTDA,CNPJ,50.135.100/0001-01,Suinocultura,Médio,Lucas do Rio Verde,MT,Brasil,V02,250000.0,2026-04-14,financeiro.desuinosrioclaro@example.com

@@ -1,0 +1,19 @@
+{
+  "razao_social": "Metalúrgica Modelo Ltda.",
+  "nome_fantasia": "Metalúrgica Modelo",
+  "cnpj": "15.881.399/0001-34",
+  "inscricao_estadual": "001.234567.00-89",
+  "cnae_principal": "2833-0/00 – Fabricação de máquinas e equipamentos para a agricultura e pecuária",
+  "regime_tributario": "Lucro Presumido",
+  "endereco": "Av. das Indústrias, 1200 – Distrito Industrial",
+  "cidade": "Pará de Minas",
+  "uf": "MG",
+  "fundacao": "2001-03-12",
+  "ramo": "Projeto, fabricação e montagem de equipamentos e fábricas de ração animal, sal mineral e proteinados",
+  "mercados": "Brasil (MG, GO, MT, MS, SP, PR, BA, ES), Paraguai e Bolívia",
+  "banco": "Banco Fictício S.A. – agência 0001 – conta corrente 12345-6",
+  "saldo_bancario_inicial": 850000.0,
+  "data_saldo_inicial": "2024-12-31",
+  "periodo_da_base": "2025-01-02 a 2026-11-30",
+  "observacao": "Empresa, pessoas e números inventados para fins de portfólio."
+}

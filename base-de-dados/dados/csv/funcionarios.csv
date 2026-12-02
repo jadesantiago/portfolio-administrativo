@@ -1,0 +1,61 @@
+﻿matricula,nome,cpf,email,setor,cargo,data_admissao,data_desligamento,situacao,salario_base,nrs_exigidas,ultimo_aso,vencimento_aso,nr10_treinamento,nr10_validade,nr12_treinamento,nr12_validade,nr35_treinamento,nr35_validade
+0001,Wagner Vieira Guimarães,114.170.753-50,wagner.guimaraes@example.com,Diretoria,Diretor geral,2001-03-12,,Ativo,22000.0,,2026-01-20,2027-01-20,,,,,,
+0002,Camila Teixeira Oliveira,151.884.472-31,camila.oliveira@example.com,Diretoria,Diretor industrial,2013-12-31,,Ativo,18000.0,NR-12,2025-11-14,2026-11-14,,,2025-06-23,2027-06-23,,
+0003,Viviane Rezende Barbosa,698.716.897-05,viviane.barbosa@example.com,Engenharia,Engenheiro mecânico,2014-04-10,,Ativo,9400.0,NR-12,2026-04-28,2027-04-28,,,2026-08-30,2028-08-30,,
+0004,Juliana Teixeira Oliveira,809.320.819-40,juliana.oliveira@example.com,Engenharia,Engenheiro mecânico,2018-08-27,,Ativo,10800.0,NR-12,2026-03-30,2027-03-30,,,2025-06-23,2027-06-23,,
+0005,João Xavier Freitas,778.486.488-42,joao.freitas@example.com,Engenharia,Engenheiro eletricista,2016-10-24,,Ativo,9000.0,NR-10,2026-09-29,2027-09-29,2025-02-27,2027-02-27,,,,
+0006,Leandro Freitas Teixeira,002.978.753-02,leandro.teixeira@example.com,Engenharia,Projetista,2010-07-19,,Ativo,5200.0,,2026-07-16,2027-07-16,,,,,,
+0007,Paulo Oliveira Guimarães,680.457.178-90,paulo.guimaraes@example.com,Engenharia,Projetista,2017-06-20,,Ativo,5850.0,,2026-03-21,2027-03-21,,,,,,
+0008,Marcos Oliveira Campos,147.513.627-71,marcos.campos@example.com,PCP,Analista de PCP,2015-07-20,,Ativo,4200.0,,2026-03-30,2027-03-30,,,,,,
+0009,Ana Almeida Duarte,193.319.084-15,ana.duarte@example.com,PCP,Programador de produção,2016-02-15,,Ativo,3600.0,,2025-09-28,2026-09-28,,,,,,
+0010,Ana Santos Lacerda,728.379.298-83,ana.lacerda@example.com,Caldeiraria e solda,Soldador,2013-01-11,,Ativo,3650.0,NR-12,2026-02-09,2027-02-09,,,2024-10-04,2026-10-04,,
+0011,Juliana Queiroz Duarte,948.662.836-02,juliana.duarte@example.com,Caldeiraria e solda,Soldador,2020-12-29,,Ativo,3250.0,NR-12,2026-09-22,2027-09-22,,,2024-09-19,2026-09-19,,
+0012,Fernanda Almeida Ferreira,500.875.475-03,fernanda.ferreira@example.com,Caldeiraria e solda,Soldador,2025-12-01,,Ativo,3150.0,NR-12,2025-12-01,2026-12-01,,,2025-12-10,2027-12-10,,
+0013,Paulo Fonseca Guimarães,983.695.793-61,paulo.guimaraes@example.com,Caldeiraria e solda,Soldador,2018-10-29,,Ativo,3600.0,NR-12,2026-09-04,2027-09-04,,,2026-06-26,2028-06-26,,
+0014,Carla Dias Teixeira,807.370.283-51,carla.teixeira@example.com,Caldeiraria e solda,Soldador,2010-05-21,,Ativo,3600.0,NR-12,2026-09-03,2027-09-03,,,2026-10-15,2028-10-15,,
+0015,Alexandre Gomes Lima,861.642.524-15,alexandre.lima@example.com,Caldeiraria e solda,Soldador,2024-12-09,,Ativo,3250.0,NR-12,2026-07-14,2027-07-14,,,2025-09-21,2027-09-21,,
+0016,Juliana Andrade Guimarães,771.884.133-20,juliana.guimaraes@example.com,Caldeiraria e solda,Caldeireiro,2012-06-14,,Ativo,3700.0,NR-12,2026-06-17,2027-06-17,,,2025-06-17,2027-06-17,,
+0017,Paulo Almeida Duarte,205.258.983-01,paulo.duarte@example.com,Caldeiraria e solda,Caldeireiro,2020-06-25,,Ativo,3600.0,NR-12,2026-02-24,2027-02-24,,,2024-09-19,2026-09-19,,
+0018,Diego Fonseca Pinto,494.821.416-79,diego.pinto@example.com,Caldeiraria e solda,Caldeireiro,2022-11-07,,Ativo,3800.0,NR-12,2026-08-13,2027-08-13,,,2025-04-26,2027-04-26,,
+0019,Kátia Lima Ferreira,185.491.452-97,katia.ferreira@example.com,Caldeiraria e solda,Caldeireiro,2007-05-11,,Ativo,4000.0,NR-12,2025-11-26,2026-11-26,,,2026-05-25,2028-05-25,,
+0020,Ana Oliveira Dias,600.130.411-42,ana.dias@example.com,Caldeiraria e solda,Ajudante de produção,2015-03-27,,Ativo,2150.0,NR-12,2025-10-29,2026-10-29,,,2026-03-12,2028-03-12,,
+0021,Paulo Santos Ribeiro,065.939.761-72,paulo.ribeiro@example.com,Caldeiraria e solda,Ajudante de produção,2019-08-15,,Ativo,2100.0,NR-12,2025-11-30,2026-11-30,,,2025-03-11,2027-03-11,,
+0022,Fernanda Silva Oliveira,604.541.465-90,fernanda.oliveira@example.com,Caldeiraria e solda,Ajudante de produção,2012-07-19,,Ativo,2200.0,NR-12,2026-06-01,2027-06-01,,,2026-10-02,2028-10-02,,
+0023,Natália Barbosa Rocha,911.028.594-60,natalia.rocha@example.com,Caldeiraria e solda,Ajudante de produção,2018-07-31,,Ativo,1900.0,NR-12,2026-10-04,2027-10-04,,,2026-06-17,2028-06-17,,
+0024,Wagner Barbosa Xavier,363.228.088-69,wagner.xavier@example.com,Usinagem,Torneiro mecânico,2008-10-31,,Ativo,3800.0,NR-12,2026-05-18,2027-05-18,,,2025-11-09,2027-11-09,,
+0025,João Teixeira Oliveira,764.529.128-10,joao.oliveira@example.com,Usinagem,Torneiro mecânico,2011-02-14,,Ativo,3500.0,NR-12,2026-07-12,2027-07-12,,,2025-05-25,2027-05-25,,
+0026,Rodrigo Cardoso Oliveira,003.703.826-50,rodrigo.oliveira@example.com,Usinagem,Operador de CNC,2020-03-13,,Ativo,4200.0,NR-12,2025-11-15,2026-11-15,,,2026-01-09,2028-01-09,,
+0027,Diego Silva Moreira,577.879.432-03,diego.moreira@example.com,Usinagem,Operador de CNC,2024-08-05,,Ativo,4000.0,NR-12,2026-08-20,2027-08-20,,,2025-11-12,2027-11-12,,
+0028,Sérgio Vieira Lacerda,602.145.842-75,sergio.lacerda@example.com,Pintura,Pintor industrial,2026-01-19,,Ativo,2800.0,NR-12,2026-06-02,2027-06-02,,,2026-01-19,2028-01-19,,
+0029,Débora Ferreira Barbosa,490.668.828-40,debora.barbosa@example.com,Pintura,Pintor industrial,2010-11-15,,Ativo,3150.0,NR-12,2025-12-09,2026-12-09,,,2025-04-13,2027-04-13,,
+0030,João Ferreira Duarte,409.324.484-70,joao.duarte@example.com,Montagem interna,Montador mecânico,2022-06-07,,Ativo,3300.0,NR-12,2026-02-23,2027-02-23,,,2026-03-08,2028-03-08,,
+0031,Fernanda Santos Gomes,976.582.802-08,fernanda.gomes@example.com,Montagem interna,Montador mecânico,2010-03-26,,Ativo,3800.0,NR-12,2026-01-12,2027-01-12,,,2026-11-21,2028-11-21,,
+0032,Larissa Ribeiro Lacerda,051.543.829-43,larissa.lacerda@example.com,Montagem interna,Montador mecânico,2006-08-21,,Ativo,3700.0,NR-12,2026-03-12,2027-03-12,,,2025-01-16,2027-01-16,,
+0033,Gabriela Nogueira Gomes,164.941.577-00,gabriela.gomes@example.com,Montagem interna,Montador mecânico,2013-04-26,,Ativo,3400.0,NR-12,2025-09-28,2026-09-28,,,2024-11-16,2026-11-16,,
+0034,Camila Fonseca Nogueira,117.443.256-00,camila.nogueira@example.com,Montagem externa,Montador externo,2021-05-03,,Ativo,4050.0,NR-12;NR-35,2026-02-04,2027-02-04,,,2025-12-12,2027-12-12,2026-09-07,2028-09-07
+0035,Alexandre Rocha Ribeiro,735.569.632-72,alexandre.ribeiro@example.com,Montagem externa,Montador externo,2025-03-24,,Ativo,3800.0,NR-12;NR-35,2026-06-23,2027-06-23,,,2026-06-03,2028-06-03,2026-05-13,2028-05-13
+0036,Leandro Campos Gomes,742.843.528-57,leandro.gomes@example.com,Montagem externa,Montador externo,2012-01-02,,Ativo,3650.0,NR-12;NR-35,2026-10-01,2027-10-01,,,2026-01-07,2028-01-07,2026-03-03,2028-03-03
+0037,Vanessa Fonseca Pinto,856.517.883-87,vanessa.pinto@example.com,Montagem externa,Montador externo,2018-11-19,,Ativo,3750.0,NR-12;NR-35,2026-05-09,2027-05-09,,,2025-10-17,2027-10-17,2026-11-08,2028-11-08
+0038,Simone Xavier Santos,048.425.996-26,simone.santos@example.com,Montagem externa,Eletricista de montagem,2013-05-31,,Ativo,3850.0,NR-10;NR-35,2026-05-10,2027-05-10,2024-11-19,2026-11-19,,,2026-06-06,2028-06-06
+0039,Ana Freitas Rocha,450.378.495-19,ana.rocha@example.com,Montagem externa,Eletricista de montagem,2006-11-06,,Ativo,4350.0,NR-10;NR-35,2026-01-09,2027-01-09,2026-07-30,2028-07-30,,,2025-01-23,2027-01-23
+0040,Débora Duarte Martins,739.241.968-42,debora.martins@example.com,Assistência técnica,Técnico de assistência,2023-04-03,,Ativo,4000.0,NR-10;NR-12;NR-35,2026-10-13,2027-10-13,2026-06-24,2028-06-24,2025-12-28,2027-12-28,2026-04-20,2028-04-20
+0041,Bruno Gomes Ferreira,837.555.597-57,bruno.ferreira@example.com,Assistência técnica,Técnico de assistência,2012-01-30,,Ativo,4750.0,NR-10;NR-12;NR-35,2026-11-08,2027-11-08,2026-05-25,2028-05-25,2025-05-16,2027-05-16,2024-11-09,2026-11-09
+0042,Aline Oliveira Guimarães,720.754.735-87,aline.guimaraes@example.com,Compras e almoxarifado,Comprador,2024-10-25,,Ativo,4200.0,,2026-01-05,2027-01-05,,,,,,
+0043,Wesley Pinto Teixeira,618.847.918-59,wesley.teixeira@example.com,Compras e almoxarifado,Almoxarife,2010-11-24,,Ativo,2650.0,,2025-10-09,2026-10-09,,,,,,
+0044,Aline Ribeiro Guimarães,182.488.619-53,aline.guimaraes@example.com,Compras e almoxarifado,Almoxarife,2020-10-26,,Ativo,2600.0,,2026-08-30,2027-08-30,,,,,,
+0045,Paulo Melo Barbosa,828.347.285-26,paulo.barbosa@example.com,Comercial,Vendedor técnico,2011-05-30,,Ativo,4700.0,,2026-03-15,2027-03-15,,,,,,
+0046,Débora Silva Teixeira,298.222.900-55,debora.teixeira@example.com,Comercial,Vendedor técnico,2019-10-21,,Ativo,5250.0,,2026-08-26,2027-08-26,,,,,,
+0047,Marcos Pinto Rezende,527.220.226-05,marcos.rezende@example.com,Comercial,Vendedor técnico,2009-02-16,,Ativo,4750.0,,2026-02-27,2027-02-27,,,,,,
+0048,Wesley Guimarães Barbosa,176.252.807-05,wesley.barbosa@example.com,Comercial,Vendedor técnico,2010-12-15,,Ativo,5000.0,,2026-02-26,2027-02-26,,,,,,
+0049,Gabriela Almeida Costa,450.283.166-27,gabriela.costa@example.com,Comercial,Assistente comercial,2013-12-02,,Ativo,2900.0,,2025-12-05,2026-12-05,,,,,,
+0050,Rafael Martins Lima,352.866.753-28,rafael.lima@example.com,Administrativo e financeiro,Analista financeiro,2011-01-17,,Ativo,4800.0,,2026-03-22,2027-03-22,,,,,,
+0051,Diego Rezende Campos,311.592.123-33,diego.campos@example.com,Administrativo e financeiro,Assistente administrativo,2019-08-12,,Ativo,2700.0,,2026-08-14,2027-08-14,,,,,,
+0052,Leandro Xavier Martins,445.607.874-09,leandro.martins@example.com,Administrativo e financeiro,Auxiliar de faturamento,2006-09-07,,Ativo,2400.0,,2026-09-17,2027-09-17,,,,,,
+0053,Isabela Santos Guimarães,357.699.085-21,isabela.guimaraes@example.com,Administrativo e financeiro,Analista de departamento pessoal,2008-05-30,,Ativo,4000.0,,2026-02-17,2027-02-17,,,,,,
+0054,Paulo Duarte Andrade,814.401.901-60,paulo.andrade@example.com,Usinagem,Operador de CNC,2024-04-01,2026-01-21,Desligado,4450.0,NR-12,2026-01-21,,,,2025-06-10,2027-06-10,,
+0055,Fernanda Campos Ferreira,252.016.128-06,fernanda.ferreira@example.com,Montagem externa,Eletricista de montagem,2022-04-01,2026-09-14,Desligado,4250.0,NR-10;NR-35,2026-09-14,,2025-05-26,2027-05-26,,,2026-11-08,2028-11-08
+0056,Eduarda Barbosa Cardoso,247.357.363-87,eduarda.cardoso@example.com,Usinagem,Operador de CNC,2023-09-06,2026-10-12,Desligado,3900.0,NR-12,2026-10-12,,,,2025-12-23,2027-12-23,,
+0057,Carla Ribeiro Vieira,197.967.807-39,carla.vieira@example.com,Montagem externa,Eletricista de montagem,2017-08-03,2026-06-16,Desligado,4200.0,NR-10;NR-35,2026-06-16,,2025-09-07,2027-09-07,,,2026-05-21,2028-05-21
+0058,Vinícius Souza Cardoso,546.905.982-07,vinicius.cardoso@example.com,Usinagem,Torneiro mecânico,2015-02-23,2026-05-25,Desligado,3750.0,NR-12,2026-05-25,,,,2025-06-15,2027-06-15,,
+0059,Otávio Fonseca Silva,116.603.304-08,otavio.silva@example.com,Montagem externa,Eletricista de montagem,2013-09-16,2026-09-24,Desligado,4200.0,NR-10;NR-35,2026-09-24,,2025-08-19,2027-08-19,,,2025-10-11,2027-10-11
+0060,Fábio Pinto Silva,381.780.578-08,fabio.silva@example.com,Caldeiraria e solda,Ajudante de produção,2015-10-05,2025-10-20,Desligado,2200.0,NR-12,2025-10-20,,,,2026-10-24,2028-10-24,,

@@ -1,0 +1,797 @@
+﻿numero_pedido,item,produto_codigo,descricao,quantidade,preco_unitario,desconto_pct,valor_total
+PV-24-0001,1,EQP-007,Rosca transportadora calha 4 m,2,8600.0,0.0,17200.0
+PV-24-0001,2,EQP-014,Caçamba transportadora de pesagem,1,29000.0,0.0,29000.0
+PV-24-0001,3,EQP-011,Silo redondo dosador 20 m³,1,39000.0,0.0,39000.0
+PV-24-0002,1,EQP-015,Alimentador rotativo,1,11500.0,5.0,10925.0
+PV-24-0003,1,FAB-002,Fábrica de ração vertical 5 t/h,1,662800.0,10.0,596520.0
+PV-24-0003,2,EQP-001,Misturador horizontal de ração 1.000 kg,1,68000.0,10.0,61200.0
+PV-24-0003,3,EQP-010,Peneira rotativa de limpeza,1,47000.0,10.0,42300.0
+PV-24-0004,1,EQP-010,Peneira rotativa de limpeza,2,47000.0,0.0,94000.0
+PV-24-0004,2,PEC-007,Motor elétrico 5 cv,1,2900.0,0.0,2900.0
+PV-24-0005,1,EQP-001,Misturador horizontal de ração 1.000 kg,1,68000.0,3.0,65960.0
+PV-24-0005,2,EQP-016,Transportador vertical Skip,1,64000.0,3.0,62080.0
+PV-24-0006,1,EQP-008,Transportador Redler 10 m,1,56000.0,2.0,54880.0
+PV-24-0007,1,EQP-002,Misturador de pás 2.000 kg,1,145000.0,5.0,137750.0
+PV-24-0008,1,EQP-011,Silo redondo dosador 20 m³,1,39000.0,5.0,37050.0
+PV-24-0009,1,FAB-001,Mini fábrica de ração 1 t/h,1,173300.0,8.0,159436.0
+PV-24-0010,1,EQP-015,Alimentador rotativo,2,11500.0,7.0,21390.0
+PV-24-0010,2,PEC-009,Helicoide para rosca 6 m,3,1900.0,7.0,5301.0
+PV-24-0011,1,EQP-009,Ensacadeira com balança,1,38000.0,7.0,35340.0
+PV-24-0011,2,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,7.0,6324.0
+PV-24-0011,3,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,7.0,9114.0
+PV-24-0012,1,EQP-003,Moinho de martelos 15 cv,1,32000.0,2.0,31360.0
+PV-24-0012,2,EQP-015,Alimentador rotativo,1,11500.0,2.0,11270.0
+PV-24-0012,3,EQP-001,Misturador horizontal de ração 1.000 kg,1,68000.0,2.0,66640.0
+PV-24-0013,1,FAB-002,Fábrica de ração vertical 5 t/h,1,595500.0,6.0,559770.0
+PV-24-0014,1,EQP-005,Elevador de canecas 12 m,1,42000.0,8.0,38640.0
+PV-24-0015,1,EQP-009,Ensacadeira com balança,3,38000.0,5.0,108300.0
+PV-24-0016,1,FAB-001,Mini fábrica de ração 1 t/h,1,206100.0,6.0,193734.0
+PV-24-0017,1,EQP-003,Moinho de martelos 15 cv,2,32000.0,7.0,59520.0
+PV-24-0017,2,PEC-011,Célula de carga 1.000 kg,1,1650.0,7.0,1534.5
+PV-24-0018,1,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,0.0,6800.0
+PV-24-0018,2,EQP-008,Transportador Redler 10 m,1,56000.0,0.0,56000.0
+PV-24-0018,3,EQP-005,Elevador de canecas 12 m,1,42000.0,0.0,42000.0
+PV-24-0019,1,EQP-002,Misturador de pás 2.000 kg,1,145000.0,0.0,145000.0
+PV-24-0019,2,EQP-012,Válvula direcional de fluxo 4 vias,2,6800.0,0.0,13600.0
+PV-24-0019,3,PEC-002,Peneira para moinho 3 mm,2,380.0,0.0,760.0
+PV-24-0020,1,EQP-011,Silo redondo dosador 20 m³,1,39000.0,7.0,36270.0
+PV-24-0020,2,EQP-002,Misturador de pás 2.000 kg,1,145000.0,7.0,134850.0
+PV-24-0021,1,EQP-016,Transportador vertical Skip,1,64000.0,7.0,59520.0
+PV-24-0021,2,PEC-009,Helicoide para rosca 6 m,1,1900.0,7.0,1767.0
+PV-24-0022,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1069900.0,5.0,1016405.0
+PV-25-0001,1,PEC-007,Motor elétrico 5 cv,4,2900.0,5.0,11020.0
+PV-25-0001,2,PEC-006,Motor elétrico 15 cv,1,6900.0,5.0,6555.0
+PV-25-0002,1,EQP-002,Misturador de pás 2.000 kg,1,145000.0,7.0,134850.0
+PV-25-0002,2,EQP-011,Silo redondo dosador 20 m³,1,39000.0,7.0,36270.0
+PV-25-0003,1,EQP-015,Alimentador rotativo,3,11500.0,3.0,33465.0
+PV-25-0003,2,PEC-006,Motor elétrico 15 cv,2,6900.0,3.0,13386.0
+PV-25-0004,1,FAB-001,Mini fábrica de ração 1 t/h,1,187500.0,6.0,176250.0
+PV-25-0004,2,EQP-015,Alimentador rotativo,1,11500.0,6.0,10810.0
+PV-25-0005,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,450.0,5.0,1282.5
+PV-25-0005,2,PEC-011,Célula de carga 1.000 kg,5,1650.0,5.0,7837.5
+PV-25-0005,3,PEC-010,Jogo de pás para misturador,1,3200.0,5.0,3040.0
+PV-25-0006,1,EQP-013,Cone vibratório,2,7400.0,5.0,14060.0
+PV-25-0006,2,EQP-011,Silo redondo dosador 20 m³,2,39000.0,5.0,74100.0
+PV-25-0006,3,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,5.0,9310.0
+PV-25-0007,1,EQP-009,Ensacadeira com balança,1,38000.0,8.0,34960.0
+PV-25-0007,2,EQP-006,Rosca transportadora tubular 6 m,2,9800.0,8.0,18032.0
+PV-25-0008,1,PEC-002,Peneira para moinho 3 mm,5,380.0,0.0,1900.0
+PV-25-0009,1,PEC-001,Jogo de martelos para moinho (24 un),3,1200.0,2.0,3528.0
+PV-25-0009,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,2.0,441.0
+PV-25-0010,1,PEC-008,Motorredutor 3 cv,1,4800.0,5.0,4560.0
+PV-25-0011,1,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,0.0,4800.0
+PV-25-0011,2,PEC-002,Peneira para moinho 3 mm,4,380.0,0.0,1520.0
+PV-25-0011,3,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0012,1,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,5.0,1140.0
+PV-25-0012,2,PEC-005,Rolamento autocompensador 22210,3,520.0,5.0,1482.0
+PV-25-0013,1,PEC-008,Motorredutor 3 cv,2,4800.0,2.0,9408.0
+PV-25-0014,1,PEC-005,Rolamento autocompensador 22210,5,520.0,0.0,2600.0
+PV-25-0014,2,PEC-006,Motor elétrico 15 cv,2,6900.0,0.0,13800.0
+PV-25-0014,3,PEC-011,Célula de carga 1.000 kg,6,1650.0,0.0,9900.0
+PV-25-0015,1,PEC-003,"Correia para elevador 6"" (metro)",30,290.0,2.0,8526.0
+PV-25-0015,2,PEC-005,Rolamento autocompensador 22210,5,520.0,2.0,2548.0
+PV-25-0015,3,PEC-010,Jogo de pás para misturador,3,3200.0,2.0,9408.0
+PV-25-0016,1,EQP-012,Válvula direcional de fluxo 4 vias,2,6800.0,0.0,13600.0
+PV-25-0016,2,PEC-007,Motor elétrico 5 cv,1,2900.0,0.0,2900.0
+PV-25-0017,1,PEC-009,Helicoide para rosca 6 m,3,1900.0,0.0,5700.0
+PV-25-0017,2,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0017,3,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0017,4,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,450.0,0.0,1350.0
+PV-25-0018,1,EQP-007,Rosca transportadora calha 4 m,2,8600.0,8.0,15824.0
+PV-25-0018,2,EQP-015,Alimentador rotativo,1,11500.0,8.0,10580.0
+PV-25-0019,1,EQP-011,Silo redondo dosador 20 m³,1,39000.0,2.0,38220.0
+PV-25-0019,2,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,2.0,6664.0
+PV-25-0019,3,PEC-011,Célula de carga 1.000 kg,2,1650.0,2.0,3234.0
+PV-25-0020,1,PEC-003,"Correia para elevador 6"" (metro)",10,290.0,2.0,2842.0
+PV-25-0020,2,PEC-002,Peneira para moinho 3 mm,4,380.0,2.0,1489.6
+PV-25-0020,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,2.0,2646.0
+PV-25-0020,4,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,2.0,1176.0
+PV-25-0021,1,PEC-007,Motor elétrico 5 cv,1,2900.0,0.0,2900.0
+PV-25-0021,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,0.0,3300.0
+PV-25-0021,3,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0022,1,PEC-001,Jogo de martelos para moinho (24 un),2,1200.0,5.0,2280.0
+PV-25-0023,1,PEC-002,Peneira para moinho 3 mm,2,380.0,5.0,722.0
+PV-25-0023,2,PEC-008,Motorredutor 3 cv,2,4800.0,5.0,9120.0
+PV-25-0023,3,PEC-001,Jogo de martelos para moinho (24 un),6,1200.0,5.0,6840.0
+PV-25-0024,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,450.0,5.0,855.0
+PV-25-0024,2,PEC-008,Motorredutor 3 cv,6,4800.0,5.0,27360.0
+PV-25-0025,1,EQP-005,Elevador de canecas 12 m,1,42000.0,5.0,39900.0
+PV-25-0026,1,PEC-005,Rolamento autocompensador 22210,1,520.0,0.0,520.0
+PV-25-0027,1,PEC-002,Peneira para moinho 3 mm,4,380.0,0.0,1520.0
+PV-25-0027,2,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0028,1,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0028,2,PEC-001,Jogo de martelos para moinho (24 un),3,1200.0,0.0,3600.0
+PV-25-0028,3,PEC-011,Célula de carga 1.000 kg,1,1650.0,0.0,1650.0
+PV-25-0029,1,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0029,2,PEC-009,Helicoide para rosca 6 m,3,1900.0,0.0,5700.0
+PV-25-0029,3,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,0.0,1200.0
+PV-25-0029,4,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0030,1,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0031,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,975300.0,12.0,858264.0
+PV-25-0032,1,PEC-008,Motorredutor 3 cv,1,4800.0,0.0,4800.0
+PV-25-0033,1,EQP-016,Transportador vertical Skip,3,64000.0,0.0,192000.0
+PV-25-0034,1,PEC-011,Célula de carga 1.000 kg,5,1650.0,3.0,8002.5
+PV-25-0035,1,PEC-005,Rolamento autocompensador 22210,2,520.0,0.0,1040.0
+PV-25-0035,2,PEC-007,Motor elétrico 5 cv,1,2900.0,0.0,2900.0
+PV-25-0035,3,PEC-008,Motorredutor 3 cv,5,4800.0,0.0,24000.0
+PV-25-0035,4,PEC-009,Helicoide para rosca 6 m,3,1900.0,0.0,5700.0
+PV-25-0036,1,PEC-010,Jogo de pás para misturador,6,3200.0,0.0,19200.0
+PV-25-0036,2,PEC-007,Motor elétrico 5 cv,6,2900.0,0.0,17400.0
+PV-25-0036,3,PEC-012,Painel elétrico de comando,1,12500.0,0.0,12500.0
+PV-25-0037,1,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,3.0,4656.0
+PV-25-0037,2,PEC-010,Jogo de pás para misturador,3,3200.0,3.0,9312.0
+PV-25-0037,3,PEC-012,Painel elétrico de comando,2,12500.0,3.0,24250.0
+PV-25-0037,4,PEC-006,Motor elétrico 15 cv,1,6900.0,3.0,6693.0
+PV-25-0038,1,PEC-011,Célula de carga 1.000 kg,1,1650.0,5.0,1567.5
+PV-25-0038,2,PEC-010,Jogo de pás para misturador,3,3200.0,5.0,9120.0
+PV-25-0038,3,PEC-009,Helicoide para rosca 6 m,1,1900.0,5.0,1805.0
+PV-25-0038,4,PEC-007,Motor elétrico 5 cv,6,2900.0,5.0,16530.0
+PV-25-0039,1,PEC-010,Jogo de pás para misturador,1,3200.0,0.0,3200.0
+PV-25-0040,1,PEC-002,Peneira para moinho 3 mm,2,380.0,0.0,760.0
+PV-25-0040,2,PEC-010,Jogo de pás para misturador,3,3200.0,0.0,9600.0
+PV-25-0040,3,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0040,4,PEC-008,Motorredutor 3 cv,2,4800.0,0.0,9600.0
+PV-25-0041,1,FAB-002,Fábrica de ração vertical 5 t/h,1,610400.0,6.0,573776.0
+PV-25-0042,1,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0042,2,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0042,3,PEC-005,Rolamento autocompensador 22210,1,520.0,0.0,520.0
+PV-25-0042,4,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,0.0,4800.0
+PV-25-0043,1,EQP-007,Rosca transportadora calha 4 m,1,8600.0,3.0,8342.0
+PV-25-0043,2,EQP-005,Elevador de canecas 12 m,2,42000.0,3.0,81480.0
+PV-25-0043,3,PEC-001,Jogo de martelos para moinho (24 un),2,1200.0,3.0,2328.0
+PV-25-0044,1,PEC-001,Jogo de martelos para moinho (24 un),6,1200.0,0.0,7200.0
+PV-25-0045,1,PEC-006,Motor elétrico 15 cv,2,6900.0,0.0,13800.0
+PV-25-0046,1,EQP-009,Ensacadeira com balança,2,38000.0,5.0,72200.0
+PV-25-0046,2,EQP-007,Rosca transportadora calha 4 m,1,8600.0,5.0,8170.0
+PV-25-0047,1,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,5.0,9310.0
+PV-25-0047,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,5.0,3135.0
+PV-25-0048,1,PEC-011,Célula de carga 1.000 kg,5,1650.0,2.0,8085.0
+PV-25-0048,2,PEC-003,"Correia para elevador 6"" (metro)",30,290.0,2.0,8526.0
+PV-25-0049,1,PEC-008,Motorredutor 3 cv,4,4800.0,0.0,19200.0
+PV-25-0050,1,PEC-003,"Correia para elevador 6"" (metro)",15,290.0,5.0,4132.5
+PV-25-0050,2,PEC-006,Motor elétrico 15 cv,1,6900.0,5.0,6555.0
+PV-25-0050,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,5.0,427.5
+PV-25-0051,1,PEC-003,"Correia para elevador 6"" (metro)",15,290.0,0.0,4350.0
+PV-25-0051,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,450.0,0.0,1350.0
+PV-25-0051,3,PEC-010,Jogo de pás para misturador,5,3200.0,0.0,16000.0
+PV-25-0052,1,EQP-003,Moinho de martelos 15 cv,2,32000.0,8.0,58880.0
+PV-25-0052,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,8.0,414.0
+PV-25-0053,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,3.0,2619.0
+PV-25-0053,2,PEC-012,Painel elétrico de comando,1,12500.0,3.0,12125.0
+PV-25-0053,3,PEC-009,Helicoide para rosca 6 m,5,1900.0,3.0,9215.0
+PV-25-0054,1,EQP-004,Moinho de alta performance MNT 125,1,98000.0,2.0,96040.0
+PV-25-0054,2,EQP-009,Ensacadeira com balança,1,38000.0,2.0,37240.0
+PV-25-0055,1,EQP-011,Silo redondo dosador 20 m³,1,39000.0,0.0,39000.0
+PV-25-0055,2,PEC-001,Jogo de martelos para moinho (24 un),2,1200.0,0.0,2400.0
+PV-25-0056,1,PEC-012,Painel elétrico de comando,1,12500.0,0.0,12500.0
+PV-25-0056,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,0.0,3300.0
+PV-25-0057,1,PEC-008,Motorredutor 3 cv,5,4800.0,0.0,24000.0
+PV-25-0058,1,PEC-007,Motor elétrico 5 cv,6,2900.0,3.0,16878.0
+PV-25-0058,2,PEC-006,Motor elétrico 15 cv,1,6900.0,3.0,6693.0
+PV-25-0058,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,3.0,2619.0
+PV-25-0059,1,EQP-014,Caçamba transportadora de pesagem,1,29000.0,0.0,29000.0
+PV-25-0059,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,0.0,450.0
+PV-25-0060,1,FAB-001,Mini fábrica de ração 1 t/h,1,201500.0,5.0,191425.0
+PV-25-0061,1,PEC-005,Rolamento autocompensador 22210,1,520.0,0.0,520.0
+PV-25-0061,2,PEC-009,Helicoide para rosca 6 m,2,1900.0,0.0,3800.0
+PV-25-0061,3,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0061,4,PEC-001,Jogo de martelos para moinho (24 un),5,1200.0,0.0,6000.0
+PV-25-0062,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1082700.0,10.0,974430.0
+PV-25-0062,2,EQP-013,Cone vibratório,1,7400.0,10.0,6660.0
+PV-25-0063,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,450.0,0.0,1800.0
+PV-25-0063,2,PEC-006,Motor elétrico 15 cv,2,6900.0,0.0,13800.0
+PV-25-0063,3,PEC-005,Rolamento autocompensador 22210,3,520.0,0.0,1560.0
+PV-25-0063,4,PEC-010,Jogo de pás para misturador,2,3200.0,0.0,6400.0
+PV-25-0064,1,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,5.0,4560.0
+PV-25-0064,2,PEC-005,Rolamento autocompensador 22210,1,520.0,5.0,494.0
+PV-25-0065,1,PEC-005,Rolamento autocompensador 22210,6,520.0,5.0,2964.0
+PV-25-0065,2,PEC-008,Motorredutor 3 cv,1,4800.0,5.0,4560.0
+PV-25-0065,3,PEC-011,Célula de carga 1.000 kg,2,1650.0,5.0,3135.0
+PV-25-0066,1,PEC-002,Peneira para moinho 3 mm,6,380.0,5.0,2166.0
+PV-25-0066,2,PEC-009,Helicoide para rosca 6 m,3,1900.0,5.0,5415.0
+PV-25-0067,1,PEC-008,Motorredutor 3 cv,1,4800.0,0.0,4800.0
+PV-25-0067,2,PEC-011,Célula de carga 1.000 kg,6,1650.0,0.0,9900.0
+PV-25-0067,3,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0067,4,PEC-005,Rolamento autocompensador 22210,3,520.0,0.0,1560.0
+PV-25-0068,1,PEC-005,Rolamento autocompensador 22210,5,520.0,0.0,2600.0
+PV-25-0068,2,PEC-012,Painel elétrico de comando,1,12500.0,0.0,12500.0
+PV-25-0069,1,PEC-002,Peneira para moinho 3 mm,3,380.0,5.0,1083.0
+PV-25-0069,2,PEC-008,Motorredutor 3 cv,4,4800.0,5.0,18240.0
+PV-25-0069,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,5.0,2565.0
+PV-25-0070,1,EQP-003,Moinho de martelos 15 cv,1,32000.0,7.0,29760.0
+PV-25-0070,2,EQP-012,Válvula direcional de fluxo 4 vias,3,6800.0,7.0,18972.0
+PV-25-0071,1,EQP-005,Elevador de canecas 12 m,1,42000.0,2.0,41160.0
+PV-25-0071,2,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,2.0,9604.0
+PV-25-0072,1,EQP-007,Rosca transportadora calha 4 m,1,8600.0,8.0,7912.0
+PV-25-0072,2,EQP-008,Transportador Redler 10 m,1,56000.0,8.0,51520.0
+PV-25-0072,3,EQP-005,Elevador de canecas 12 m,3,42000.0,8.0,115920.0
+PV-25-0072,4,PEC-010,Jogo de pás para misturador,1,3200.0,8.0,2944.0
+PV-25-0073,1,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0073,2,PEC-011,Célula de carga 1.000 kg,6,1650.0,0.0,9900.0
+PV-25-0074,1,PEC-009,Helicoide para rosca 6 m,5,1900.0,0.0,9500.0
+PV-25-0074,2,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0074,3,PEC-011,Célula de carga 1.000 kg,1,1650.0,0.0,1650.0
+PV-25-0075,1,PEC-011,Célula de carga 1.000 kg,3,1650.0,0.0,4950.0
+PV-25-0075,2,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0076,1,PEC-011,Célula de carga 1.000 kg,1,1650.0,5.0,1567.5
+PV-25-0077,1,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,5.0,9310.0
+PV-25-0077,2,EQP-016,Transportador vertical Skip,1,64000.0,5.0,60800.0
+PV-25-0078,1,PEC-011,Célula de carga 1.000 kg,2,1650.0,3.0,3201.0
+PV-25-0078,2,PEC-007,Motor elétrico 5 cv,6,2900.0,3.0,16878.0
+PV-25-0078,3,PEC-005,Rolamento autocompensador 22210,5,520.0,3.0,2522.0
+PV-25-0079,1,EQP-003,Moinho de martelos 15 cv,1,32000.0,3.0,31040.0
+PV-25-0079,2,EQP-006,Rosca transportadora tubular 6 m,1,9800.0,3.0,9506.0
+PV-25-0079,3,EQP-013,Cone vibratório,2,7400.0,3.0,14356.0
+PV-25-0079,4,PEC-011,Célula de carga 1.000 kg,1,1650.0,3.0,1600.5
+PV-25-0080,1,PEC-001,Jogo de martelos para moinho (24 un),6,1200.0,2.0,7056.0
+PV-25-0080,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,2.0,2646.0
+PV-25-0080,3,PEC-012,Painel elétrico de comando,2,12500.0,2.0,24500.0
+PV-25-0080,4,PEC-009,Helicoide para rosca 6 m,4,1900.0,2.0,7448.0
+PV-25-0081,1,EQP-009,Ensacadeira com balança,1,38000.0,8.0,34960.0
+PV-25-0081,2,PEC-005,Rolamento autocompensador 22210,1,520.0,8.0,478.4
+PV-25-0082,1,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,0.0,7540.0
+PV-25-0082,2,PEC-002,Peneira para moinho 3 mm,4,380.0,0.0,1520.0
+PV-25-0082,3,PEC-001,Jogo de martelos para moinho (24 un),5,1200.0,0.0,6000.0
+PV-25-0083,1,PEC-005,Rolamento autocompensador 22210,4,520.0,0.0,2080.0
+PV-25-0083,2,PEC-002,Peneira para moinho 3 mm,1,380.0,0.0,380.0
+PV-25-0084,1,PEC-003,"Correia para elevador 6"" (metro)",30,290.0,0.0,8700.0
+PV-25-0084,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,0.0,3300.0
+PV-25-0084,3,PEC-001,Jogo de martelos para moinho (24 un),6,1200.0,0.0,7200.0
+PV-25-0084,4,PEC-012,Painel elétrico de comando,1,12500.0,0.0,12500.0
+PV-25-0085,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,450.0,0.0,1800.0
+PV-25-0086,1,PEC-001,Jogo de martelos para moinho (24 un),6,1200.0,0.0,7200.0
+PV-25-0086,2,PEC-003,"Correia para elevador 6"" (metro)",15,290.0,0.0,4350.0
+PV-25-0086,3,PEC-009,Helicoide para rosca 6 m,3,1900.0,0.0,5700.0
+PV-25-0086,4,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0087,1,FAB-002,Fábrica de ração vertical 5 t/h,1,666100.0,8.0,612812.0
+PV-25-0088,1,EQP-014,Caçamba transportadora de pesagem,1,29000.0,7.0,26970.0
+PV-25-0089,1,PEC-005,Rolamento autocompensador 22210,1,520.0,5.0,494.0
+PV-25-0090,1,EQP-005,Elevador de canecas 12 m,1,42000.0,2.0,41160.0
+PV-25-0090,2,EQP-016,Transportador vertical Skip,1,64000.0,2.0,62720.0
+PV-25-0090,3,EQP-002,Misturador de pás 2.000 kg,1,145000.0,2.0,142100.0
+PV-25-0090,4,PEC-009,Helicoide para rosca 6 m,3,1900.0,2.0,5586.0
+PV-25-0091,1,PEC-008,Motorredutor 3 cv,5,4800.0,5.0,22800.0
+PV-25-0092,1,PEC-005,Rolamento autocompensador 22210,6,520.0,3.0,3026.4
+PV-25-0092,2,PEC-003,"Correia para elevador 6"" (metro)",10,290.0,3.0,2813.0
+PV-25-0092,3,PEC-008,Motorredutor 3 cv,3,4800.0,3.0,13968.0
+PV-25-0092,4,PEC-010,Jogo de pás para misturador,1,3200.0,3.0,3104.0
+PV-25-0093,1,EQP-015,Alimentador rotativo,3,11500.0,0.0,34500.0
+PV-25-0094,1,FAB-005,Fábrica de sal mineral 3 t/h,1,532400.0,3.0,516428.0
+PV-25-0094,2,EQP-009,Ensacadeira com balança,1,38000.0,3.0,36860.0
+PV-25-0094,3,EQP-002,Misturador de pás 2.000 kg,1,145000.0,3.0,140650.0
+PV-25-0095,1,PEC-008,Motorredutor 3 cv,4,4800.0,5.0,18240.0
+PV-25-0095,2,PEC-011,Célula de carga 1.000 kg,3,1650.0,5.0,4702.5
+PV-25-0095,3,PEC-012,Painel elétrico de comando,2,12500.0,5.0,23750.0
+PV-25-0095,4,PEC-010,Jogo de pás para misturador,3,3200.0,5.0,9120.0
+PV-25-0096,1,PEC-009,Helicoide para rosca 6 m,1,1900.0,0.0,1900.0
+PV-25-0096,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,0.0,3300.0
+PV-25-0096,3,PEC-008,Motorredutor 3 cv,3,4800.0,0.0,14400.0
+PV-25-0096,4,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,0.0,1200.0
+PV-25-0097,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,450.0,0.0,1350.0
+PV-25-0097,2,PEC-011,Célula de carga 1.000 kg,2,1650.0,0.0,3300.0
+PV-25-0097,3,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0097,4,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0098,1,PEC-002,Peneira para moinho 3 mm,3,380.0,2.0,1117.2
+PV-25-0098,2,PEC-008,Motorredutor 3 cv,6,4800.0,2.0,28224.0
+PV-25-0098,3,PEC-009,Helicoide para rosca 6 m,6,1900.0,2.0,11172.0
+PV-25-0098,4,PEC-007,Motor elétrico 5 cv,6,2900.0,2.0,17052.0
+PV-25-0099,1,EQP-016,Transportador vertical Skip,1,64000.0,2.0,62720.0
+PV-25-0099,2,EQP-003,Moinho de martelos 15 cv,3,32000.0,2.0,94080.0
+PV-25-0099,3,PEC-007,Motor elétrico 5 cv,2,2900.0,2.0,5684.0
+PV-25-0100,1,EQP-014,Caçamba transportadora de pesagem,1,29000.0,0.0,29000.0
+PV-25-0101,1,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,0.0,7540.0
+PV-25-0101,2,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0102,1,EQP-009,Ensacadeira com balança,1,38000.0,5.0,36100.0
+PV-25-0102,2,EQP-002,Misturador de pás 2.000 kg,3,145000.0,5.0,413250.0
+PV-25-0102,3,PEC-010,Jogo de pás para misturador,3,3200.0,5.0,9120.0
+PV-25-0103,1,PEC-005,Rolamento autocompensador 22210,6,520.0,3.0,3026.4
+PV-25-0103,2,PEC-006,Motor elétrico 15 cv,1,6900.0,3.0,6693.0
+PV-25-0103,3,PEC-007,Motor elétrico 5 cv,1,2900.0,3.0,2813.0
+PV-25-0103,4,PEC-011,Célula de carga 1.000 kg,1,1650.0,3.0,1600.5
+PV-25-0104,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1037600.0,12.0,913088.0
+PV-25-0104,2,EQP-003,Moinho de martelos 15 cv,1,32000.0,12.0,28160.0
+PV-25-0105,1,PEC-002,Peneira para moinho 3 mm,1,380.0,0.0,380.0
+PV-25-0105,2,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,0.0,7540.0
+PV-25-0106,1,PEC-011,Célula de carga 1.000 kg,1,1650.0,5.0,1567.5
+PV-25-0107,1,PEC-002,Peneira para moinho 3 mm,2,380.0,0.0,760.0
+PV-25-0107,2,PEC-003,"Correia para elevador 6"" (metro)",15,290.0,0.0,4350.0
+PV-25-0107,3,PEC-008,Motorredutor 3 cv,1,4800.0,0.0,4800.0
+PV-25-0108,1,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,3.0,6596.0
+PV-25-0109,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,0.0,2700.0
+PV-25-0109,2,PEC-007,Motor elétrico 5 cv,2,2900.0,0.0,5800.0
+PV-25-0109,3,PEC-001,Jogo de martelos para moinho (24 un),3,1200.0,0.0,3600.0
+PV-25-0109,4,PEC-008,Motorredutor 3 cv,3,4800.0,0.0,14400.0
+PV-25-0110,1,PEC-002,Peneira para moinho 3 mm,4,380.0,0.0,1520.0
+PV-25-0110,2,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0111,1,EQP-004,Moinho de alta performance MNT 125,3,98000.0,5.0,279300.0
+PV-25-0111,2,EQP-014,Caçamba transportadora de pesagem,1,29000.0,5.0,27550.0
+PV-25-0111,3,EQP-002,Misturador de pás 2.000 kg,1,145000.0,5.0,137750.0
+PV-25-0111,4,PEC-003,"Correia para elevador 6"" (metro)",2,290.0,5.0,551.0
+PV-25-0112,1,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,0.0,4800.0
+PV-25-0112,2,PEC-008,Motorredutor 3 cv,3,4800.0,0.0,14400.0
+PV-25-0112,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,450.0,0.0,900.0
+PV-25-0113,1,PEC-002,Peneira para moinho 3 mm,3,380.0,0.0,1140.0
+PV-25-0114,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,3.0,2619.0
+PV-25-0114,2,PEC-009,Helicoide para rosca 6 m,4,1900.0,3.0,7372.0
+PV-25-0115,1,EQP-014,Caçamba transportadora de pesagem,1,29000.0,5.0,27550.0
+PV-25-0115,2,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,5.0,1140.0
+PV-25-0116,1,PEC-003,"Correia para elevador 6"" (metro)",10,290.0,0.0,2900.0
+PV-25-0116,2,PEC-001,Jogo de martelos para moinho (24 un),3,1200.0,0.0,3600.0
+PV-25-0116,3,PEC-007,Motor elétrico 5 cv,2,2900.0,0.0,5800.0
+PV-25-0117,1,PEC-005,Rolamento autocompensador 22210,3,520.0,5.0,1482.0
+PV-25-0117,2,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,5.0,7163.0
+PV-25-0117,3,PEC-002,Peneira para moinho 3 mm,2,380.0,5.0,722.0
+PV-25-0117,4,PEC-010,Jogo de pás para misturador,6,3200.0,5.0,18240.0
+PV-25-0118,1,PEC-001,Jogo de martelos para moinho (24 un),1,1200.0,0.0,1200.0
+PV-25-0118,2,PEC-003,"Correia para elevador 6"" (metro)",30,290.0,0.0,8700.0
+PV-25-0118,3,PEC-010,Jogo de pás para misturador,3,3200.0,0.0,9600.0
+PV-25-0118,4,PEC-005,Rolamento autocompensador 22210,5,520.0,0.0,2600.0
+PV-25-0119,1,EQP-005,Elevador de canecas 12 m,3,42000.0,5.0,119700.0
+PV-25-0120,1,PEC-007,Motor elétrico 5 cv,1,2900.0,2.0,2842.0
+PV-25-0121,1,EQP-007,Rosca transportadora calha 4 m,1,8600.0,7.0,7998.0
+PV-25-0121,2,EQP-015,Alimentador rotativo,1,11500.0,7.0,10695.0
+PV-25-0122,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1004100.0,6.0,943854.0
+PV-25-0122,2,EQP-005,Elevador de canecas 12 m,1,42000.0,6.0,39480.0
+PV-25-0123,1,EQP-003,Moinho de martelos 15 cv,1,32000.0,0.0,32000.0
+PV-25-0123,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,0.0,450.0
+PV-25-0124,1,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,8.0,6256.0
+PV-25-0125,1,EQP-013,Cone vibratório,1,7400.0,3.0,7178.0
+PV-25-0125,2,EQP-010,Peneira rotativa de limpeza,1,47000.0,3.0,45590.0
+PV-25-0125,3,EQP-002,Misturador de pás 2.000 kg,2,145000.0,3.0,281300.0
+PV-25-0126,1,EQP-013,Cone vibratório,1,7400.0,0.0,7400.0
+PV-25-0126,2,EQP-012,Válvula direcional de fluxo 4 vias,2,6800.0,0.0,13600.0
+PV-25-0126,3,EQP-005,Elevador de canecas 12 m,2,42000.0,0.0,84000.0
+PV-25-0127,1,PEC-001,Jogo de martelos para moinho (24 un),3,1200.0,0.0,3600.0
+PV-25-0127,2,PEC-006,Motor elétrico 15 cv,1,6900.0,0.0,6900.0
+PV-25-0127,3,PEC-003,"Correia para elevador 6"" (metro)",10,290.0,0.0,2900.0
+PV-25-0127,4,PEC-010,Jogo de pás para misturador,3,3200.0,0.0,9600.0
+PV-25-0128,1,PEC-006,Motor elétrico 15 cv,2,6900.0,3.0,13386.0
+PV-25-0129,1,PEC-012,Painel elétrico de comando,1,12500.0,5.0,11875.0
+PV-25-0130,1,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,0.0,7540.0
+PV-25-0130,2,PEC-006,Motor elétrico 15 cv,2,6900.0,0.0,13800.0
+PV-25-0130,3,PEC-007,Motor elétrico 5 cv,5,2900.0,0.0,14500.0
+PV-25-0131,1,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,3.0,7313.8
+PV-25-0131,2,PEC-007,Motor elétrico 5 cv,6,2900.0,3.0,16878.0
+PV-25-0132,1,PEC-002,Peneira para moinho 3 mm,3,380.0,0.0,1140.0
+PV-25-0132,2,PEC-008,Motorredutor 3 cv,6,4800.0,0.0,28800.0
+PV-25-0132,3,PEC-003,"Correia para elevador 6"" (metro)",26,290.0,0.0,7540.0
+PV-25-0132,4,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0133,1,PEC-011,Célula de carga 1.000 kg,6,1650.0,0.0,9900.0
+PV-25-0133,2,PEC-012,Painel elétrico de comando,1,12500.0,0.0,12500.0
+PV-25-0133,3,PEC-005,Rolamento autocompensador 22210,6,520.0,0.0,3120.0
+PV-25-0133,4,PEC-007,Motor elétrico 5 cv,3,2900.0,0.0,8700.0
+PV-25-0134,1,PEC-006,Motor elétrico 15 cv,2,6900.0,5.0,13110.0
+PV-25-0134,2,PEC-005,Rolamento autocompensador 22210,5,520.0,5.0,2470.0
+PV-25-0134,3,PEC-009,Helicoide para rosca 6 m,2,1900.0,5.0,3610.0
+PV-25-0135,1,EQP-009,Ensacadeira com balança,3,38000.0,5.0,108300.0
+PV-25-0136,1,PEC-002,Peneira para moinho 3 mm,5,380.0,0.0,1900.0
+PV-25-0136,2,PEC-011,Célula de carga 1.000 kg,3,1650.0,0.0,4950.0
+PV-25-0136,3,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,0.0,4800.0
+PV-25-0137,1,FAB-004,Fábrica de alta performance 30 t/h,1,2463700.0,12.0,2168056.0
+PV-25-0138,1,EQP-008,Transportador Redler 10 m,2,56000.0,0.0,112000.0
+PV-25-0138,2,PEC-007,Motor elétrico 5 cv,2,2900.0,0.0,5800.0
+PV-25-0139,1,PEC-007,Motor elétrico 5 cv,6,2900.0,3.0,16878.0
+PV-25-0139,2,PEC-003,"Correia para elevador 6"" (metro)",15,290.0,3.0,4219.5
+PV-25-0139,3,PEC-010,Jogo de pás para misturador,1,3200.0,3.0,3104.0
+PV-25-0140,1,EQP-012,Válvula direcional de fluxo 4 vias,1,6800.0,0.0,6800.0
+PV-25-0141,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,450.0,0.0,450.0
+PV-25-0141,2,PEC-002,Peneira para moinho 3 mm,5,380.0,0.0,1900.0
+PV-25-0141,3,PEC-012,Painel elétrico de comando,2,12500.0,0.0,25000.0
+PV-25-0142,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,450.0,2.0,2205.0
+PV-25-0143,1,PEC-012,Painel elétrico de comando,1,12500.0,3.0,12125.0
+PV-25-0143,2,PEC-006,Motor elétrico 15 cv,1,6900.0,3.0,6693.0
+PV-25-0144,1,EQP-007,Rosca transportadora calha 4 m,1,8600.0,7.0,7998.0
+PV-25-0144,2,EQP-004,Moinho de alta performance MNT 125,1,98000.0,7.0,91140.0
+PV-25-0145,1,EQP-005,Elevador de canecas 12 m,1,42000.0,3.0,40740.0
+PV-25-0146,1,PEC-005,Rolamento autocompensador 22210,1,520.0,3.0,504.4
+PV-25-0146,2,PEC-006,Motor elétrico 15 cv,2,6900.0,3.0,13386.0
+PV-25-0146,3,PEC-010,Jogo de pás para misturador,1,3200.0,3.0,3104.0
+PV-25-0146,4,PEC-011,Célula de carga 1.000 kg,1,1650.0,3.0,1600.5
+PV-25-0147,1,PEC-008,Motorredutor 3 cv,5,4800.0,0.0,24000.0
+PV-25-0147,2,PEC-009,Helicoide para rosca 6 m,3,1900.0,0.0,5700.0
+PV-25-0148,1,PEC-011,Célula de carga 1.000 kg,6,1650.0,0.0,9900.0
+PV-25-0148,2,PEC-002,Peneira para moinho 3 mm,5,380.0,0.0,1900.0
+PV-25-0148,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,450.0,0.0,2700.0
+PV-25-0149,1,FAB-001,Mini fábrica de ração 1 t/h,1,174700.0,12.0,153736.0
+PV-25-0150,1,PEC-011,Célula de carga 1.000 kg,6,1650.0,5.0,9405.0
+PV-25-0150,2,PEC-005,Rolamento autocompensador 22210,2,520.0,5.0,988.0
+PV-25-0150,3,PEC-002,Peneira para moinho 3 mm,3,380.0,5.0,1083.0
+PV-25-0151,1,PEC-001,Jogo de martelos para moinho (24 un),4,1200.0,2.0,4704.0
+PV-25-0151,2,PEC-007,Motor elétrico 5 cv,1,2900.0,2.0,2842.0
+PV-25-0151,3,PEC-002,Peneira para moinho 3 mm,5,380.0,2.0,1862.0
+PV-25-0152,1,EQP-004,Moinho de alta performance MNT 125,1,98000.0,5.0,93100.0
+PV-25-0152,2,EQP-008,Transportador Redler 10 m,1,56000.0,5.0,53200.0
+PV-25-0153,1,EQP-009,Ensacadeira com balança,1,38000.0,0.0,38000.0
+PV-25-0153,2,EQP-004,Moinho de alta performance MNT 125,3,98000.0,0.0,294000.0
+PV-25-0154,1,PEC-012,Painel elétrico de comando,1,12500.0,2.0,12250.0
+PV-25-0154,2,PEC-010,Jogo de pás para misturador,3,3200.0,2.0,9408.0
+PV-25-0154,3,PEC-011,Célula de carga 1.000 kg,4,1650.0,2.0,6468.0
+PV-25-0154,4,PEC-009,Helicoide para rosca 6 m,2,1900.0,2.0,3724.0
+PV-25-0155,1,PEC-011,Célula de carga 1.000 kg,1,1650.0,2.0,1617.0
+PV-25-0156,1,PEC-010,Jogo de pás para misturador,4,3200.0,0.0,12800.0
+PV-25-0157,1,EQP-001,Misturador horizontal de ração 1.000 kg,1,68000.0,5.0,64600.0
+PV-25-0157,2,EQP-005,Elevador de canecas 12 m,2,42000.0,5.0,79800.0
+PV-25-0157,3,EQP-015,Alimentador rotativo,1,11500.0,5.0,10925.0
+PV-26-0001,1,PEC-008,Motorredutor 3 cv,1,5088.0,5.0,4833.6
+PV-26-0001,2,PEC-002,Peneira para moinho 3 mm,1,402.8,5.0,382.66
+PV-26-0001,3,PEC-010,Jogo de pás para misturador,4,3392.0,5.0,12889.6
+PV-26-0001,4,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,5.0,4833.6
+PV-26-0002,1,EQP-008,Transportador Redler 10 m,2,59360.0,8.0,109222.4
+PV-26-0002,2,PEC-011,Célula de carga 1.000 kg,1,1749.0,8.0,1609.08
+PV-26-0003,1,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0003,2,PEC-002,Peneira para moinho 3 mm,5,402.8,0.0,2014.0
+PV-26-0003,3,PEC-011,Célula de carga 1.000 kg,1,1749.0,0.0,1749.0
+PV-26-0003,4,PEC-009,Helicoide para rosca 6 m,5,2014.0,0.0,10070.0
+PV-26-0004,1,EQP-008,Transportador Redler 10 m,1,59360.0,0.0,59360.0
+PV-26-0005,1,PEC-009,Helicoide para rosca 6 m,1,2014.0,2.0,1973.72
+PV-26-0005,2,PEC-001,Jogo de martelos para moinho (24 un),6,1272.0,2.0,7479.36
+PV-26-0005,3,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,2.0,9037.56
+PV-26-0006,1,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,0.0,9222.0
+PV-26-0006,2,PEC-010,Jogo de pás para misturador,2,3392.0,0.0,6784.0
+PV-26-0007,1,PEC-008,Motorredutor 3 cv,2,5088.0,3.0,9870.72
+PV-26-0008,1,FAB-001,Mini fábrica de ração 1 t/h,1,215392.0,6.0,202468.48
+PV-26-0009,1,EQP-005,Elevador de canecas 12 m,2,44520.0,8.0,81916.8
+PV-26-0010,1,EQP-008,Transportador Redler 10 m,1,59360.0,5.0,56392.0
+PV-26-0011,1,EQP-002,Misturador de pás 2.000 kg,2,153700.0,2.0,301252.0
+PV-26-0012,1,PEC-006,Motor elétrico 15 cv,1,7314.0,3.0,7094.58
+PV-26-0012,2,PEC-002,Peneira para moinho 3 mm,3,402.8,3.0,1172.15
+PV-26-0013,1,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,5.0,9868.6
+PV-26-0014,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1109926.0,3.0,1076628.22
+PV-26-0014,2,EQP-013,Cone vibratório,1,7844.0,3.0,7608.68
+PV-26-0015,1,PEC-012,Painel elétrico de comando,1,13250.0,2.0,12985.0
+PV-26-0016,1,PEC-005,Rolamento autocompensador 22210,3,551.2,0.0,1653.6
+PV-26-0016,2,PEC-010,Jogo de pás para misturador,4,3392.0,0.0,13568.0
+PV-26-0017,1,PEC-010,Jogo de pás para misturador,6,3392.0,0.0,20352.0
+PV-26-0017,2,PEC-002,Peneira para moinho 3 mm,1,402.8,0.0,402.8
+PV-26-0018,1,PEC-007,Motor elétrico 5 cv,1,3074.0,0.0,3074.0
+PV-26-0018,2,PEC-002,Peneira para moinho 3 mm,2,402.8,0.0,805.6
+PV-26-0019,1,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,0.0,5088.0
+PV-26-0019,2,PEC-010,Jogo de pás para misturador,5,3392.0,0.0,16960.0
+PV-26-0020,1,EQP-010,Peneira rotativa de limpeza,1,49820.0,7.0,46332.6
+PV-26-0021,1,EQP-012,Válvula direcional de fluxo 4 vias,1,7208.0,2.0,7063.84
+PV-26-0022,1,PEC-001,Jogo de martelos para moinho (24 un),2,1272.0,0.0,2544.0
+PV-26-0022,2,PEC-002,Peneira para moinho 3 mm,4,402.8,0.0,1611.2
+PV-26-0023,1,EQP-016,Transportador vertical Skip,2,67840.0,5.0,128896.0
+PV-26-0024,1,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,2.0,4986.24
+PV-26-0024,2,PEC-012,Painel elétrico de comando,1,13250.0,2.0,12985.0
+PV-26-0024,3,PEC-009,Helicoide para rosca 6 m,2,2014.0,2.0,3947.44
+PV-26-0025,1,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,0.0,9222.0
+PV-26-0026,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,477.0,5.0,1359.45
+PV-26-0026,2,PEC-007,Motor elétrico 5 cv,5,3074.0,5.0,14601.5
+PV-26-0026,3,PEC-002,Peneira para moinho 3 mm,6,402.8,5.0,2295.96
+PV-26-0026,4,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0027,1,EQP-004,Moinho de alta performance MNT 125,1,103880.0,7.0,96608.4
+PV-26-0027,2,EQP-014,Caçamba transportadora de pesagem,1,30740.0,7.0,28588.2
+PV-26-0027,3,EQP-009,Ensacadeira com balança,1,40280.0,7.0,37460.4
+PV-26-0028,1,PEC-008,Motorredutor 3 cv,3,5088.0,3.0,14806.08
+PV-26-0028,2,PEC-006,Motor elétrico 15 cv,1,7314.0,3.0,7094.58
+PV-26-0028,3,PEC-012,Painel elétrico de comando,2,13250.0,3.0,25705.0
+PV-26-0029,1,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0029,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,5.0,906.3
+PV-26-0029,3,PEC-007,Motor elétrico 5 cv,1,3074.0,5.0,2920.3
+PV-26-0030,1,FAB-001,Mini fábrica de ração 1 t/h,1,212530.0,6.0,199778.2
+PV-26-0031,1,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0032,1,EQP-013,Cone vibratório,1,7844.0,8.0,7216.48
+PV-26-0032,2,EQP-016,Transportador vertical Skip,1,67840.0,8.0,62412.8
+PV-26-0032,3,EQP-010,Peneira rotativa de limpeza,2,49820.0,8.0,91668.8
+PV-26-0033,1,EQP-001,Misturador horizontal de ração 1.000 kg,1,72080.0,0.0,72080.0
+PV-26-0034,1,EQP-004,Moinho de alta performance MNT 125,1,103880.0,5.0,98686.0
+PV-26-0035,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,0.0,2385.0
+PV-26-0036,1,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,0.0,4611.0
+PV-26-0036,2,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0036,3,PEC-007,Motor elétrico 5 cv,1,3074.0,0.0,3074.0
+PV-26-0037,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,477.0,0.0,477.0
+PV-26-0037,2,PEC-007,Motor elétrico 5 cv,5,3074.0,0.0,15370.0
+PV-26-0037,3,PEC-003,"Correia para elevador 6"" (metro)",10,307.4,0.0,3074.0
+PV-26-0038,1,PEC-006,Motor elétrico 15 cv,2,7314.0,2.0,14335.44
+PV-26-0039,1,PEC-012,Painel elétrico de comando,2,13250.0,2.0,25970.0
+PV-26-0039,2,PEC-003,"Correia para elevador 6"" (metro)",10,307.4,2.0,3012.52
+PV-26-0040,1,PEC-008,Motorredutor 3 cv,5,5088.0,0.0,25440.0
+PV-26-0040,2,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,0.0,5088.0
+PV-26-0040,3,PEC-002,Peneira para moinho 3 mm,5,402.8,0.0,2014.0
+PV-26-0041,1,PEC-006,Motor elétrico 15 cv,1,7314.0,5.0,6948.3
+PV-26-0041,2,PEC-007,Motor elétrico 5 cv,4,3074.0,5.0,11681.2
+PV-26-0041,3,PEC-003,"Correia para elevador 6"" (metro)",20,307.4,5.0,5840.6
+PV-26-0041,4,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0042,1,EQP-014,Caçamba transportadora de pesagem,2,30740.0,8.0,56561.6
+PV-26-0043,1,EQP-004,Moinho de alta performance MNT 125,1,103880.0,3.0,100763.6
+PV-26-0043,2,EQP-013,Cone vibratório,1,7844.0,3.0,7608.68
+PV-26-0044,1,EQP-003,Moinho de martelos 15 cv,3,33920.0,3.0,98707.2
+PV-26-0044,2,EQP-010,Peneira rotativa de limpeza,1,49820.0,3.0,48325.4
+PV-26-0044,3,EQP-014,Caçamba transportadora de pesagem,2,30740.0,3.0,59635.6
+PV-26-0044,4,PEC-003,"Correia para elevador 6"" (metro)",2,307.4,3.0,596.36
+PV-26-0045,1,PEC-011,Célula de carga 1.000 kg,4,1749.0,0.0,6996.0
+PV-26-0046,1,FAB-003,Fábrica de ração horizontal 10 t/h,1,1149146.0,5.0,1091688.7
+PV-26-0047,1,EQP-002,Misturador de pás 2.000 kg,3,153700.0,3.0,447267.0
+PV-26-0047,2,EQP-011,Silo redondo dosador 20 m³,2,41340.0,3.0,80199.6
+PV-26-0047,3,EQP-007,Rosca transportadora calha 4 m,1,9116.0,3.0,8842.52
+PV-26-0048,1,PEC-008,Motorredutor 3 cv,2,5088.0,5.0,9667.2
+PV-26-0049,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,3.0,3701.52
+PV-26-0050,1,EQP-013,Cone vibratório,1,7844.0,5.0,7451.8
+PV-26-0050,2,PEC-001,Jogo de martelos para moinho (24 un),2,1272.0,5.0,2416.8
+PV-26-0051,1,PEC-002,Peneira para moinho 3 mm,2,402.8,0.0,805.6
+PV-26-0051,2,PEC-010,Jogo de pás para misturador,2,3392.0,0.0,6784.0
+PV-26-0051,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,0.0,954.0
+PV-26-0052,1,PEC-012,Painel elétrico de comando,2,13250.0,3.0,25705.0
+PV-26-0053,1,FAB-002,Fábrica de ração vertical 5 t/h,1,697268.0,3.0,676349.96
+PV-26-0054,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,0.0,1908.0
+PV-26-0054,2,PEC-012,Painel elétrico de comando,2,13250.0,0.0,26500.0
+PV-26-0054,3,PEC-002,Peneira para moinho 3 mm,1,402.8,0.0,402.8
+PV-26-0055,1,PEC-005,Rolamento autocompensador 22210,1,551.2,0.0,551.2
+PV-26-0056,1,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,3.0,4472.67
+PV-26-0056,2,PEC-002,Peneira para moinho 3 mm,6,402.8,3.0,2344.3
+PV-26-0057,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,5.0,3625.2
+PV-26-0057,2,PEC-002,Peneira para moinho 3 mm,1,402.8,5.0,382.66
+PV-26-0057,3,PEC-009,Helicoide para rosca 6 m,4,2014.0,5.0,7653.2
+PV-26-0058,1,PEC-010,Jogo de pás para misturador,5,3392.0,5.0,16112.0
+PV-26-0058,2,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0058,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,5.0,1812.6
+PV-26-0059,1,EQP-012,Válvula direcional de fluxo 4 vias,2,7208.0,3.0,13983.52
+PV-26-0059,2,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,3.0,10076.36
+PV-26-0060,1,PEC-009,Helicoide para rosca 6 m,5,2014.0,0.0,10070.0
+PV-26-0060,2,PEC-007,Motor elétrico 5 cv,3,3074.0,0.0,9222.0
+PV-26-0060,3,PEC-011,Célula de carga 1.000 kg,1,1749.0,0.0,1749.0
+PV-26-0060,4,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,0.0,954.0
+PV-26-0061,1,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,0.0,9222.0
+PV-26-0061,2,PEC-009,Helicoide para rosca 6 m,4,2014.0,0.0,8056.0
+PV-26-0061,3,PEC-002,Peneira para moinho 3 mm,5,402.8,0.0,2014.0
+PV-26-0061,4,PEC-010,Jogo de pás para misturador,5,3392.0,0.0,16960.0
+PV-26-0062,1,EQP-015,Alimentador rotativo,2,12190.0,3.0,23648.6
+PV-26-0063,1,PEC-005,Rolamento autocompensador 22210,5,551.2,0.0,2756.0
+PV-26-0063,2,PEC-007,Motor elétrico 5 cv,1,3074.0,0.0,3074.0
+PV-26-0063,3,PEC-009,Helicoide para rosca 6 m,2,2014.0,0.0,4028.0
+PV-26-0064,1,PEC-008,Motorredutor 3 cv,2,5088.0,0.0,10176.0
+PV-26-0064,2,PEC-010,Jogo de pás para misturador,4,3392.0,0.0,13568.0
+PV-26-0065,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,477.0,3.0,462.69
+PV-26-0066,1,PEC-011,Célula de carga 1.000 kg,4,1749.0,2.0,6856.08
+PV-26-0067,1,PEC-008,Motorredutor 3 cv,6,5088.0,0.0,30528.0
+PV-26-0067,2,PEC-007,Motor elétrico 5 cv,6,3074.0,0.0,18444.0
+PV-26-0067,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,0.0,954.0
+PV-26-0067,4,PEC-002,Peneira para moinho 3 mm,1,402.8,0.0,402.8
+PV-26-0068,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,0.0,1908.0
+PV-26-0068,2,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,0.0,4611.0
+PV-26-0068,3,PEC-005,Rolamento autocompensador 22210,3,551.2,0.0,1653.6
+PV-26-0069,1,PEC-008,Motorredutor 3 cv,6,5088.0,2.0,29917.44
+PV-26-0069,2,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,2.0,9037.56
+PV-26-0070,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,3.0,2313.45
+PV-26-0070,2,PEC-006,Motor elétrico 15 cv,2,7314.0,3.0,14189.16
+PV-26-0071,1,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,2.0,9037.56
+PV-26-0072,1,EQP-008,Transportador Redler 10 m,1,59360.0,8.0,54611.2
+PV-26-0073,1,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0073,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,477.0,0.0,477.0
+PV-26-0073,3,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0073,4,PEC-005,Rolamento autocompensador 22210,6,551.2,0.0,3307.2
+PV-26-0074,1,PEC-006,Motor elétrico 15 cv,2,7314.0,3.0,14189.16
+PV-26-0075,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,0.0,3816.0
+PV-26-0075,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,477.0,0.0,2862.0
+PV-26-0075,3,PEC-005,Rolamento autocompensador 22210,1,551.2,0.0,551.2
+PV-26-0076,1,EQP-016,Transportador vertical Skip,1,67840.0,7.0,63091.2
+PV-26-0076,2,EQP-004,Moinho de alta performance MNT 125,1,103880.0,7.0,96608.4
+PV-26-0076,3,PEC-001,Jogo de martelos para moinho (24 un),1,1272.0,7.0,1182.96
+PV-26-0077,1,PEC-011,Célula de carga 1.000 kg,3,1749.0,0.0,5247.0
+PV-26-0077,2,PEC-005,Rolamento autocompensador 22210,2,551.2,0.0,1102.4
+PV-26-0077,3,PEC-010,Jogo de pás para misturador,1,3392.0,0.0,3392.0
+PV-26-0077,4,PEC-002,Peneira para moinho 3 mm,3,402.8,0.0,1208.4
+PV-26-0078,1,PEC-010,Jogo de pás para misturador,1,3392.0,3.0,3290.24
+PV-26-0078,2,PEC-012,Painel elétrico de comando,2,13250.0,3.0,25705.0
+PV-26-0079,1,EQP-007,Rosca transportadora calha 4 m,2,9116.0,0.0,18232.0
+PV-26-0079,2,EQP-001,Misturador horizontal de ração 1.000 kg,1,72080.0,0.0,72080.0
+PV-26-0079,3,PEC-008,Motorredutor 3 cv,3,5088.0,0.0,15264.0
+PV-26-0080,1,EQP-013,Cone vibratório,2,7844.0,5.0,14903.6
+PV-26-0081,1,FAB-002,Fábrica de ração vertical 5 t/h,1,692074.0,6.0,650549.56
+PV-26-0082,1,PEC-002,Peneira para moinho 3 mm,4,402.8,0.0,1611.2
+PV-26-0082,2,PEC-008,Motorredutor 3 cv,4,5088.0,0.0,20352.0
+PV-26-0082,3,PEC-005,Rolamento autocompensador 22210,6,551.2,0.0,3307.2
+PV-26-0083,1,EQP-011,Silo redondo dosador 20 m³,2,41340.0,7.0,76892.4
+PV-26-0083,2,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,7.0,9660.84
+PV-26-0083,3,EQP-013,Cone vibratório,3,7844.0,7.0,21884.76
+PV-26-0084,1,PEC-005,Rolamento autocompensador 22210,3,551.2,3.0,1603.99
+PV-26-0084,2,PEC-002,Peneira para moinho 3 mm,4,402.8,3.0,1562.86
+PV-26-0085,1,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,2.0,10180.24
+PV-26-0086,1,PEC-010,Jogo de pás para misturador,1,3392.0,5.0,3222.4
+PV-26-0087,1,EQP-008,Transportador Redler 10 m,3,59360.0,0.0,178080.0
+PV-26-0087,2,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0088,1,PEC-006,Motor elétrico 15 cv,2,7314.0,2.0,14335.44
+PV-26-0089,1,PEC-011,Célula de carga 1.000 kg,6,1749.0,0.0,10494.0
+PV-26-0089,2,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,0.0,5088.0
+PV-26-0090,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,0.0,3816.0
+PV-26-0090,2,PEC-008,Motorredutor 3 cv,3,5088.0,0.0,15264.0
+PV-26-0091,1,PEC-011,Célula de carga 1.000 kg,3,1749.0,0.0,5247.0
+PV-26-0091,2,PEC-007,Motor elétrico 5 cv,2,3074.0,0.0,6148.0
+PV-26-0092,1,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0093,1,EQP-005,Elevador de canecas 12 m,1,44520.0,5.0,42294.0
+PV-26-0093,2,PEC-003,"Correia para elevador 6"" (metro)",3,307.4,5.0,876.09
+PV-26-0094,1,EQP-004,Moinho de alta performance MNT 125,2,103880.0,5.0,197372.0
+PV-26-0095,1,PEC-009,Helicoide para rosca 6 m,3,2014.0,0.0,6042.0
+PV-26-0095,2,PEC-010,Jogo de pás para misturador,1,3392.0,0.0,3392.0
+PV-26-0096,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,477.0,2.0,2804.76
+PV-26-0096,2,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,2.0,9037.56
+PV-26-0097,1,PEC-005,Rolamento autocompensador 22210,2,551.2,0.0,1102.4
+PV-26-0097,2,PEC-010,Jogo de pás para misturador,6,3392.0,0.0,20352.0
+PV-26-0097,3,PEC-001,Jogo de martelos para moinho (24 un),6,1272.0,0.0,7632.0
+PV-26-0097,4,PEC-011,Célula de carga 1.000 kg,5,1749.0,0.0,8745.0
+PV-26-0098,1,PEC-009,Helicoide para rosca 6 m,3,2014.0,3.0,5860.74
+PV-26-0099,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,3.0,3701.52
+PV-26-0099,2,PEC-006,Motor elétrico 15 cv,1,7314.0,3.0,7094.58
+PV-26-0099,3,PEC-011,Célula de carga 1.000 kg,6,1749.0,3.0,10179.18
+PV-26-0100,1,EQP-012,Válvula direcional de fluxo 4 vias,1,7208.0,5.0,6847.6
+PV-26-0101,1,EQP-010,Peneira rotativa de limpeza,2,49820.0,2.0,97647.2
+PV-26-0101,2,EQP-014,Caçamba transportadora de pesagem,2,30740.0,2.0,60250.4
+PV-26-0101,3,EQP-008,Transportador Redler 10 m,1,59360.0,2.0,58172.8
+PV-26-0101,4,PEC-002,Peneira para moinho 3 mm,1,402.8,2.0,394.74
+PV-26-0102,1,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0102,2,PEC-010,Jogo de pás para misturador,4,3392.0,0.0,13568.0
+PV-26-0102,3,PEC-008,Motorredutor 3 cv,4,5088.0,0.0,20352.0
+PV-26-0103,1,PEC-002,Peneira para moinho 3 mm,4,402.8,0.0,1611.2
+PV-26-0103,2,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0103,3,PEC-009,Helicoide para rosca 6 m,2,2014.0,0.0,4028.0
+PV-26-0104,1,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0104,2,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,0.0,3816.0
+PV-26-0104,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,0.0,2385.0
+PV-26-0105,1,PEC-009,Helicoide para rosca 6 m,1,2014.0,0.0,2014.0
+PV-26-0105,2,PEC-005,Rolamento autocompensador 22210,2,551.2,0.0,1102.4
+PV-26-0106,1,FAB-005,Fábrica de sal mineral 3 t/h,1,604624.0,3.0,586485.28
+PV-26-0106,2,EQP-009,Ensacadeira com balança,1,40280.0,3.0,39071.6
+PV-26-0107,1,EQP-002,Misturador de pás 2.000 kg,2,153700.0,3.0,298178.0
+PV-26-0108,1,EQP-001,Misturador horizontal de ração 1.000 kg,1,72080.0,3.0,69917.6
+PV-26-0108,2,EQP-002,Misturador de pás 2.000 kg,1,153700.0,3.0,149089.0
+PV-26-0109,1,PEC-012,Painel elétrico de comando,1,13250.0,2.0,12985.0
+PV-26-0109,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,2.0,1869.84
+PV-26-0110,1,PEC-007,Motor elétrico 5 cv,5,3074.0,0.0,15370.0
+PV-26-0111,1,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,5.0,4380.45
+PV-26-0112,1,EQP-014,Caçamba transportadora de pesagem,1,30740.0,2.0,30125.2
+PV-26-0113,1,PEC-007,Motor elétrico 5 cv,1,3074.0,2.0,3012.52
+PV-26-0113,2,PEC-009,Helicoide para rosca 6 m,4,2014.0,2.0,7894.88
+PV-26-0113,3,PEC-006,Motor elétrico 15 cv,2,7314.0,2.0,14335.44
+PV-26-0114,1,PEC-010,Jogo de pás para misturador,4,3392.0,2.0,13296.64
+PV-26-0114,2,PEC-005,Rolamento autocompensador 22210,3,551.2,2.0,1620.53
+PV-26-0114,3,PEC-009,Helicoide para rosca 6 m,1,2014.0,2.0,1973.72
+PV-26-0115,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,2.0,1869.84
+PV-26-0115,2,PEC-009,Helicoide para rosca 6 m,4,2014.0,2.0,7894.88
+PV-26-0115,3,PEC-011,Célula de carga 1.000 kg,6,1749.0,2.0,10284.12
+PV-26-0116,1,PEC-010,Jogo de pás para misturador,2,3392.0,2.0,6648.32
+PV-26-0116,2,PEC-009,Helicoide para rosca 6 m,2,2014.0,2.0,3947.44
+PV-26-0116,3,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,2.0,3739.68
+PV-26-0116,4,PEC-008,Motorredutor 3 cv,3,5088.0,2.0,14958.72
+PV-26-0117,1,PEC-012,Painel elétrico de comando,2,13250.0,5.0,25175.0
+PV-26-0117,2,PEC-008,Motorredutor 3 cv,4,5088.0,5.0,19334.4
+PV-26-0117,3,PEC-009,Helicoide para rosca 6 m,3,2014.0,5.0,5739.9
+PV-26-0118,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",3,477.0,3.0,1388.07
+PV-26-0119,1,EQP-002,Misturador de pás 2.000 kg,1,153700.0,2.0,150626.0
+PV-26-0119,2,EQP-016,Transportador vertical Skip,1,67840.0,2.0,66483.2
+PV-26-0120,1,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0120,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",4,477.0,0.0,1908.0
+PV-26-0120,3,PEC-005,Rolamento autocompensador 22210,4,551.2,0.0,2204.8
+PV-26-0121,1,PEC-005,Rolamento autocompensador 22210,6,551.2,2.0,3241.06
+PV-26-0121,2,PEC-006,Motor elétrico 15 cv,2,7314.0,2.0,14335.44
+PV-26-0122,1,PEC-012,Painel elétrico de comando,2,13250.0,0.0,26500.0
+PV-26-0122,2,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0122,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,0.0,2385.0
+PV-26-0122,4,PEC-001,Jogo de martelos para moinho (24 un),2,1272.0,0.0,2544.0
+PV-26-0123,1,PEC-011,Célula de carga 1.000 kg,2,1749.0,0.0,3498.0
+PV-26-0124,1,EQP-002,Misturador de pás 2.000 kg,1,153700.0,7.0,142941.0
+PV-26-0124,2,EQP-014,Caçamba transportadora de pesagem,1,30740.0,7.0,28588.2
+PV-26-0124,3,PEC-008,Motorredutor 3 cv,2,5088.0,7.0,9463.68
+PV-26-0125,1,PEC-002,Peneira para moinho 3 mm,5,402.8,0.0,2014.0
+PV-26-0125,2,PEC-007,Motor elétrico 5 cv,3,3074.0,0.0,9222.0
+PV-26-0125,3,PEC-010,Jogo de pás para misturador,2,3392.0,0.0,6784.0
+PV-26-0125,4,PEC-003,"Correia para elevador 6"" (metro)",26,307.4,0.0,7992.4
+PV-26-0126,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,5.0,2265.75
+PV-26-0126,2,PEC-005,Rolamento autocompensador 22210,1,551.2,5.0,523.64
+PV-26-0127,1,PEC-009,Helicoide para rosca 6 m,3,2014.0,0.0,6042.0
+PV-26-0127,2,PEC-007,Motor elétrico 5 cv,1,3074.0,0.0,3074.0
+PV-26-0127,3,PEC-001,Jogo de martelos para moinho (24 un),5,1272.0,0.0,6360.0
+PV-26-0128,1,PEC-005,Rolamento autocompensador 22210,1,551.2,0.0,551.2
+PV-26-0129,1,PEC-003,"Correia para elevador 6"" (metro)",26,307.4,2.0,7832.55
+PV-26-0129,2,PEC-011,Célula de carga 1.000 kg,6,1749.0,2.0,10284.12
+PV-26-0130,1,EQP-014,Caçamba transportadora de pesagem,2,30740.0,3.0,59635.6
+PV-26-0130,2,EQP-011,Silo redondo dosador 20 m³,1,41340.0,3.0,40099.8
+PV-26-0131,1,EQP-014,Caçamba transportadora de pesagem,1,30740.0,5.0,29203.0
+PV-26-0132,1,PEC-006,Motor elétrico 15 cv,1,7314.0,5.0,6948.3
+PV-26-0132,2,PEC-010,Jogo de pás para misturador,6,3392.0,5.0,19334.4
+PV-26-0133,1,EQP-007,Rosca transportadora calha 4 m,1,9116.0,0.0,9116.0
+PV-26-0134,1,FAB-004,Fábrica de alta performance 30 t/h,1,2664416.0,6.0,2504551.04
+PV-26-0135,1,PEC-005,Rolamento autocompensador 22210,2,551.2,2.0,1080.35
+PV-26-0136,1,PEC-008,Motorredutor 3 cv,5,5088.0,5.0,24168.0
+PV-26-0136,2,PEC-007,Motor elétrico 5 cv,3,3074.0,5.0,8760.9
+PV-26-0136,3,PEC-011,Célula de carga 1.000 kg,4,1749.0,5.0,6646.2
+PV-26-0137,1,PEC-002,Peneira para moinho 3 mm,3,402.8,3.0,1172.15
+PV-26-0137,2,PEC-009,Helicoide para rosca 6 m,5,2014.0,3.0,9767.9
+PV-26-0138,1,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0138,2,PEC-002,Peneira para moinho 3 mm,5,402.8,5.0,1913.3
+PV-26-0138,3,PEC-007,Motor elétrico 5 cv,5,3074.0,5.0,14601.5
+PV-26-0139,1,PEC-009,Helicoide para rosca 6 m,4,2014.0,0.0,8056.0
+PV-26-0139,2,PEC-001,Jogo de martelos para moinho (24 un),2,1272.0,0.0,2544.0
+PV-26-0139,3,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",1,477.0,0.0,477.0
+PV-26-0139,4,PEC-012,Painel elétrico de comando,2,13250.0,0.0,26500.0
+PV-26-0140,1,PEC-003,"Correia para elevador 6"" (metro)",30,307.4,0.0,9222.0
+PV-26-0140,2,PEC-001,Jogo de martelos para moinho (24 un),2,1272.0,0.0,2544.0
+PV-26-0140,3,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0140,4,PEC-007,Motor elétrico 5 cv,3,3074.0,0.0,9222.0
+PV-26-0141,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",5,477.0,0.0,2385.0
+PV-26-0141,2,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0142,1,EQP-016,Transportador vertical Skip,1,67840.0,8.0,62412.8
+PV-26-0142,2,PEC-012,Painel elétrico de comando,2,13250.0,8.0,24380.0
+PV-26-0143,1,PEC-011,Célula de carga 1.000 kg,1,1749.0,3.0,1696.53
+PV-26-0144,1,EQP-009,Ensacadeira com balança,1,40280.0,8.0,37057.6
+PV-26-0144,2,EQP-005,Elevador de canecas 12 m,1,44520.0,8.0,40958.4
+PV-26-0145,1,EQP-010,Peneira rotativa de limpeza,2,49820.0,2.0,97647.2
+PV-26-0146,1,EQP-015,Alimentador rotativo,1,12190.0,8.0,11214.8
+PV-26-0146,2,EQP-002,Misturador de pás 2.000 kg,2,153700.0,8.0,282808.0
+PV-26-0147,1,PEC-012,Painel elétrico de comando,2,13250.0,0.0,26500.0
+PV-26-0148,1,EQP-015,Alimentador rotativo,1,12190.0,5.0,11580.5
+PV-26-0148,2,PEC-003,"Correia para elevador 6"" (metro)",1,307.4,5.0,292.03
+PV-26-0149,1,PEC-010,Jogo de pás para misturador,6,3392.0,3.0,19741.44
+PV-26-0150,1,PEC-011,Célula de carga 1.000 kg,5,1749.0,3.0,8482.65
+PV-26-0150,2,PEC-010,Jogo de pás para misturador,4,3392.0,3.0,13160.96
+PV-26-0151,1,PEC-012,Painel elétrico de comando,2,13250.0,5.0,25175.0
+PV-26-0151,2,PEC-007,Motor elétrico 5 cv,6,3074.0,5.0,17521.8
+PV-26-0151,3,PEC-003,"Correia para elevador 6"" (metro)",10,307.4,5.0,2920.3
+PV-26-0151,4,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,5.0,906.3
+PV-26-0152,1,EQP-003,Moinho de martelos 15 cv,1,33920.0,8.0,31206.4
+PV-26-0153,1,PEC-008,Motorredutor 3 cv,3,5088.0,5.0,14500.8
+PV-26-0153,2,PEC-010,Jogo de pás para misturador,6,3392.0,5.0,19334.4
+PV-26-0153,3,PEC-001,Jogo de martelos para moinho (24 un),5,1272.0,5.0,6042.0
+PV-26-0154,1,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0154,2,PEC-001,Jogo de martelos para moinho (24 un),6,1272.0,0.0,7632.0
+PV-26-0154,3,PEC-006,Motor elétrico 15 cv,2,7314.0,0.0,14628.0
+PV-26-0155,1,PEC-005,Rolamento autocompensador 22210,1,551.2,3.0,534.66
+PV-26-0155,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,3.0,925.38
+PV-26-0156,1,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,2.0,10180.24
+PV-26-0156,2,EQP-010,Peneira rotativa de limpeza,2,49820.0,2.0,97647.2
+PV-26-0157,1,PEC-008,Motorredutor 3 cv,3,5088.0,2.0,14958.72
+PV-26-0157,2,PEC-005,Rolamento autocompensador 22210,6,551.2,2.0,3241.06
+PV-26-0158,1,PEC-009,Helicoide para rosca 6 m,3,2014.0,5.0,5739.9
+PV-26-0158,2,PEC-011,Célula de carga 1.000 kg,2,1749.0,5.0,3323.1
+PV-26-0159,1,EQP-006,Rosca transportadora tubular 6 m,1,10388.0,0.0,10388.0
+PV-26-0159,2,PEC-012,Painel elétrico de comando,3,13250.0,0.0,39750.0
+PV-26-0160,1,PEC-008,Motorredutor 3 cv,6,5088.0,0.0,30528.0
+PV-26-0160,2,PEC-011,Célula de carga 1.000 kg,6,1749.0,0.0,10494.0
+PV-26-0160,3,PEC-005,Rolamento autocompensador 22210,6,551.2,0.0,3307.2
+PV-26-0161,1,EQP-007,Rosca transportadora calha 4 m,1,9116.0,3.0,8842.52
+PV-26-0161,2,EQP-005,Elevador de canecas 12 m,3,44520.0,3.0,129553.2
+PV-26-0162,1,EQP-013,Cone vibratório,2,7844.0,5.0,14903.6
+PV-26-0162,2,PEC-007,Motor elétrico 5 cv,3,3074.0,5.0,8760.9
+PV-26-0163,1,PEC-001,Jogo de martelos para moinho (24 un),4,1272.0,3.0,4935.36
+PV-26-0164,1,PEC-012,Painel elétrico de comando,2,13250.0,3.0,25705.0
+PV-26-0164,2,PEC-007,Motor elétrico 5 cv,6,3074.0,3.0,17890.68
+PV-26-0164,3,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,3.0,4472.67
+PV-26-0165,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,477.0,2.0,2804.76
+PV-26-0165,2,PEC-005,Rolamento autocompensador 22210,4,551.2,2.0,2160.7
+PV-26-0165,3,PEC-003,"Correia para elevador 6"" (metro)",20,307.4,2.0,6025.04
+PV-26-0166,1,PEC-008,Motorredutor 3 cv,2,5088.0,5.0,9667.2
+PV-26-0166,2,PEC-003,"Correia para elevador 6"" (metro)",26,307.4,5.0,7592.78
+PV-26-0166,3,PEC-012,Painel elétrico de comando,2,13250.0,5.0,25175.0
+PV-26-0166,4,PEC-010,Jogo de pás para misturador,3,3392.0,5.0,9667.2
+PV-26-0167,1,EQP-010,Peneira rotativa de limpeza,2,49820.0,8.0,91668.8
+PV-26-0167,2,EQP-007,Rosca transportadora calha 4 m,1,9116.0,8.0,8386.72
+PV-26-0168,1,PEC-002,Peneira para moinho 3 mm,3,402.8,0.0,1208.4
+PV-26-0168,2,PEC-005,Rolamento autocompensador 22210,3,551.2,0.0,1653.6
+PV-26-0169,1,EQP-009,Ensacadeira com balança,1,40280.0,3.0,39071.6
+PV-26-0169,2,PEC-002,Peneira para moinho 3 mm,2,402.8,3.0,781.43
+PV-26-0170,1,EQP-013,Cone vibratório,1,7844.0,8.0,7216.48
+PV-26-0170,2,PEC-008,Motorredutor 3 cv,3,5088.0,8.0,14042.88
+PV-26-0171,1,PEC-011,Célula de carga 1.000 kg,2,1749.0,0.0,3498.0
+PV-26-0171,2,PEC-003,"Correia para elevador 6"" (metro)",20,307.4,0.0,6148.0
+PV-26-0172,1,FAB-002,Fábrica de ração vertical 5 t/h,1,652324.0,10.0,587091.6
+PV-26-0172,2,EQP-008,Transportador Redler 10 m,1,59360.0,10.0,53424.0
+PV-26-0172,3,EQP-013,Cone vibratório,1,7844.0,10.0,7059.6
+PV-26-0173,1,PEC-012,Painel elétrico de comando,2,13250.0,0.0,26500.0
+PV-26-0173,2,PEC-007,Motor elétrico 5 cv,6,3074.0,0.0,18444.0
+PV-26-0173,3,PEC-005,Rolamento autocompensador 22210,1,551.2,0.0,551.2
+PV-26-0174,1,PEC-011,Célula de carga 1.000 kg,5,1749.0,0.0,8745.0
+PV-26-0174,2,PEC-007,Motor elétrico 5 cv,2,3074.0,0.0,6148.0
+PV-26-0174,3,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0175,1,PEC-012,Painel elétrico de comando,1,13250.0,0.0,13250.0
+PV-26-0175,2,PEC-009,Helicoide para rosca 6 m,2,2014.0,0.0,4028.0
+PV-26-0175,3,PEC-006,Motor elétrico 15 cv,1,7314.0,0.0,7314.0
+PV-26-0176,1,PEC-002,Peneira para moinho 3 mm,2,402.8,5.0,765.32
+PV-26-0176,2,PEC-012,Painel elétrico de comando,1,13250.0,5.0,12587.5
+PV-26-0177,1,PEC-001,Jogo de martelos para moinho (24 un),3,1272.0,0.0,3816.0
+PV-26-0177,2,PEC-003,"Correia para elevador 6"" (metro)",15,307.4,0.0,4611.0
+PV-26-0177,3,PEC-007,Motor elétrico 5 cv,5,3074.0,0.0,15370.0
+PV-26-0177,4,PEC-005,Rolamento autocompensador 22210,6,551.2,0.0,3307.2
+PV-26-0178,1,EQP-014,Caçamba transportadora de pesagem,1,30740.0,0.0,30740.0
+PV-26-0179,1,PEC-010,Jogo de pás para misturador,1,3392.0,0.0,3392.0
+PV-26-0179,2,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",6,477.0,0.0,2862.0
+PV-26-0180,1,PEC-004,"Canecas plásticas 6"" (conjunto com 10)",2,477.0,3.0,925.38

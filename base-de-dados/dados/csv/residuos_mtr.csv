@@ -1,0 +1,114 @@
+﻿numero_mtr,data_emissao,residuo,classe,quantidade,unidade,transportador,destinador,destinacao,cdf_recebido
+2421321631,2025-01-08,Resíduo comum (refeitório e escritório),Classe II A,423.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2433656573,2025-01-10,Sucata metálica ferrosa,Classe II B,3300.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2491155965,2025-01-20,Borra de tinta e solvente,Classe I,157.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2410611222,2025-01-21,Resíduo comum (refeitório e escritório),Classe II A,481.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2407530242,2025-01-29,Sucata metálica ferrosa,Classe II B,3214.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2416880866,2025-02-06,"EPI, estopas e panos contaminados",Classe I,40.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2491808638,2025-02-07,Resíduo comum (refeitório e escritório),Classe II A,326.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2424035807,2025-02-24,Sucata metálica ferrosa,Classe II B,4374.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2465313694,2025-02-24,Resíduo comum (refeitório e escritório),Classe II A,372.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2470987051,2025-03-03,Óleo lubrificante usado,Classe I,72.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2414781204,2025-03-03,Lâmpadas fluorescentes,Classe I,19.0,un,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Descontaminação e reciclagem,Sim
+2403400115,2025-03-10,Borra de tinta e solvente,Classe I,179.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2481840681,2025-03-10,Resíduo comum (refeitório e escritório),Classe II A,533.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2440027603,2025-03-17,Sucata metálica ferrosa,Classe II B,3940.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2472065674,2025-03-24,Resíduo comum (refeitório e escritório),Classe II A,422.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2435205611,2025-03-31,"EPI, estopas e panos contaminados",Classe I,38.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2479762572,2025-04-02,Sucata metálica ferrosa,Classe II B,5824.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2456550084,2025-04-09,Resíduo comum (refeitório e escritório),Classe II A,235.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2419939185,2025-04-22,Sucata metálica ferrosa,Classe II B,5081.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2443720935,2025-04-22,Resíduo comum (refeitório e escritório),Classe II A,566.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2418731901,2025-05-07,Resíduo comum (refeitório e escritório),Classe II A,527.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2488228633,2025-05-09,Sucata metálica ferrosa,Classe II B,4451.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2436494767,2025-05-15,Óleo lubrificante usado,Classe I,157.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2480430632,2025-05-19,Borra de tinta e solvente,Classe I,172.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2494225794,2025-05-19,"EPI, estopas e panos contaminados",Classe I,107.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2464010863,2025-05-26,Resíduo comum (refeitório e escritório),Classe II A,316.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2437743913,2025-06-02,Sucata metálica ferrosa,Classe II B,8001.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2449137329,2025-06-12,Resíduo comum (refeitório e escritório),Classe II A,271.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2425801442,2025-06-13,Lâmpadas fluorescentes,Classe I,38.0,un,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Descontaminação e reciclagem,Sim
+2464259921,2025-06-20,Sucata metálica ferrosa,Classe II B,5956.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2490691917,2025-06-30,Resíduo comum (refeitório e escritório),Classe II A,471.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2461838064,2025-07-14,Sucata metálica ferrosa,Classe II B,8971.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2416928772,2025-07-17,Resíduo comum (refeitório e escritório),Classe II A,500.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2433165903,2025-07-23,"EPI, estopas e panos contaminados",Classe I,54.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2422789047,2025-07-25,Borra de tinta e solvente,Classe I,108.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2432766244,2025-08-04,Resíduo comum (refeitório e escritório),Classe II A,582.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2441238821,2025-08-05,Sucata metálica ferrosa,Classe II B,6558.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2479591918,2025-08-21,Resíduo comum (refeitório e escritório),Classe II A,266.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2479766159,2025-08-25,Óleo lubrificante usado,Classe I,67.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2474437729,2025-08-27,Sucata metálica ferrosa,Classe II B,3002.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2427454800,2025-09-08,Resíduo comum (refeitório e escritório),Classe II A,526.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2475063666,2025-09-12,"EPI, estopas e panos contaminados",Classe I,94.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2423991175,2025-09-15,Sucata metálica ferrosa,Classe II B,7297.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2448349530,2025-09-26,Resíduo comum (refeitório e escritório),Classe II A,571.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2448313194,2025-10-03,Sucata metálica ferrosa,Classe II B,4243.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2445970376,2025-10-06,Borra de tinta e solvente,Classe I,124.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2438274001,2025-10-09,Resíduo comum (refeitório e escritório),Classe II A,391.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2419445652,2025-10-20,Lâmpadas fluorescentes,Classe I,13.0,un,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Descontaminação e reciclagem,Sim
+2444339121,2025-10-22,Sucata metálica ferrosa,Classe II B,8296.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2455826765,2025-10-22,Resíduo comum (refeitório e escritório),Classe II A,295.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2436826992,2025-11-05,Resíduo comum (refeitório e escritório),Classe II A,599.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2404607242,2025-11-06,"EPI, estopas e panos contaminados",Classe I,94.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2406223062,2025-11-17,Sucata metálica ferrosa,Classe II B,8890.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2408437993,2025-11-19,Resíduo comum (refeitório e escritório),Classe II A,488.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2480139314,2025-12-01,Óleo lubrificante usado,Classe I,174.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2460437198,2025-12-04,Resíduo comum (refeitório e escritório),Classe II A,248.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2448899425,2025-12-08,Sucata metálica ferrosa,Classe II B,7420.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2461253544,2025-12-08,Borra de tinta e solvente,Classe I,132.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2434316667,2025-12-19,Resíduo comum (refeitório e escritório),Classe II A,388.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2441101377,2025-12-30,Sucata metálica ferrosa,Classe II B,5528.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2467920580,2025-12-30,"EPI, estopas e panos contaminados",Classe I,85.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2413167338,2026-01-05,Resíduo comum (refeitório e escritório),Classe II A,444.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2433336409,2026-01-19,Sucata metálica ferrosa,Classe II B,4258.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2455705879,2026-01-19,Resíduo comum (refeitório e escritório),Classe II A,591.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2438604751,2026-02-03,Resíduo comum (refeitório e escritório),Classe II A,394.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2472580559,2026-02-04,Sucata metálica ferrosa,Classe II B,3627.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2403297567,2026-02-09,Borra de tinta e solvente,Classe I,141.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2478466487,2026-02-23,Resíduo comum (refeitório e escritório),Classe II A,217.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2448670195,2026-02-26,"EPI, estopas e panos contaminados",Classe I,63.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2497756906,2026-03-02,Sucata metálica ferrosa,Classe II B,8285.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2472977114,2026-03-09,Resíduo comum (refeitório e escritório),Classe II A,490.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2470566468,2026-03-17,Lâmpadas fluorescentes,Classe I,27.0,un,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Descontaminação e reciclagem,Sim
+2424310269,2026-03-18,Óleo lubrificante usado,Classe I,50.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2472928718,2026-03-25,Sucata metálica ferrosa,Classe II B,8697.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2446123438,2026-03-27,Resíduo comum (refeitório e escritório),Classe II A,418.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2469731866,2026-04-13,Borra de tinta e solvente,Classe I,179.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2428520485,2026-04-13,Resíduo comum (refeitório e escritório),Classe II A,546.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2470660987,2026-04-15,Sucata metálica ferrosa,Classe II B,8437.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2479418286,2026-04-20,"EPI, estopas e panos contaminados",Classe I,42.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2415622868,2026-04-28,Resíduo comum (refeitório e escritório),Classe II A,475.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2452645908,2026-05-11,Sucata metálica ferrosa,Classe II B,8785.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2427278022,2026-05-18,Resíduo comum (refeitório e escritório),Classe II A,435.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2494366220,2026-06-01,Resíduo comum (refeitório e escritório),Classe II A,283.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2458012184,2026-06-04,Sucata metálica ferrosa,Classe II B,5655.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2470454677,2026-06-15,Resíduo comum (refeitório e escritório),Classe II A,307.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2478816162,2026-06-22,Sucata metálica ferrosa,Classe II B,5345.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2438429262,2026-06-26,Borra de tinta e solvente,Classe I,124.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2437930279,2026-06-26,"EPI, estopas e panos contaminados",Classe I,89.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2462330648,2026-06-29,Resíduo comum (refeitório e escritório),Classe II A,481.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2450387899,2026-07-06,Óleo lubrificante usado,Classe I,188.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2467063720,2026-07-10,Sucata metálica ferrosa,Classe II B,8252.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2451329011,2026-07-14,Resíduo comum (refeitório e escritório),Classe II A,350.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2457307674,2026-07-28,Resíduo comum (refeitório e escritório),Classe II A,571.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2422594455,2026-08-03,Sucata metálica ferrosa,Classe II B,8644.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2441259163,2026-08-03,Lâmpadas fluorescentes,Classe I,17.0,un,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Descontaminação e reciclagem,Sim
+2437136211,2026-08-13,Resíduo comum (refeitório e escritório),Classe II A,251.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2447397813,2026-08-24,Sucata metálica ferrosa,Classe II B,3574.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2477700222,2026-08-24,"EPI, estopas e panos contaminados",Classe I,56.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2435508205,2026-08-27,Resíduo comum (refeitório e escritório),Classe II A,521.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2448244741,2026-09-07,Borra de tinta e solvente,Classe I,136.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2409473153,2026-09-08,Resíduo comum (refeitório e escritório),Classe II A,413.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2420627407,2026-09-14,Sucata metálica ferrosa,Classe II B,7095.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2480984311,2026-09-23,Resíduo comum (refeitório e escritório),Classe II A,373.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2452319270,2026-09-24,Óleo lubrificante usado,Classe I,64.0,L,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Rerrefino,Sim
+2463739168,2026-10-06,Sucata metálica ferrosa,Classe II B,8697.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2410536219,2026-10-07,Resíduo comum (refeitório e escritório),Classe II A,462.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2481012271,2026-10-22,Resíduo comum (refeitório e escritório),Classe II A,281.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim
+2421282348,2026-10-27,Sucata metálica ferrosa,Classe II B,3133.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2495802191,2026-10-28,Borra de tinta e solvente,Classe I,139.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2473765485,2026-11-05,"EPI, estopas e panos contaminados",Classe I,80.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Coprocessamento,Sim
+2437254580,2026-11-06,Resíduo comum (refeitório e escritório),Classe II A,554.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Não
+2432445568,2026-11-16,Sucata metálica ferrosa,Classe II B,4659.0,kg,Reciclagem Metais Oeste Ltda.,Reciclagem Metais Oeste Ltda.,Reciclagem,Sim
+2460193930,2026-11-23,Resíduo comum (refeitório e escritório),Classe II A,475.0,kg,Ambiental Recicla Ltda.,Ambiental Recicla Ltda.,Aterro sanitário,Sim

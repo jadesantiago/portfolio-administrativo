@@ -1,0 +1,319 @@
+<title>Vencimentos ASO e NR</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: quem está impedido hoje vem primeiro; depois a agenda de 90 dias com as turmas; por último a matriz pessoa x item, como a planilha do SESMT. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0;
+  --brand: #1f5130; --accent: #2a8550; --brand-soft: #eaf3ec;
+  --ok: #2b7a4b; --ok-bg: #e0f0e5; --warn: #8f6300; --warn-bg: #fbefcc; --soon: #6b5a1e; --soon-bg: #fbf5e2;
+  --bad: #b3261e; --bad-bg: #f8dfdb; --na: #8a958d; --na-bg: #f2f4f2;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1240px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: grid; gap: 18px; border-bottom: 3px solid var(--brand); padding-bottom: 18px; }
+.marca { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.logo { height: 44px; width: auto; display: block; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(24px, 3.4vw, 34px); font-weight: 700; letter-spacing: -.01em; margin-top: 4px; }
+.lead { color: var(--muted); margin: 6px 0 0; max-width: 72ch; }
+
+.numeros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.numero { padding: 14px 16px; background: var(--soft); border-top: 3px solid var(--c, var(--brand)); border-radius: 0 0 8px 8px; min-width: 0; }
+.numero .rotulo { font-size: 12px; color: var(--muted); }
+.numero .valor { font-family: var(--mono); font-size: clamp(20px, 2.2vw, 26px); font-weight: 500; color: var(--c, var(--ink));
+  font-variant-numeric: tabular-nums; margin-top: 2px; white-space: nowrap; }
+.numero .sub { font-size: 12px; color: var(--muted); }
+.numero.ok { --c: var(--ok); } .numero.warn { --c: var(--warn); } .numero.bad { --c: var(--bad); }
+
+.abas { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.aba { border: 0; background: transparent; padding: 10px 14px; cursor: pointer; font-weight: 500; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.aba[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--brand); }
+.aba .q { font-family: var(--mono); font-size: 12px; margin-left: 4px; }
+
+.secao { display: grid; gap: 18px; min-width: 0; }
+.bloco { border: 1px solid var(--line); border-radius: 10px; min-width: 0; background: var(--bg); }
+.cab { padding: 14px 18px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px 16px;
+  align-items: center; justify-content: space-between; }
+.cab h2 { font-size: 15px; font-weight: 600; }
+.cab p { margin: 0; color: var(--muted); font-size: 14px; flex: 1 0 100%; }
+.controles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.controles select, .controles input { padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); font-size: 14px; }
+.filtro { border: 1px solid var(--line); background: transparent; border-radius: 6px; padding: 5px 10px;
+  font-size: 13px; cursor: pointer; }
+.filtro[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+.s-venc, .s-sem { --c: var(--bad); --cbg: var(--bad-bg); }
+.s-30 { --c: var(--warn); --cbg: var(--warn-bg); }
+.s-60 { --c: var(--soon); --cbg: var(--soon-bg); }
+.s-ok { --c: var(--ok); --cbg: var(--ok-bg); }
+.s-na { --c: var(--na); --cbg: var(--na-bg); }
+.selo { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  background: var(--cbg); color: var(--c); white-space: nowrap; }
+
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 18px;
+  border-bottom: 1px solid var(--line); border-left: 3px solid var(--c, var(--line)); }
+.lista li:last-child { border-bottom: 0; }
+.lista .quem { font-weight: 600; }
+.lista .quem small { font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 6px; }
+.lista .selos { display: flex; gap: 6px; flex-wrap: wrap; justify-content: end; }
+.lista .acao { grid-column: 1 / 3; color: var(--muted); font-size: 14px; }
+.lista .proibido { grid-column: 1 / 3; font-size: 13px; color: var(--bad); font-weight: 500; }
+
+.setores { display: grid; gap: 10px; padding: 16px 18px; }
+.setor { display: grid; grid-template-columns: 200px minmax(0, 1fr) 120px; gap: 12px; align-items: center; font-size: 14px; }
+.setor .trilho { height: 10px; background: var(--soft); border-radius: 5px; overflow: hidden; display: flex; }
+.setor .trilho span { display: block; height: 100%; }
+.setor .disp { background: var(--accent); }
+.setor .imp { background: var(--bad); }
+.setor .num { font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: right; white-space: nowrap; }
+.legenda { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); padding: 0 18px 14px; }
+.legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+.grafico { padding: 16px 18px; display: grid; gap: 8px; }
+.barras { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 8px; align-items: end; height: 160px; }
+.col { display: grid; grid-template-rows: auto 1fr auto; height: 100%; text-align: center; min-width: 0; }
+.col .v { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.col .t { display: flex; align-items: end; }
+.col .b { width: 100%; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px; }
+.col .r { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 4px; white-space: nowrap; }
+.grafico .nota { font-size: 13px; color: var(--muted); margin: 0; }
+
+.turmas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; padding: 16px 18px; }
+.turma { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; grid-template-rows: auto auto 1fr auto; }
+.turma.urg { border-color: var(--bad); }
+.turma h3 { font-size: 15px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.turma .quando { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.turma ul { margin: 0; padding: 0; list-style: none; font-size: 13px; display: grid; gap: 3px; }
+.turma li { display: flex; justify-content: space-between; gap: 8px; }
+.turma li span:last-child { font-family: var(--mono); color: var(--muted); white-space: nowrap; }
+.turma .rod { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; display: flex; justify-content: space-between; }
+
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 9px 12px; border-bottom: 1px solid var(--line);
+  white-space: nowrap; background: var(--bg); }
+td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); }
+.grupo td { background: var(--soft); font-weight: 600; font-size: 12px; color: var(--muted); }
+.cel { display: inline-block; min-width: 92px; padding: 3px 8px; border-radius: 4px; background: var(--cbg); color: var(--c);
+  font-family: var(--mono); font-size: 12px; text-align: center; white-space: nowrap; }
+th.it, td.it { text-align: center; }
+.vazio { padding: 22px 18px; color: var(--muted); }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (min-width: 1100px) { .numeros { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .meta { text-align: left; }
+  .numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numero .valor { font-size: 19px; }
+  .setor { grid-template-columns: minmax(0, 1fr) 96px; }
+  .setor .trilho { grid-column: 1 / 3; grid-row: 2; }
+  .barras { height: 130px; gap: 4px; }
+  .col .v { font-size: 10px; }
+  .col .r { font-size: 9px; }
+  .lista li { grid-template-columns: minmax(0, 1fr); }
+  .lista .selos { justify-content: start; }
+  .lista .acao, .lista .proibido { grid-column: 1; }
+}
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div class="marca"><!--__LOGO__--><div class="meta" id="meta"></div></div>
+    <div>
+      <div class="eyebrow">RH e Segurança do Trabalho</div>
+      <h1>Vencimentos de ASO e treinamentos de NR</h1>
+      <p class="lead">Exame médico periódico e as reciclagens de NR-10 (eletricidade), NR-12 (máquinas) e NR-35 (altura) que cada cargo exige.</p>
+    </div>
+  </header>
+
+  <section class="numeros" id="numeros" aria-label="Resumo"></section>
+
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <button class="aba" role="tab" id="aba-hoje" aria-controls="sec-hoje">Pendências de hoje<span class="q" id="q-hoje"></span></button>
+    <button class="aba" role="tab" id="aba-agenda" aria-controls="sec-agenda">Agenda<span class="q" id="q-agenda"></span></button>
+    <button class="aba" role="tab" id="aba-matriz" aria-controls="sec-matriz">Matriz por pessoa<span class="q" id="q-matriz"></span></button>
+  </nav>
+
+  <section class="secao" id="sec-hoje" role="tabpanel" aria-labelledby="aba-hoje">
+    <div class="bloco">
+      <div class="cab"><h2>Disponibilidade por setor</h2>
+        <p>Quantas pessoas de cada setor podem fazer todas as atividades do cargo hoje. Um setor com muita gente impedida trava a produção.</p></div>
+      <div class="setores" id="setores"></div>
+      <div class="legenda"><span><i style="background:var(--accent)"></i>pode trabalhar normalmente</span><span><i style="background:var(--bad)"></i>impedido de alguma atividade</span></div>
+    </div>
+    <div class="bloco">
+      <div class="cab"><h2>Quem precisa de ação</h2>
+        <p>Treinamento vencido ou sem registro impede a atividade até a reciclagem. ASO em atraso deixa a empresa irregular perante o PCMSO.</p></div>
+      <ul class="lista" id="lista"></ul>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-agenda" role="tabpanel" aria-labelledby="aba-agenda" hidden>
+    <div class="bloco">
+      <div class="cab"><h2>Vencimentos nos próximos 12 meses</h2></div>
+      <div class="grafico"><div class="barras" id="barras"></div><p class="nota" id="nota-grafico"></p></div>
+    </div>
+    <div class="bloco">
+      <div class="cab"><h2>Turmas de reciclagem sugeridas</h2>
+        <p id="txt-turmas"></p></div>
+      <div class="turmas" id="turmas"></div>
+    </div>
+    <div class="bloco">
+      <div class="cab"><h2>Exames periódicos a agendar</h2>
+        <p>Data sugerida: 15 dias antes do vencimento, ou o próximo dia útil para quem já está em atraso.</p></div>
+      <div class="tabela"><table id="exames"></table></div>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-matriz" role="tabpanel" aria-labelledby="aba-matriz" hidden>
+    <div class="bloco">
+      <div class="cab">
+        <div class="controles">
+          <select id="setor" aria-label="Setor"></select>
+          <span id="filtros" class="controles" role="group" aria-label="Filtrar por situação"></span>
+        </div>
+        <input id="busca" type="search" placeholder="Buscar nome ou cargo" aria-label="Buscar">
+      </div>
+      <div class="tabela"><table id="matriz"></table></div>
+    </div>
+  </section>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">vencimentos.py</span></p>
+</div>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+
+const brl0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const dt = s => s ? s.split("-").reverse().join("/") : "—";
+const dm = s => s.slice(8, 10) + "/" + s.slice(5, 7);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const nomeMes = m => `${MESES[+m.slice(5, 7) - 1]}/${m.slice(2, 4)}`;
+const CL = { "Vencido": "s-venc", "Sem registro": "s-sem", "Vence em até 30 dias": "s-30", "Vence em 31 a 60 dias": "s-60",
+  "Em dia": "s-ok", "Não exigido": "s-na" };
+const ITENS = ["ASO", "NR-10", "NR-12", "NR-35"];
+const P = Object.fromEntries(DADOS.pessoas.map(p => [p.m, p]));
+const dias = n => Math.abs(n) === 1 ? "1 dia" : `${Math.abs(n)} dias`;
+
+function cabecalho() {
+  const k = DADOS.k;
+  $("meta").innerHTML = `Referência ${dt(DADOS.hoje)}<br>${k.pessoas} pessoas ativas · gerado em ${esc(DADOS.gerado_em)}`;
+  $("numeros").innerHTML = `
+    <div class="numero ok"><div class="rotulo">Totalmente regulares</div><div class="valor">${String(k.regulares_pct).replace(".", ",")}%</div>
+      <div class="sub">${k.regulares} de ${k.pessoas} pessoas</div></div>
+    <div class="numero bad"><div class="rotulo">Impedidas de alguma atividade</div><div class="valor">${k.impedidas}</div>
+      <div class="sub">NR vencida ou sem registro</div></div>
+    <div class="numero bad"><div class="rotulo">ASO em atraso</div><div class="valor">${k.aso_atrasado}</div>
+      <div class="sub">exame periódico vencido</div></div>
+    <div class="numero warn"><div class="rotulo">Vencem em até 30 dias</div><div class="valor">${k.vencem_30}</div>
+      <div class="sub">mais ${k.vencem_60} entre 31 e 60 dias</div></div>
+    <div class="numero"><div class="rotulo">Agenda de ${DADOS.horizonte} dias</div><div class="valor">${k.exames_90 + k.pessoas_turmas}</div>
+      <div class="sub">${k.exames_90} exames, ${k.turmas_90} turmas</div></div>
+    <div class="numero"><div class="rotulo">Custo previsto</div><div class="valor">${brl0.format(k.custo_90)}</div>
+      <div class="sub">próximos ${DADOS.horizonte} dias</div></div>`;
+}
+
+function hoje() {
+  $("setores").innerHTML = DADOS.setores.map(s => {
+    const d = (s.pessoas - s.impedidas) / s.pessoas * 100;
+    return `<div class="setor" title="${esc(s.setor)}: ${s.impedidas} de ${s.pessoas} impedidas">
+      <span>${esc(s.setor)}</span>
+      <span class="trilho"><span class="disp" style="width:${d}%"></span><span class="imp" style="width:${100 - d}%"></span></span>
+      <span class="num">${s.pessoas - s.impedidas} de ${s.pessoas} · ${Math.round(d)}%</span></div>`;
+  }).join("");
+  const ps = DADOS.pessoas.filter(p => !p.ok).sort((a, b) => (b.imp.length > 0) - (a.imp.length > 0) || a.s.localeCompare(b.s) || a.n.localeCompare(b.n));
+  $("q-hoje").textContent = ps.length;
+  $("lista").innerHTML = ps.length ? ps.map(p => {
+    const graves = ITENS.filter(i => ["Vencido", "Sem registro"].includes(p.it[i].st));
+    return `<li class="${p.imp.length ? "s-venc" : "s-30"}">
+      <span class="quem">${esc(p.n)}<small>${esc(p.c)} · ${esc(p.s)}</small></span>
+      <span class="selos">${graves.map(i => `<span class="selo ${CL[p.it[i].st]}">${i} ${p.it[i].st === "Vencido" ? "há " + dias(p.it[i].d) : "sem registro"}</span>`).join("")}</span>
+      ${p.imp.length ? `<span class="proibido">Não pode ${p.imp.map(esc).join(" nem ")}</span>` : ""}
+      <span class="acao">${esc(p.acao)}</span></li>`;
+  }).join("") : `<li class="vazio">Ninguém com pendência vencida.</li>`;
+}
+
+function agenda() {
+  const ms = DADOS.mensal, max = Math.max(...ms.map(m => m.total), 1);
+  $("barras").innerHTML = ms.map(m => `<div class="col" title="${nomeMes(m.mes)}: ${ITENS.map(i => `${i} ${m[i]}`).join(", ")}">
+    <span class="v">${m.total || ""}</span><span class="t"><span class="b" style="height:${(m.total / max * 100).toFixed(1)}%"></span></span>
+    <span class="r">${nomeMes(m.mes)}</span></div>`).join("");
+  const pico = ms.reduce((a, b) => b.total > a.total ? b : a);
+  $("nota-grafico").textContent = `Itens (exames e treinamentos) que vencem em cada mês, sem contar os que já estão vencidos. O mês mais carregado é ${nomeMes(pico.mes)}, com ${pico.total}: vale reservar a agenda da clínica e o orçamento com antecedência.`;
+
+  const ts = DADOS.turmas;
+  $("txt-turmas").textContent = `Uma turma por NR, com todos que vencem nos próximos ${DADOS.horizonte} dias. Quem ainda está no prazo recicla antes, e a empresa contrata o instrutor uma vez só.`;
+  $("turmas").innerHTML = ts.length ? ts.map(t => `<article class="turma ${t.urg ? "urg" : ""}">
+      <h3>${t.nr}<span class="quando">${dt(t.d)}</span></h3>
+      <div class="sub" style="font-size:13px;color:var(--muted)">${esc(t.nome)}${t.urg ? ' · <b style="color:var(--bad)">urgente</b>' : ""}</div>
+      <ul>${t.p.map(x => `<li><span>${esc(P[x.m].n)}</span><span class="selo ${CL[x.st]}">${x.v ? "vence " + dm(x.v) : "sem registro"}</span></li>`).join("")}</ul>
+      <div class="rod"><span>${t.p.length} ${t.p.length === 1 ? "pessoa" : "pessoas"}</span><span class="mono">${brl0.format(t.custo)}</span></div>
+    </article>`).join("") : `<p class="vazio">Nenhuma reciclagem nos próximos ${DADOS.horizonte} dias.</p>`;
+
+  const ex = DADOS.exames;
+  $("q-agenda").textContent = ex.length + ts.reduce((s, t) => s + t.p.length, 0);
+  const meses = {};
+  ex.forEach(e => (meses[e.d.slice(0, 7)] ??= []).push(e));
+  $("exames").innerHTML = ex.length ? `<thead><tr><th>Data sugerida</th><th>Pessoa</th><th>Setor</th><th>ASO vence em</th><th>Situação</th></tr></thead>
+    <tbody>${Object.entries(meses).map(([m, es]) => `<tr class="grupo"><td colspan="5">${nomeMes(m)} · ${es.length} ${es.length === 1 ? "exame" : "exames"}</td></tr>` +
+      es.map(e => `<tr><td class="mono">${dt(e.d)}</td><td>${esc(P[e.m].n)}<span class="sub">${esc(P[e.m].c)}</span></td><td>${esc(P[e.m].s)}</td>
+        <td class="mono">${dt(e.v)}</td><td><span class="selo ${CL[e.st]}">${esc(e.st)}</span></td></tr>`).join("")).join("")}</tbody>`
+    : `<tbody><tr><td class="vazio">Nenhum exame a agendar.</td></tr></tbody>`;
+}
+
+let setor = "", filtro = "", busca = "";
+const FILTROS = [["", "Todos"], ["grave", "Vencido ou sem registro"], ["30", "Vence em 30 dias"], ["60", "Vence em 60 dias"]];
+const passa = p => !filtro || ITENS.some(i => filtro === "grave" ? ["Vencido", "Sem registro"].includes(p.it[i].st)
+  : filtro === "30" ? p.it[i].st === "Vence em até 30 dias" : p.it[i].st === "Vence em 31 a 60 dias");
+function matrizControles() {
+  const ss = [...new Set(DADOS.pessoas.map(p => p.s))].sort();
+  $("setor").innerHTML = `<option value="">Todos os setores</option>` + ss.map(s => `<option>${esc(s)}</option>`).join("");
+  $("q-matriz").textContent = DADOS.pessoas.length;
+}
+function matriz() {
+  $("filtros").innerHTML = FILTROS.map(([f, l]) => `<button class="filtro" data-f="${f}" aria-pressed="${f === filtro}">${l}</button>`).join("");
+  const b = busca.trim().toLowerCase();
+  const ps = DADOS.pessoas.filter(p => (!setor || p.s === setor) && passa(p) && (!b || `${p.n} ${p.c}`.toLowerCase().includes(b)));
+  if (!ps.length) { $("matriz").innerHTML = `<tbody><tr><td class="vazio">Ninguém com esse filtro.</td></tr></tbody>`; return; }
+  const cel = it => it.st === "Não exigido" ? `<span class="cel s-na">—</span>`
+    : `<span class="cel ${CL[it.st]}" title="${esc(it.st)}">${it.v ? dt(it.v) : "sem registro"}</span>`;
+  $("matriz").innerHTML = `<thead><tr><th>Pessoa</th><th>Setor</th>${ITENS.map(i => `<th class="it">${i}</th>`).join("")}</tr></thead>
+    <tbody>${ps.map(p => `<tr><td>${esc(p.n)}<span class="sub">${esc(p.m)} · ${esc(p.c)}</span></td><td>${esc(p.s)}</td>
+      ${ITENS.map(i => `<td class="it">${cel(p.it[i])}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+
+const ABAS = ["hoje", "agenda", "matriz"];
+function abrir(nome) {
+  ABAS.forEach(a => { $("aba-" + a).setAttribute("aria-selected", String(a === nome)); $("sec-" + a).hidden = a !== nome; });
+}
+document.querySelector(".abas").addEventListener("click", e => { const b = e.target.closest(".aba"); if (b) abrir(b.id.slice(4)); });
+$("setor").addEventListener("change", e => { setor = e.target.value; matriz(); });
+$("filtros").addEventListener("click", e => { const b = e.target.closest(".filtro"); if (b) { filtro = b.dataset.f; matriz(); } });
+$("busca").addEventListener("input", e => { busca = e.target.value; matriz(); });
+
+cabecalho(); hoje(); agenda(); matrizControles(); matriz(); abrir("hoje");
+</script>

@@ -1,0 +1,285 @@
+﻿produto_codigo,componente_codigo,componente_descricao,componente_tipo,quantidade,unidade
+FAB-001,EQP-003,Moinho de martelos 15 cv,Equipamento,1,un
+FAB-001,EQP-001,Misturador horizontal de ração 1.000 kg,Equipamento,1,un
+FAB-001,EQP-006,Rosca transportadora tubular 6 m,Equipamento,2,un
+FAB-001,EQP-009,Ensacadeira com balança,Equipamento,1,un
+FAB-001,EQP-012,Válvula direcional de fluxo 4 vias,Equipamento,1,un
+FAB-002,EQP-003,Moinho de martelos 15 cv,Equipamento,1,un
+FAB-002,EQP-001,Misturador horizontal de ração 1.000 kg,Equipamento,2,un
+FAB-002,EQP-005,Elevador de canecas 12 m,Equipamento,2,un
+FAB-002,EQP-011,Silo redondo dosador 20 m³,Equipamento,4,un
+FAB-002,EQP-006,Rosca transportadora tubular 6 m,Equipamento,3,un
+FAB-002,EQP-009,Ensacadeira com balança,Equipamento,1,un
+FAB-002,EQP-012,Válvula direcional de fluxo 4 vias,Equipamento,2,un
+FAB-002,EQP-014,Caçamba transportadora de pesagem,Equipamento,1,un
+FAB-003,EQP-004,Moinho de alta performance MNT 125,Equipamento,1,un
+FAB-003,EQP-002,Misturador de pás 2.000 kg,Equipamento,1,un
+FAB-003,EQP-005,Elevador de canecas 12 m,Equipamento,3,un
+FAB-003,EQP-008,Transportador Redler 10 m,Equipamento,2,un
+FAB-003,EQP-011,Silo redondo dosador 20 m³,Equipamento,6,un
+FAB-003,EQP-010,Peneira rotativa de limpeza,Equipamento,1,un
+FAB-003,EQP-009,Ensacadeira com balança,Equipamento,2,un
+FAB-003,EQP-012,Válvula direcional de fluxo 4 vias,Equipamento,3,un
+FAB-003,EQP-014,Caçamba transportadora de pesagem,Equipamento,1,un
+FAB-003,EQP-015,Alimentador rotativo,Equipamento,2,un
+FAB-004,EQP-004,Moinho de alta performance MNT 125,Equipamento,2,un
+FAB-004,EQP-002,Misturador de pás 2.000 kg,Equipamento,2,un
+FAB-004,EQP-005,Elevador de canecas 12 m,Equipamento,4,un
+FAB-004,EQP-008,Transportador Redler 10 m,Equipamento,4,un
+FAB-004,EQP-011,Silo redondo dosador 20 m³,Equipamento,10,un
+FAB-004,EQP-010,Peneira rotativa de limpeza,Equipamento,2,un
+FAB-004,EQP-009,Ensacadeira com balança,Equipamento,3,un
+FAB-004,EQP-012,Válvula direcional de fluxo 4 vias,Equipamento,6,un
+FAB-004,EQP-014,Caçamba transportadora de pesagem,Equipamento,2,un
+FAB-004,EQP-015,Alimentador rotativo,Equipamento,4,un
+FAB-004,EQP-016,Transportador vertical Skip,Equipamento,1,un
+FAB-005,EQP-003,Moinho de martelos 15 cv,Equipamento,1,un
+FAB-005,EQP-002,Misturador de pás 2.000 kg,Equipamento,1,un
+FAB-005,EQP-005,Elevador de canecas 12 m,Equipamento,2,un
+FAB-005,EQP-011,Silo redondo dosador 20 m³,Equipamento,4,un
+FAB-005,EQP-007,Rosca transportadora calha 4 m,Equipamento,3,un
+FAB-005,EQP-009,Ensacadeira com balança,Equipamento,2,un
+FAB-005,EQP-013,Cone vibratório,Equipamento,2,un
+EQP-001,M001,Chapa aço carbono 3 mm,Material,652.5,kg
+EQP-001,M003,"Chapa aço carbono 6,3 mm",Material,290.0,kg
+EQP-001,M005,Perfil U enrijecido 100 mm,Material,217.5,kg
+EQP-001,M006,"Cantoneira 2"" x 3/16""",Material,116.0,kg
+EQP-001,M022,Parafuso sextavado zincado (sortido),Material,17.4,kg
+EQP-001,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,21.75,kg
+EQP-001,M019,Tinta esmalte sintético verde,Material,5.8,L
+EQP-001,M020,Primer anticorrosivo,Material,4.35,L
+EQP-001,M025,"Disco de corte 7""",Material,37,un
+EQP-001,M011,Motor elétrico trifásico 15 cv,Material,1,un
+EQP-001,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-001,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-001,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-001,M030,Contator 25 A,Material,1,un
+EQP-002,M001,Chapa aço carbono 3 mm,Material,1305.0,kg
+EQP-002,M003,"Chapa aço carbono 6,3 mm",Material,580.0,kg
+EQP-002,M005,Perfil U enrijecido 100 mm,Material,435.0,kg
+EQP-002,M006,"Cantoneira 2"" x 3/16""",Material,232.0,kg
+EQP-002,M022,Parafuso sextavado zincado (sortido),Material,34.8,kg
+EQP-002,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,43.5,kg
+EQP-002,M019,Tinta esmalte sintético verde,Material,11.6,L
+EQP-002,M020,Primer anticorrosivo,Material,8.7,L
+EQP-002,M025,"Disco de corte 7""",Material,73,un
+EQP-002,M012,Motor elétrico trifásico 30 cv,Material,1,un
+EQP-002,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-002,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-002,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-002,M030,Contator 25 A,Material,1,un
+EQP-002,M027,Inversor de frequência 15 cv,Material,1,un
+EQP-003,M001,Chapa aço carbono 3 mm,Material,279.0,kg
+EQP-003,M003,"Chapa aço carbono 6,3 mm",Material,124.0,kg
+EQP-003,M005,Perfil U enrijecido 100 mm,Material,93.0,kg
+EQP-003,M006,"Cantoneira 2"" x 3/16""",Material,49.6,kg
+EQP-003,M022,Parafuso sextavado zincado (sortido),Material,7.44,kg
+EQP-003,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,9.3,kg
+EQP-003,M019,Tinta esmalte sintético verde,Material,2.48,L
+EQP-003,M020,Primer anticorrosivo,Material,1.86,L
+EQP-003,M025,"Disco de corte 7""",Material,16,un
+EQP-003,M011,Motor elétrico trifásico 15 cv,Material,1,un
+EQP-003,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-003,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-003,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-003,M030,Contator 25 A,Material,1,un
+EQP-003,M032,Martelo temperado para moinho,Material,24,un
+EQP-003,M031,Chapa perfurada para peneira 3 mm,Material,1.2,m²
+EQP-004,M001,Chapa aço carbono 3 mm,Material,855.0,kg
+EQP-004,M003,"Chapa aço carbono 6,3 mm",Material,380.0,kg
+EQP-004,M005,Perfil U enrijecido 100 mm,Material,285.0,kg
+EQP-004,M006,"Cantoneira 2"" x 3/16""",Material,152.0,kg
+EQP-004,M022,Parafuso sextavado zincado (sortido),Material,22.8,kg
+EQP-004,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,28.5,kg
+EQP-004,M019,Tinta esmalte sintético verde,Material,7.6,L
+EQP-004,M020,Primer anticorrosivo,Material,5.7,L
+EQP-004,M025,"Disco de corte 7""",Material,48,un
+EQP-004,M012,Motor elétrico trifásico 30 cv,Material,1,un
+EQP-004,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-004,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-004,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-004,M030,Contator 25 A,Material,1,un
+EQP-004,M027,Inversor de frequência 15 cv,Material,1,un
+EQP-004,M032,Martelo temperado para moinho,Material,48,un
+EQP-004,M031,Chapa perfurada para peneira 3 mm,Material,1.2,m²
+EQP-005,M001,Chapa aço carbono 3 mm,Material,495.0,kg
+EQP-005,M003,"Chapa aço carbono 6,3 mm",Material,220.0,kg
+EQP-005,M005,Perfil U enrijecido 100 mm,Material,165.0,kg
+EQP-005,M006,"Cantoneira 2"" x 3/16""",Material,88.0,kg
+EQP-005,M022,Parafuso sextavado zincado (sortido),Material,13.2,kg
+EQP-005,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,16.5,kg
+EQP-005,M019,Tinta esmalte sintético verde,Material,4.4,L
+EQP-005,M020,Primer anticorrosivo,Material,3.3,L
+EQP-005,M025,"Disco de corte 7""",Material,28,un
+EQP-005,M010,Motor elétrico trifásico 5 cv,Material,1,un
+EQP-005,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-005,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-005,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-005,M030,Contator 25 A,Material,1,un
+EQP-005,M016,"Correia para elevador 6"" lona",Material,26,m
+EQP-005,M017,"Caneca plástica 6""",Material,80,un
+EQP-006,M001,Chapa aço carbono 3 mm,Material,117.0,kg
+EQP-006,M003,"Chapa aço carbono 6,3 mm",Material,52.0,kg
+EQP-006,M005,Perfil U enrijecido 100 mm,Material,39.0,kg
+EQP-006,M006,"Cantoneira 2"" x 3/16""",Material,20.8,kg
+EQP-006,M022,Parafuso sextavado zincado (sortido),Material,3.12,kg
+EQP-006,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,3.9,kg
+EQP-006,M019,Tinta esmalte sintético verde,Material,1.04,L
+EQP-006,M020,Primer anticorrosivo,Material,0.78,L
+EQP-006,M025,"Disco de corte 7""",Material,7,un
+EQP-006,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-006,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-006,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-006,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-006,M030,Contator 25 A,Material,1,un
+EQP-007,M001,Chapa aço carbono 3 mm,Material,103.5,kg
+EQP-007,M003,"Chapa aço carbono 6,3 mm",Material,46.0,kg
+EQP-007,M005,Perfil U enrijecido 100 mm,Material,34.5,kg
+EQP-007,M006,"Cantoneira 2"" x 3/16""",Material,18.4,kg
+EQP-007,M022,Parafuso sextavado zincado (sortido),Material,2.76,kg
+EQP-007,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,3.45,kg
+EQP-007,M019,Tinta esmalte sintético verde,Material,0.92,L
+EQP-007,M020,Primer anticorrosivo,Material,0.69,L
+EQP-007,M025,"Disco de corte 7""",Material,6,un
+EQP-007,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-007,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-007,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-007,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-007,M030,Contator 25 A,Material,1,un
+EQP-008,M001,Chapa aço carbono 3 mm,Material,675.0,kg
+EQP-008,M003,"Chapa aço carbono 6,3 mm",Material,300.0,kg
+EQP-008,M005,Perfil U enrijecido 100 mm,Material,225.0,kg
+EQP-008,M006,"Cantoneira 2"" x 3/16""",Material,120.0,kg
+EQP-008,M022,Parafuso sextavado zincado (sortido),Material,18.0,kg
+EQP-008,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,22.5,kg
+EQP-008,M019,Tinta esmalte sintético verde,Material,6.0,L
+EQP-008,M020,Primer anticorrosivo,Material,4.5,L
+EQP-008,M025,"Disco de corte 7""",Material,38,un
+EQP-008,M010,Motor elétrico trifásico 5 cv,Material,1,un
+EQP-008,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-008,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-008,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-008,M030,Contator 25 A,Material,1,un
+EQP-009,M001,Chapa aço carbono 3 mm,Material,216.0,kg
+EQP-009,M003,"Chapa aço carbono 6,3 mm",Material,96.0,kg
+EQP-009,M005,Perfil U enrijecido 100 mm,Material,72.0,kg
+EQP-009,M006,"Cantoneira 2"" x 3/16""",Material,38.4,kg
+EQP-009,M022,Parafuso sextavado zincado (sortido),Material,5.76,kg
+EQP-009,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,7.2,kg
+EQP-009,M019,Tinta esmalte sintético verde,Material,1.92,L
+EQP-009,M020,Primer anticorrosivo,Material,1.44,L
+EQP-009,M025,"Disco de corte 7""",Material,12,un
+EQP-009,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-009,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-009,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-009,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-009,M030,Contator 25 A,Material,1,un
+EQP-009,M026,Célula de carga 1.000 kg,Material,3,un
+EQP-010,M001,Chapa aço carbono 3 mm,Material,382.5,kg
+EQP-010,M003,"Chapa aço carbono 6,3 mm",Material,170.0,kg
+EQP-010,M005,Perfil U enrijecido 100 mm,Material,127.5,kg
+EQP-010,M006,"Cantoneira 2"" x 3/16""",Material,68.0,kg
+EQP-010,M022,Parafuso sextavado zincado (sortido),Material,10.2,kg
+EQP-010,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,12.75,kg
+EQP-010,M019,Tinta esmalte sintético verde,Material,3.4,L
+EQP-010,M020,Primer anticorrosivo,Material,2.55,L
+EQP-010,M025,"Disco de corte 7""",Material,22,un
+EQP-010,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-010,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-010,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-010,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-010,M030,Contator 25 A,Material,1,un
+EQP-011,M001,Chapa aço carbono 3 mm,Material,945.0,kg
+EQP-011,M003,"Chapa aço carbono 6,3 mm",Material,420.0,kg
+EQP-011,M005,Perfil U enrijecido 100 mm,Material,315.0,kg
+EQP-011,M006,"Cantoneira 2"" x 3/16""",Material,168.0,kg
+EQP-011,M022,Parafuso sextavado zincado (sortido),Material,25.2,kg
+EQP-011,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,31.5,kg
+EQP-011,M019,Tinta esmalte sintético verde,Material,8.4,L
+EQP-011,M020,Primer anticorrosivo,Material,6.3,L
+EQP-011,M025,"Disco de corte 7""",Material,53,un
+EQP-012,M001,Chapa aço carbono 3 mm,Material,63.0,kg
+EQP-012,M003,"Chapa aço carbono 6,3 mm",Material,28.0,kg
+EQP-012,M005,Perfil U enrijecido 100 mm,Material,21.0,kg
+EQP-012,M006,"Cantoneira 2"" x 3/16""",Material,11.2,kg
+EQP-012,M022,Parafuso sextavado zincado (sortido),Material,1.68,kg
+EQP-012,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,2.1,kg
+EQP-012,M019,Tinta esmalte sintético verde,Material,0.56,L
+EQP-012,M020,Primer anticorrosivo,Material,0.42,L
+EQP-012,M025,"Disco de corte 7""",Material,4,un
+EQP-013,M001,Chapa aço carbono 3 mm,Material,72.0,kg
+EQP-013,M003,"Chapa aço carbono 6,3 mm",Material,32.0,kg
+EQP-013,M005,Perfil U enrijecido 100 mm,Material,24.0,kg
+EQP-013,M006,"Cantoneira 2"" x 3/16""",Material,12.8,kg
+EQP-013,M022,Parafuso sextavado zincado (sortido),Material,1.92,kg
+EQP-013,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,2.4,kg
+EQP-013,M019,Tinta esmalte sintético verde,Material,0.64,L
+EQP-013,M020,Primer anticorrosivo,Material,0.48,L
+EQP-013,M025,"Disco de corte 7""",Material,4,un
+EQP-013,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-013,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-013,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-013,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-013,M030,Contator 25 A,Material,1,un
+EQP-014,M001,Chapa aço carbono 3 mm,Material,315.0,kg
+EQP-014,M003,"Chapa aço carbono 6,3 mm",Material,140.0,kg
+EQP-014,M005,Perfil U enrijecido 100 mm,Material,105.0,kg
+EQP-014,M006,"Cantoneira 2"" x 3/16""",Material,56.0,kg
+EQP-014,M022,Parafuso sextavado zincado (sortido),Material,8.4,kg
+EQP-014,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,10.5,kg
+EQP-014,M019,Tinta esmalte sintético verde,Material,2.8,L
+EQP-014,M020,Primer anticorrosivo,Material,2.1,L
+EQP-014,M025,"Disco de corte 7""",Material,18,un
+EQP-014,M013,Motorredutor 3 cv,Material,1,un
+EQP-014,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-014,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-014,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-014,M030,Contator 25 A,Material,1,un
+EQP-014,M026,Célula de carga 1.000 kg,Material,4,un
+EQP-015,M001,Chapa aço carbono 3 mm,Material,81.0,kg
+EQP-015,M003,"Chapa aço carbono 6,3 mm",Material,36.0,kg
+EQP-015,M005,Perfil U enrijecido 100 mm,Material,27.0,kg
+EQP-015,M006,"Cantoneira 2"" x 3/16""",Material,14.4,kg
+EQP-015,M022,Parafuso sextavado zincado (sortido),Material,2.16,kg
+EQP-015,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,2.7,kg
+EQP-015,M019,Tinta esmalte sintético verde,Material,0.72,L
+EQP-015,M020,Primer anticorrosivo,Material,0.54,L
+EQP-015,M025,"Disco de corte 7""",Material,5,un
+EQP-015,M009,Motor elétrico trifásico 2 cv,Material,1,un
+EQP-015,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-015,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-015,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-015,M030,Contator 25 A,Material,1,un
+EQP-016,M001,Chapa aço carbono 3 mm,Material,810.0,kg
+EQP-016,M003,"Chapa aço carbono 6,3 mm",Material,360.0,kg
+EQP-016,M005,Perfil U enrijecido 100 mm,Material,270.0,kg
+EQP-016,M006,"Cantoneira 2"" x 3/16""",Material,144.0,kg
+EQP-016,M022,Parafuso sextavado zincado (sortido),Material,21.6,kg
+EQP-016,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,27.0,kg
+EQP-016,M019,Tinta esmalte sintético verde,Material,7.2,L
+EQP-016,M020,Primer anticorrosivo,Material,5.4,L
+EQP-016,M025,"Disco de corte 7""",Material,45,un
+EQP-016,M010,Motor elétrico trifásico 5 cv,Material,1,un
+EQP-016,M015,Mancal com rolamento UCP 210,Material,4,un
+EQP-016,M014,Rolamento autocompensador 22210,Material,2,un
+EQP-016,M029,Cabo PP 4 x 4 mm²,Material,15,m
+EQP-016,M030,Contator 25 A,Material,1,un
+EQP-016,M007,"Tubo aço carbono 6""",Material,4,m
+PEC-001,M032,Martelo temperado para moinho,Material,24,un
+PEC-002,M031,Chapa perfurada para peneira 3 mm,Material,0.6,m²
+PEC-003,M016,"Correia para elevador 6"" lona",Material,1,m
+PEC-004,M017,"Caneca plástica 6""",Material,10,un
+PEC-005,M014,Rolamento autocompensador 22210,Material,1,un
+PEC-006,M011,Motor elétrico trifásico 15 cv,Material,1,un
+PEC-007,M010,Motor elétrico trifásico 5 cv,Material,1,un
+PEC-008,M013,Motorredutor 3 cv,Material,1,un
+PEC-009,M001,Chapa aço carbono 3 mm,Material,30,kg
+PEC-009,M008,"Barra redonda SAE 1045 2""",Material,12,kg
+PEC-009,M023,"Arame de solda MIG ER70S-6 1,0 mm",Material,1,kg
+PEC-010,M003,"Chapa aço carbono 6,3 mm",Material,45,kg
+PEC-010,M022,Parafuso sextavado zincado (sortido),Material,2,kg
+PEC-011,M026,Célula de carga 1.000 kg,Material,1,un
+PEC-012,M028,CLP compacto,Material,1,un
+PEC-012,M030,Contator 25 A,Material,6,un
+PEC-012,M029,Cabo PP 4 x 4 mm²,Material,20,m
+PEC-012,M027,Inversor de frequência 15 cv,Material,1,un

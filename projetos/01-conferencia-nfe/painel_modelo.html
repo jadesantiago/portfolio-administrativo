@@ -1,0 +1,283 @@
+<title>Conferência de NF-e</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: cabeçalho e números da conferência no topo; abaixo, lista de notas à esquerda e a nota aberta à direita, como uma mesa de conferência. */
+:root {
+  --bg: #f3f5f1; --surface: #ffffff; --ink: #17221b; --muted: #5b685f; --line: #dbe2d9;
+  --brand: #1f5130; --brand-soft: #e2ede4;
+  --ok: #2b7a4b; --ok-bg: #e0f0e5; --warn: #8f6300; --warn-bg: #fbefcc; --bad: #b3261e; --bad-bg: #f8dfdb;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1410; --surface: #151d18; --ink: #e3eae4; --muted: #98a69c; --line: #26312a;
+  --brand: #84c79a; --brand-soft: #1b2b21;
+  --ok: #72cf96; --ok-bg: #15301f; --warn: #f0c14b; --warn-bg: #33290e; --bad: #ff8b80; --bad-bg: #3a1613;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0e1410; --surface: #151d18; --ink: #e3eae4; --muted: #98a69c; --line: #26312a;
+  --brand: #84c79a; --brand-soft: #1b2b21;
+  --ok: #72cf96; --ok-bg: #15301f; --warn: #f0c14b; --warn-bg: #33290e; --bad: #ff8b80; --bad-bg: #3a1613;
+  color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1320px; margin: 0 auto; padding-block: 28px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 24px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+.mono, .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* cabeçalho */
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px;
+  border-bottom: 2px solid var(--brand); padding-bottom: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); font-weight: 600; }
+h1 { font-size: clamp(24px, 3.4vw, 34px); font-weight: 700; letter-spacing: -.01em; margin-top: 4px; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+
+/* números */
+.numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.numero { padding: 16px 18px; min-width: 0; background: var(--surface); }
+.numero .rotulo { font-size: 12px; color: var(--muted); }
+.numero .valor { font-family: var(--mono); font-size: clamp(20px, 2.2vw, 26px); font-weight: 500;
+  font-variant-numeric: tabular-nums; margin-top: 2px; white-space: nowrap; }
+.numero.ok .valor { color: var(--ok); } .numero.warn .valor { color: var(--warn); } .numero.bad .valor { color: var(--bad); }
+.tipos { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--muted); }
+.tipos b { color: var(--ink); font-family: var(--mono); font-weight: 500; }
+
+/* mesa de conferência */
+.mesa { display: grid; grid-template-columns: minmax(300px, 380px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.lista { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; display: grid;
+  grid-template-rows: auto auto 1fr; max-height: calc(100vh - 48px); position: sticky; top: 24px; min-width: 0; }
+.filtros { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 14px 10px; }
+.filtro { border: 1px solid var(--line); background: transparent; border-radius: 6px; padding: 5px 10px;
+  font-size: 13px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+.filtro .q { font-family: var(--mono); color: var(--muted); font-size: 12px; }
+.filtro[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--surface); }
+.filtro[aria-pressed="true"] .q { color: inherit; opacity: .8; }
+.busca { padding: 0 14px 12px; border-bottom: 1px solid var(--line); }
+.busca input { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; }
+.notas { overflow-y: auto; min-height: 0; }
+.nota { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 2px 10px; width: 100%; text-align: left;
+  padding: 11px 14px; border: 0; border-bottom: 1px solid var(--line); background: transparent; cursor: pointer; }
+.nota:hover { background: var(--bg); }
+.nota[aria-current="true"] { background: var(--brand-soft); }
+.ponto { width: 8px; height: 8px; border-radius: 50%; margin-top: 7px; grid-row: span 2; }
+.nota .forn { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nota .val { font-family: var(--mono); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+.nota .sub { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.nota .oc { font-size: 12px; text-align: right; }
+.vazio { padding: 24px 14px; color: var(--muted); font-size: 14px; }
+.s-Liberada { --c: var(--ok); --cbg: var(--ok-bg); }
+.s-alerta { --c: var(--warn); --cbg: var(--warn-bg); }
+.s-Bloqueada { --c: var(--bad); --cbg: var(--bad-bg); }
+.ponto { background: var(--c); }
+.oc { color: var(--c); }
+.selo { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  background: var(--cbg); color: var(--c); white-space: nowrap; }
+
+/* detalhe da nota */
+.detalhe { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.det-topo { padding: 20px 22px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; }
+.det-linha { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.det-topo h2 { font-size: 22px; font-weight: 600; }
+.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px 20px; margin: 0; }
+.campos div { min-width: 0; }
+.campos dt { font-size: 12px; color: var(--muted); }
+.campos dd { margin: 0; font-family: var(--mono); font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.chave { font-family: var(--mono); font-size: 13px; color: var(--muted); letter-spacing: .02em; overflow-wrap: anywhere; }
+.chave b { color: var(--ink); font-weight: 500; }
+.bloco { padding: 18px 22px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
+.bloco:last-child { border-bottom: 0; }
+.bloco h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+.ocorrencias { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ocorrencias li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline;
+  padding: 10px 12px; border-radius: 8px; background: var(--cbg); }
+.ocorrencias .tipo { font-weight: 600; color: var(--c); }
+.ocorrencias .desc { grid-column: 2 / 4; font-size: 14px; }
+.ocorrencias .imp { font-family: var(--mono); font-size: 13px; color: var(--c); text-align: right; }
+.tudo-certo { color: var(--ok); font-weight: 500; }
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; min-width: 760px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .cod { display: block; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+td.dif { background: var(--bad-bg); color: var(--bad); font-weight: 500; }
+td.dif-baixo { background: var(--warn-bg); color: var(--warn); font-weight: 500; }
+td .falta { color: var(--muted); }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 760px) {
+  .mesa { grid-template-columns: minmax(0, 1fr); }
+  .lista { position: static; max-height: 55vh; }
+  .numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numero .valor { font-size: 19px; }
+  .meta { text-align: left; }
+}
+@media (prefers-reduced-motion: no-preference) { .nota { transition: background .12s; } }
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div>
+      <div class="eyebrow">Metalúrgica Modelo · Compras e fiscal</div>
+      <h1>Conferência de NF-e de entrada</h1>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <section aria-label="Resumo da conferência">
+    <div class="numeros" id="numeros"></div>
+  </section>
+  <div class="tipos" id="tipos"></div>
+
+  <main class="mesa">
+    <section class="lista" aria-label="Notas conferidas">
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por status"></div>
+      <div class="busca"><input id="busca" type="search" placeholder="Buscar fornecedor, NF ou pedido" aria-label="Buscar nota"></div>
+      <div class="notas" id="notas"></div>
+    </section>
+    <article class="detalhe" id="detalhe" aria-live="polite"></article>
+  </main>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">conferir_nfe.py</span></p>
+</div>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const qtd = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 4 });
+const preco = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2, maximumFractionDigits: 4 });
+const data = s => s.split("-").reverse().join("/");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const classe = st => st === "Liberada com alerta" ? "s-alerta" : "s-" + st;
+const $ = id => document.getElementById(id);
+
+const FILTROS = [
+  ["Bloqueada", "Bloqueadas"], ["Liberada com alerta", "Com alerta"], ["Liberada", "Liberadas"], ["", "Todas"],
+];
+let filtro = "Bloqueada", busca = "", atual = null;
+
+function cabecalho() {
+  const r = DADOS.resumo;
+  $("meta").innerHTML = `${r.notas} notas lidas em ${r.segundos.toLocaleString("pt-BR")} s<br>gerado em ${esc(DADOS.gerado_em)}`;
+  const itens = [
+    ["Notas conferidas", r.notas, ""], ["Liberadas", r.liberadas, "ok"], ["Com alerta", r.alerta, "warn"],
+    ["Bloqueadas", r.bloqueadas, "bad"], ["Valor bloqueado", brl.format(r.valor_bloqueado), "bad"],
+    ["Cobrado a mais", brl.format(r.cobrado_a_mais), "bad"],
+  ];
+  $("numeros").innerHTML = itens.map(([l, v, c]) =>
+    `<div class="numero ${c}"><div class="rotulo">${l}</div><div class="valor">${v}</div></div>`).join("");
+  $("tipos").innerHTML = "<span>Ocorrências:</span>" + DADOS.tipos.map(([t, q]) => `<span>${esc(t)} <b>${q}</b></span>`).join("");
+}
+
+function filtros() {
+  const cont = s => s ? DADOS.notas.filter(n => n.status === s).length : DADOS.notas.length;
+  $("filtros").innerHTML = FILTROS.map(([s, l]) =>
+    `<button class="filtro" data-s="${s}" aria-pressed="${s === filtro}">${l}<span class="q">${cont(s)}</span></button>`).join("");
+}
+
+function visiveis() {
+  const b = busca.trim().toLowerCase();
+  return DADOS.notas.filter(n => (!filtro || n.status === filtro) &&
+    (!b || `${n.fornecedor} ${n.numero} ${n.pedido} ${n.cnpj}`.toLowerCase().includes(b)));
+}
+
+function lista() {
+  const ns = visiveis();
+  if (!ns.length) { $("notas").innerHTML = `<p class="vazio">Nenhuma nota com esse filtro.</p>`; return ns; }
+  $("notas").innerHTML = ns.map(n => `
+    <button class="nota ${classe(n.status)}" data-i="${n.i}" aria-current="${n.i === atual}">
+      <span class="ponto" aria-hidden="true"></span>
+      <span class="forn">${esc(n.fornecedor)}</span><span class="val">${brl.format(n.v_nf)}</span>
+      <span class="sub">NF ${n.numero} · ${n.pedido} · ${data(n.emissao)}</span>
+      <span class="oc">${n.ocorrencias.length ? n.ocorrencias.length + (n.ocorrencias.length > 1 ? " ocorrências" : " ocorrência") : "ok"}</span>
+    </button>`).join("");
+  return ns;
+}
+
+function detalhe(i) {
+  atual = i;
+  document.querySelectorAll(".nota").forEach(b => b.setAttribute("aria-current", String(+b.dataset.i === i)));
+  const n = DADOS.notas[i];
+  if (!n) { $("detalhe").innerHTML = `<p class="vazio">Escolha uma nota na lista.</p>`; return; }
+  const chave = n.chave.match(/.{1,4}/g).join(" ");  // em blocos de 4, como no DANFE
+  const ocs = n.ocorrencias.length ? `<ul class="ocorrencias">${n.ocorrencias.map(o => `
+      <li class="${o.gravidade === "Bloqueia" ? "s-Bloqueada" : "s-alerta"}">
+        <span class="selo">${o.gravidade}</span><span class="tipo">${esc(o.tipo)}${o.item ? ` · item ${o.item}` : ""}</span>
+        <span class="imp">${o.impacto ? "+ " + brl.format(o.impacto) : ""}</span>
+        <span class="desc">${esc(o.descricao)}</span>
+      </li>`).join("")}</ul>`
+    : `<p class="tudo-certo">Tudo confere com o pedido. Nota liberada para o contas a pagar.</p>`;
+  const linhas = n.itens.map(l => {
+    const qd = l.qtd_pedido == null ? "" : l.quantidade > l.qtd_pedido + 1e-6 ? "dif" : l.quantidade < l.qtd_pedido - 1e-6 ? "dif-baixo" : "";
+    const pd = l.preco_pedido == null ? "" : (l.valor_unitario - l.preco_pedido) / l.preco_pedido > .005 ? "dif" : "";
+    const falta = `<span class="falta">—</span>`;
+    return `<tr>
+      <td class="n">${l.item}</td>
+      <td>${esc(l.descricao)}<span class="cod">${esc(l.codigo_fornecedor)}</span></td>
+      <td>${l.material ? `${esc(l.material_descricao)}<span class="cod">${esc(l.material)}</span>` : falta}</td>
+      <td class="n ${qd}">${qtd.format(l.quantidade)} ${esc(l.unidade)}</td>
+      <td class="n">${l.qtd_pedido == null ? falta : qtd.format(l.qtd_pedido)}</td>
+      <td class="n ${pd}">${preco.format(l.valor_unitario)}</td>
+      <td class="n">${l.preco_pedido == null ? falta : preco.format(l.preco_pedido)}</td>
+      <td class="n">${brl.format(l.valor_total)}</td>
+    </tr>`;
+  }).join("");
+  $("detalhe").innerHTML = `
+    <div class="det-topo ${classe(n.status)}">
+      <div class="det-linha"><h2>${esc(n.fornecedor)}</h2><span class="selo">${n.status}</span></div>
+      <dl class="campos">
+        <div><dt>NF / série</dt><dd>${n.numero} / ${n.serie}</dd></div>
+        <div><dt>Emissão</dt><dd>${data(n.emissao)}</dd></div>
+        <div><dt>Pedido de compra</dt><dd>${esc(n.pedido)}</dd></div>
+        <div><dt>CNPJ emitente</dt><dd>${esc(n.cnpj)}</dd></div>
+        <div><dt>Produtos + IPI + frete</dt><dd>${brl.format(n.v_prod)} + ${brl.format(n.v_ipi)} + ${brl.format(n.v_frete)}</dd></div>
+        <div><dt>Total da nota</dt><dd>${brl.format(n.v_nf)}</dd></div>
+      </dl>
+      <div class="chave">Chave de acesso <b>${chave}</b></div>
+    </div>
+    <section class="bloco ${classe(n.status)}"><h3>Ocorrências</h3>${ocs}</section>
+    <section class="bloco"><h3>Itens: nota × pedido</h3>
+      <div class="tabela"><table>
+        <thead><tr><th class="n">#</th><th>Na nota do fornecedor</th><th>Material interno</th><th class="n">Qtd. nota</th>
+          <th class="n">Qtd. pedido</th><th class="n">Preço nota</th><th class="n">Preço pedido</th><th class="n">Valor</th></tr></thead>
+        <tbody>${linhas}</tbody></table></div>
+    </section>`;
+}
+
+function atualizar(manter) {
+  filtros();
+  const ns = lista();
+  if (!manter || !ns.some(n => n.i === atual)) detalhe(ns.length ? ns[0].i : -1);
+}
+
+$("filtros").addEventListener("click", e => {
+  const b = e.target.closest(".filtro"); if (!b) return;
+  filtro = b.dataset.s; atualizar(false);
+});
+$("busca").addEventListener("input", e => { busca = e.target.value; atualizar(true); });
+$("notas").addEventListener("click", e => {
+  const b = e.target.closest(".nota"); if (b) detalhe(+b.dataset.i);
+});
+$("notas").addEventListener("keydown", e => {
+  if (!["ArrowDown", "ArrowUp"].includes(e.key)) return;
+  const bs = [...document.querySelectorAll(".nota")], k = bs.indexOf(document.activeElement);
+  const prox = bs[k + (e.key === "ArrowDown" ? 1 : -1)];
+  if (prox) { e.preventDefault(); prox.focus(); detalhe(+prox.dataset.i); }
+});
+
+DADOS.notas.forEach((n, i) => n.i = i);
+cabecalho();
+atualizar(false);
+</script>

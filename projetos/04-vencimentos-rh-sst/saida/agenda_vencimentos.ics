@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Metalurgica Modelo//Vencimentos RH//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aso-0009-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Ana Almeida Duarte
+DESCRIPTION:Programador de produção · PCP\nASO atual vence em 28/09/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Ana Almeida Duarte
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0020-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Ana Oliveira Dias
+DESCRIPTION:Ajudante de produção · Caldeiraria e solda\nASO atual vence em 29/10/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Ana Oliveira Dias
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0002-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Camila Teixeira Oliveira
+DESCRIPTION:Diretor industrial · Diretoria\nASO atual vence em 14/11/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Camila Teixeira Oliveira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0029-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Débora Ferreira Barbosa
+DESCRIPTION:Pintor industrial · Pintura\nASO atual vence em 09/12/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Débora Ferreira Barbosa
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0012-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Fernanda Almeida Ferreira
+DESCRIPTION:Soldador · Caldeiraria e solda\nASO atual vence em 01/12/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Fernanda Almeida Ferreira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0049-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Gabriela Almeida Costa
+DESCRIPTION:Assistente comercial · Comercial\nASO atual vence em 05/12/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Gabriela Almeida Costa
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0033-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Gabriela Nogueira Gomes
+DESCRIPTION:Montador mecânico · Montagem interna\nASO atual vence em 28/09/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Gabriela Nogueira Gomes
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0019-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Kátia Lima Ferreira
+DESCRIPTION:Caldeireiro · Caldeiraria e solda\nASO atual vence em 26/11/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Kátia Lima Ferreira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0021-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Paulo Santos Ribeiro
+DESCRIPTION:Ajudante de produção · Caldeiraria e solda\nASO atual vence em 30/11/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Paulo Santos Ribeiro
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0026-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Rodrigo Cardoso Oliveira
+DESCRIPTION:Operador de CNC · Usinagem\nASO atual vence em 15/11/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Rodrigo Cardoso Oliveira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0043-20261203@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ASO periódico: Wesley Pinto Teixeira
+DESCRIPTION:Almoxarife · Compras e almoxarifado\nASO atual vence em 09/10/2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Wesley Pinto Teixeira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0042-20261221@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ASO periódico: Aline Oliveira Guimarães
+DESCRIPTION:Comprador · Compras e almoxarifado\nASO atual vence em 05/01/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Aline Oliveira Guimarães
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0039-20261225@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ASO periódico: Ana Freitas Rocha
+DESCRIPTION:Eletricista de montagem · Montagem externa\nASO atual vence em 09/01/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Ana Freitas Rocha
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0031-20261228@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ASO periódico: Fernanda Santos Gomes
+DESCRIPTION:Montador mecânico · Montagem interna\nASO atual vence em 12/01/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Fernanda Santos Gomes
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0001-20270105@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:ASO periódico: Wagner Vieira Guimarães
+DESCRIPTION:Diretor geral · Diretoria\nASO atual vence em 20/01/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Wagner Vieira Guimarães
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0034-20270120@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:ASO periódico: Camila Fonseca Nogueira
+DESCRIPTION:Montador externo · Montagem externa\nASO atual vence em 04/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Camila Fonseca Nogueira
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0010-20270125@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ASO periódico: Ana Santos Lacerda
+DESCRIPTION:Soldador · Caldeiraria e solda\nASO atual vence em 09/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Ana Santos Lacerda
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0053-20270202@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:ASO periódico: Isabela Santos Guimarães
+DESCRIPTION:Analista de departamento pessoal · Administrativo e financeiro\nASO atual vence em 17/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Isabela Santos Guimarães
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0030-20270208@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ASO periódico: João Ferreira Duarte
+DESCRIPTION:Montador mecânico · Montagem interna\nASO atual vence em 23/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: João Ferreira Duarte
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0017-20270209@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ASO periódico: Paulo Almeida Duarte
+DESCRIPTION:Caldeireiro · Caldeiraria e solda\nASO atual vence em 24/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Paulo Almeida Duarte
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0048-20270211@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ASO periódico: Wesley Guimarães Barbosa
+DESCRIPTION:Vendedor técnico · Comercial\nASO atual vence em 26/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Wesley Guimarães Barbosa
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aso-0047-20270212@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ASO periódico: Marcos Pinto Rezende
+DESCRIPTION:Vendedor técnico · Comercial\nASO atual vence em 27/02/2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASO periódico: Marcos Pinto Rezende
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:turma-NR-10-20261209@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Turma de reciclagem NR-10 (2 pessoas)
+DESCRIPTION:Segurança em instalações elétricas\nCusto previsto: R$ 960\,00\n- Simone Xavier Santos (Montagem externa)\, vence 19/11/2026\n- João Xavier Freitas (Engenharia)\, vence 27/02/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Turma de reciclagem NR-10 (2 pessoas)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:turma-NR-12-20261209@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Turma de reciclagem NR-12 (5 pessoas)
+DESCRIPTION:Segurança em máquinas e equipamentos\nCusto previsto: R$ 1.450\,00\n- Juliana Queiroz Duarte (Caldeiraria e solda)\, vence 19/09/2026\n- Paulo Almeida Duarte (Caldeiraria e solda)\, vence 19/09/2026\n- Ana Santos Lacerda (Caldeiraria e solda)\, vence 04/10/2026\n- Gabriela Nogueira Gomes (Montagem interna)\, vence 16/11/2026\n- Larissa Ribeiro Lacerda (Montagem interna)\, vence 16/01/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Turma de reciclagem NR-12 (5 pessoas)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:turma-NR-35-20261209@metalurgica-modelo.example
+DTSTAMP:20261202T174616Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Turma de reciclagem NR-35 (2 pessoas)
+DESCRIPTION:Trabalho em altura\nCusto previsto: R$ 680\,00\n- Bruno Gomes Ferreira (Assistência técnica)\, vence 09/11/2026\n- Ana Freitas Rocha (Montagem externa)\, vence 23/01/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Turma de reciclagem NR-35 (2 pessoas)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

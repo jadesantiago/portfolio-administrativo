@@ -1,0 +1,279 @@
+<title>Conciliação Bancária</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: números da conciliação no topo; abaixo, três abas de trabalho: o que precisa de ação, o que vence e o extrato casado com os títulos. */
+:root {
+  --bg: #f3f5f1; --surface: #ffffff; --ink: #17221b; --muted: #5b685f; --line: #dbe2d9;
+  --brand: #1f5130; --brand-soft: #e2ede4;
+  --ok: #2b7a4b; --ok-bg: #e0f0e5; --warn: #8f6300; --warn-bg: #fbefcc; --bad: #b3261e; --bad-bg: #f8dfdb;
+  --info: #3c5a86; --info-bg: #e3eaf4;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1410; --surface: #151d18; --ink: #e3eae4; --muted: #98a69c; --line: #26312a;
+  --brand: #84c79a; --brand-soft: #1b2b21;
+  --ok: #72cf96; --ok-bg: #15301f; --warn: #f0c14b; --warn-bg: #33290e; --bad: #ff8b80; --bad-bg: #3a1613;
+  --info: #9db8e3; --info-bg: #1a2433; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0e1410; --surface: #151d18; --ink: #e3eae4; --muted: #98a69c; --line: #26312a;
+  --brand: #84c79a; --brand-soft: #1b2b21;
+  --ok: #72cf96; --ok-bg: #15301f; --warn: #f0c14b; --warn-bg: #33290e; --bad: #ff8b80; --bad-bg: #3a1613;
+  --info: #9db8e3; --info-bg: #1a2433; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1240px; margin: 0 auto; padding-block: 28px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 22px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px;
+  border-bottom: 2px solid var(--brand); padding-bottom: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); font-weight: 600; }
+h1 { font-size: clamp(24px, 3.4vw, 34px); font-weight: 700; letter-spacing: -.01em; margin-top: 4px; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+
+.numeros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.numero { padding: 16px 18px; background: var(--surface); min-width: 0; }
+.numero .rotulo { font-size: 12px; color: var(--muted); }
+.numero .valor { font-family: var(--mono); font-size: clamp(20px, 2.2vw, 26px); font-weight: 500;
+  font-variant-numeric: tabular-nums; margin-top: 2px; white-space: nowrap; }
+.numero .sub { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.numero.ok .valor { color: var(--ok); } .numero.warn .valor { color: var(--warn); }
+.numero.bad .valor { color: var(--bad); } .numero.info .valor { color: var(--info); }
+.barra-auto { height: 6px; border-radius: 3px; background: var(--bg); margin-top: 8px; overflow: hidden; }
+.barra-auto span { display: block; height: 100%; background: var(--ok); }
+
+.abas { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.aba { border: 0; background: transparent; padding: 10px 14px; cursor: pointer; font-weight: 500; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.aba[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--brand); }
+.aba .q { font-family: var(--mono); font-size: 12px; margin-left: 4px; }
+
+.painel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.cab { padding: 16px 20px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px 16px;
+  align-items: center; justify-content: space-between; }
+.cab p { margin: 0; color: var(--muted); font-size: 14px; max-width: 70ch; }
+.controles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.controles select, .controles input { padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); font-size: 14px; }
+.filtro { border: 1px solid var(--line); background: transparent; border-radius: 6px; padding: 5px 10px;
+  font-size: 13px; cursor: pointer; }
+.filtro[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--surface); }
+
+.t-dup, .t-venc { --c: var(--bad); --cbg: var(--bad-bg); }
+.t-sem { --c: var(--warn); --cbg: var(--warn-bg); }
+.t-tran, .t-enc { --c: var(--info); --cbg: var(--info-bg); }
+.t-ok { --c: var(--ok); --cbg: var(--ok-bg); }
+.selo { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  background: var(--cbg); color: var(--c); white-space: nowrap; }
+
+.pend { list-style: none; margin: 0; padding: 0; }
+.pend li { display: grid; grid-template-columns: 190px minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 20px;
+  border-bottom: 1px solid var(--line); border-left: 3px solid var(--c); align-items: baseline; }
+.pend li:last-child { border-bottom: 0; }
+.pend .desc { font-weight: 500; overflow-wrap: anywhere; }
+.pend .acao { grid-column: 2 / 4; color: var(--muted); font-size: 14px; }
+.pend .data { font-size: 12px; color: var(--muted); font-family: var(--mono); grid-column: 1; }
+.pend .val { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.encargos { padding: 16px 20px 20px; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+.encargos h3, .semanas h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+
+.semanas { padding: 18px 20px; border-bottom: 1px solid var(--line); display: grid; gap: 12px; }
+.grafico { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; align-items: end; height: 170px; }
+.coluna { display: grid; grid-template-rows: auto 1fr auto; height: 100%; min-width: 0; text-align: center; }
+.coluna .v { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.coluna .trilho { display: flex; align-items: end; }
+.coluna .b { width: 100%; background: var(--brand); border-radius: 4px 4px 0 0; min-height: 2px; }
+.coluna .r { font-size: 11px; color: var(--muted); font-family: var(--mono); margin-top: 4px; white-space: nowrap; }
+
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 9px 12px; border-bottom: 1px solid var(--line);
+  white-space: nowrap; position: sticky; top: 0; background: var(--surface); }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.neg { color: var(--bad); } td.pos { color: var(--ok); }
+td .sub { display: block; font-size: 12px; color: var(--muted); }
+.hist { font-family: var(--mono); font-size: 12px; }
+.grupo td { background: var(--bg); font-weight: 600; font-size: 12px; color: var(--muted); }
+.vazio { padding: 24px 20px; color: var(--muted); }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (min-width: 1180px) { .numeros { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .pend li { grid-template-columns: minmax(0, 1fr) auto; }
+  .pend .acao { grid-column: 1 / 3; } .pend .data { grid-column: 1 / 3; }
+  .meta { text-align: left; }
+  .numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numero .valor { font-size: 19px; }
+  .grafico { height: 140px; }
+  .coluna .v { display: none; }
+}
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div>
+      <div class="eyebrow">Metalúrgica Modelo · Financeiro</div>
+      <h1>Contas a pagar e conciliação bancária</h1>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <section class="numeros" id="numeros" aria-label="Resumo"></section>
+
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <button class="aba" role="tab" id="aba-pendencias" aria-controls="sec-pendencias">Pendências<span class="q" id="q-pend"></span></button>
+    <button class="aba" role="tab" id="aba-agenda" aria-controls="sec-agenda">Agenda de pagamentos<span class="q" id="q-agenda"></span></button>
+    <button class="aba" role="tab" id="aba-extrato" aria-controls="sec-extrato">Extrato conciliado<span class="q" id="q-ext"></span></button>
+  </nav>
+
+  <section class="painel" id="sec-pendencias" role="tabpanel" aria-labelledby="aba-pendencias">
+    <div class="cab"><p>O que a conciliação não fechou sozinha e precisa de alguém do financeiro. Em vermelho, o que já custa dinheiro.</p></div>
+    <ul class="pend" id="pend"></ul>
+    <div class="encargos"><h3>Encargos bancários por mês (lançar como despesa)</h3><div class="tabela"><table id="enc"></table></div></div>
+  </section>
+
+  <section class="painel" id="sec-agenda" role="tabpanel" aria-labelledby="aba-agenda" hidden>
+    <div class="semanas"><h3>A pagar por semana</h3><div class="grafico" id="grafico"></div></div>
+    <div class="tabela"><table id="agenda"></table></div>
+  </section>
+
+  <section class="painel" id="sec-extrato" role="tabpanel" aria-labelledby="aba-extrato" hidden>
+    <div class="cab">
+      <div class="controles">
+        <select id="mes" aria-label="Mês"></select>
+        <span id="filtros" class="controles" role="group" aria-label="Filtrar por status"></span>
+      </div>
+      <input id="busca" type="search" placeholder="Buscar no histórico ou no título" aria-label="Buscar">
+    </div>
+    <div class="tabela"><table id="extrato"></table></div>
+  </section>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">conciliar.py</span></p>
+</div>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const brl0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const int = new Intl.NumberFormat("pt-BR");
+const dt = s => s.split("-").reverse().join("/");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const nomeMes = m => `${MESES[+m.slice(5, 7) - 1]}/${m.slice(0, 4)}`;
+const CLASSE_TIPO = { "Pago em duplicidade": "t-dup", "Vencido sem pagamento": "t-venc", "Lançamento sem título": "t-sem",
+  "Crédito em trânsito": "t-tran" };
+const CLASSE_STATUS = { "Conciliado": "t-ok", "Sem título": "t-sem", "Encargo bancário": "t-enc", "Operação bancária": "t-enc" };
+const ORDEM = ["Pago em duplicidade", "Vencido sem pagamento", "Lançamento sem título", "Crédito em trânsito"];
+
+function cabecalho() {
+  const k = DADOS.k;
+  $("meta").innerHTML = `Extrato de ${dt(DADOS.periodo[0])} a ${dt(DADOS.periodo[1])} · saldo final ${brl.format(DADOS.saldo_final)}<br>
+    referência ${dt(DADOS.hoje)} · gerado em ${esc(DADOS.gerado_em)}`;
+  $("numeros").innerHTML = `
+    <div class="numero ok"><div class="rotulo">Conciliado automaticamente</div>
+      <div class="valor">${k.pct_auto.toLocaleString("pt-BR")}%</div>
+      <div class="sub">${int.format(k.conciliados)} de ${int.format(k.lancamentos)} lançamentos em ${String(DADOS.segundos).replace(".", ",")} s</div>
+      <div class="barra-auto"><span style="width:${k.pct_auto}%"></span></div></div>
+    <div class="numero warn"><div class="rotulo">Sem título</div><div class="valor">${k.sem_titulo}</div>
+      <div class="sub">${brl.format(k.sem_titulo_valor)} a identificar</div></div>
+    <div class="numero bad"><div class="rotulo">Pago em duplicidade</div><div class="valor">${brl0.format(k.duplicidades_valor)}</div>
+      <div class="sub">${k.duplicidades} boletos pagos duas vezes</div></div>
+    <div class="numero bad"><div class="rotulo">Vencido sem pagamento</div><div class="valor">${brl0.format(k.vencidos_valor)}</div>
+      <div class="sub">${k.vencidos} títulos esquecidos</div></div>
+    <div class="numero info"><div class="rotulo">Encargos bancários</div><div class="valor">${brl0.format(-k.encargos)}</div>
+      <div class="sub">tarifas, juros e IOF</div></div>
+    <div class="numero"><div class="rotulo">A pagar em 30 dias</div><div class="valor">${brl0.format(k.a_pagar_30)}</div>
+      <div class="sub">${k.a_pagar_30_qtd} títulos</div></div>`;
+}
+
+function pendencias() {
+  const ps = [...DADOS.pendencias].sort((a, b) => ORDEM.indexOf(a.tipo) - ORDEM.indexOf(b.tipo) || b.data.localeCompare(a.data));
+  $("q-pend").textContent = ps.length;
+  $("pend").innerHTML = ps.map(p => `
+    <li class="${CLASSE_TIPO[p.tipo] || "t-sem"}">
+      <span><span class="selo">${esc(p.tipo)}</span></span>
+      <span class="desc">${esc(p.desc)}</span>
+      <span class="val">${brl.format(p.valor)}</span>
+      <span class="data">${dt(p.data)}</span>
+      <span class="acao">${esc(p.acao)}</span>
+    </li>`).join("");
+  const enc = DADOS.encargos_mes;
+  const ult = enc.slice(-6);
+  $("enc").innerHTML = `<thead><tr><th>Mês</th><th class="n">Valor</th></tr></thead><tbody>${ult.map(([m, v]) =>
+    `<tr><td>${nomeMes(m)}</td><td class="n neg">${brl.format(v)}</td></tr>`).join("")}
+    <tr><td><b>Total no período (${enc.length} meses)</b></td><td class="n neg"><b>${brl.format(enc.reduce((s, [, v]) => s + v, 0))}</b></td></tr></tbody>`;
+}
+
+function segunda(d) { const x = new Date(d + "T12:00:00"); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
+const iso = x => x.toISOString().slice(0, 10);
+
+function agenda() {
+  const ag = DADOS.agenda;
+  $("q-agenda").textContent = ag.length;
+  const ini = segunda(DADOS.hoje), semanas = [];
+  for (let i = 0; i < 8; i++) { const a = new Date(ini); a.setDate(a.getDate() + 7 * i); const b = new Date(a); b.setDate(b.getDate() + 6);
+    semanas.push({ a: iso(a), b: iso(b), v: 0, itens: [] }); }
+  const depois = { a: semanas[7].b, v: 0, itens: [] };
+  ag.forEach(t => { const s = semanas.find(s => t.venc >= s.a && t.venc <= s.b); (s || depois).v += t.valor; (s || depois).itens.push(t); });
+  const max = Math.max(...semanas.map(s => s.v), 1);
+  const g = $("grafico"); g.style.setProperty("--n", semanas.length);
+  g.innerHTML = semanas.map(s => `<div class="coluna" title="${dt(s.a)} a ${dt(s.b)}: ${brl.format(s.v)}">
+      <span class="v">${s.v ? brl0.format(s.v) : ""}</span>
+      <span class="trilho"><span class="b" style="height:${(s.v / max * 100).toFixed(1)}%"></span></span>
+      <span class="r">${dt(s.a).slice(0, 5)}</span></div>`).join("");
+  const grupos = [...semanas, depois].filter(s => s.itens.length);
+  $("agenda").innerHTML = `<thead><tr><th>Vencimento</th><th>Fornecedor</th><th>Documento</th><th>Categoria</th><th class="n">Valor</th></tr></thead>
+    <tbody>${grupos.map(s => `<tr class="grupo"><td colspan="4">${s.b ? `Semana de ${dt(s.a)} a ${dt(s.b)}` : `Depois de ${dt(s.a)}`}</td>
+      <td class="n">${brl.format(s.v)}</td></tr>` + s.itens.map(t => `<tr><td class="mono">${dt(t.venc)}</td><td>${esc(t.forn)}</td>
+      <td>${esc(t.doc)}</td><td>${esc(t.cat)}</td><td class="n">${brl.format(t.valor)}</td></tr>`).join("")).join("")}</tbody>`;
+}
+
+let mes = "", status = "", busca = "";
+const STATUS = [["", "Todos"], ["Conciliado", "Conciliados"], ["Sem título", "Sem título"], ["Encargo bancário", "Encargos"]];
+function extratoControles() {
+  const meses = [...new Set(DADOS.extrato.map(e => e.d.slice(0, 7)))].sort().reverse();
+  mes = meses[0];
+  $("mes").innerHTML = `<option value="">Todo o período</option>` + meses.map(m => `<option value="${m}" ${m === mes ? "selected" : ""}>${nomeMes(m)}</option>`).join("");
+  $("q-ext").textContent = int.format(DADOS.extrato.length);
+}
+function extrato() {
+  $("filtros").innerHTML = STATUS.map(([s, l]) => `<button class="filtro" data-s="${s}" aria-pressed="${s === status}">${l}</button>`).join("");
+  const b = busca.trim().toUpperCase();
+  const ls = DADOS.extrato.filter(e => (!mes || e.d.startsWith(mes)) && (!status || e.s === status) &&
+    (!b || `${e.h} ${e.n || ""} ${e.doc || ""} ${e.t || ""}`.toUpperCase().includes(b)));
+  if (!ls.length) { $("extrato").innerHTML = `<tbody><tr><td class="vazio">Nenhum lançamento com esse filtro.</td></tr></tbody>`; return; }
+  const lim = ls.slice(0, 600);
+  $("extrato").innerHTML = `<thead><tr><th>Data</th><th>Histórico do banco</th><th class="n">Valor</th><th>Status</th><th>Título no sistema</th></tr></thead>
+    <tbody>${lim.map(e => `<tr>
+      <td class="mono">${dt(e.d)}</td><td class="hist">${esc(e.h)}</td>
+      <td class="n ${e.v < 0 ? "neg" : "pos"}">${brl.format(e.v)}</td>
+      <td><span class="selo ${CLASSE_STATUS[e.s]}">${esc(e.s)}</span></td>
+      <td>${e.t ? `${esc(e.n)}<span class="sub">${esc(e.t)} · ${esc(e.doc)}</span>` : `<span class="sub">${esc(e.o)}</span>`}</td></tr>`).join("")}
+    ${ls.length > lim.length ? `<tr><td colspan="5" class="vazio">Mostrando ${lim.length} de ${ls.length}. Escolha um mês para ver o resto.</td></tr>` : ""}</tbody>`;
+}
+
+const ABAS = ["pendencias", "agenda", "extrato"];
+function abrir(nome) {
+  ABAS.forEach(a => { $("aba-" + a).setAttribute("aria-selected", String(a === nome)); $("sec-" + a).hidden = a !== nome; });
+}
+document.querySelector(".abas").addEventListener("click", e => { const b = e.target.closest(".aba"); if (b) abrir(b.id.slice(4)); });
+$("mes").addEventListener("change", e => { mes = e.target.value; extrato(); });
+$("filtros").addEventListener("click", e => { const b = e.target.closest(".filtro"); if (b) { status = b.dataset.s; extrato(); } });
+$("busca").addEventListener("input", e => { busca = e.target.value; extrato(); });
+
+cabecalho(); pendencias(); agenda(); extratoControles(); extrato(); abrir("pendencias");
+</script>

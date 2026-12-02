@@ -1,0 +1,778 @@
+﻿titulo_id,fornecedor_id,fornecedor,documento,categoria,centro_custo,origem,data_emissao,data_vencimento,valor,forma_pagamento,data_pagamento,valor_juros_multa,valor_pago,status
+CP000001,F017,Link Fibra Telecom Ltda.,Fatura 01/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-01-01,2025-01-10,649.9,PIX,2025-01-10,0.0,649.9,Pago
+CP000002,F018,Contabilidade Exata Ltda.,Honorários 01/2025,Contabilidade,Administrativo,Despesa recorrente,2025-01-01,2025-01-10,4800.0,Boleto,2025-01-10,0.0,4800.0,Pago
+CP000003,F020,Manutenção Industrial MG Ltda.,NFS-e 9900,Manutenção de máquinas,Produção,Despesa recorrente,2025-01-01,2025-01-29,7191.07,Boleto,2025-01-29,0.0,7191.07,Pago
+CP000004,F009,Colorpaint Distribuidora Ltda.,NF 53503 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-31,2025-01-31,3309.95,PIX,2025-01-31,0.0,3309.95,Pago
+CP000005,F028,Funcionários – folha de pagamento,Folha 01/2025,Salários,Pessoal,Folha,2025-01-31,2025-02-07,239330.0,Transferência,2025-02-07,0.0,239330.0,Pago
+CP000006,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 01/2025,Saúde ocupacional,RH,Despesa recorrente,2025-02-01,2025-02-10,1176.43,Boleto,2025-02-10,0.0,1176.43,Pago
+CP000007,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 01/2025,ICMS,Tributos,Tributo,2025-01-31,2025-02-10,29919.72,Guia,2025-02-10,0.0,29919.72,Pago
+CP000008,F017,Link Fibra Telecom Ltda.,Fatura 02/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-02-01,2025-02-10,649.9,Boleto,2025-02-10,0.0,649.9,Pago
+CP000009,F018,Contabilidade Exata Ltda.,Honorários 02/2025,Contabilidade,Administrativo,Despesa recorrente,2025-02-01,2025-02-10,4800.0,Boleto,2025-02-10,0.0,4800.0,Pago
+CP000010,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 01/2025,Energia elétrica,Produção,Despesa recorrente,2025-02-01,2025-02-12,22118.02,Boleto,2025-02-12,0.0,22118.02,Pago
+CP000011,F010,Parafusos Itaúna Ltda.,NF 25455 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-02-14,39549.84,Boleto,2025-02-14,0.0,39549.84,Pago
+CP000012,F011,Solda Fácil Comércio Ltda.,NF 58078 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-02-14,46890.47,Boleto,2025-02-14,0.0,46890.47,Pago
+CP000013,F020,Manutenção Industrial MG Ltda.,NFS-e 1345,Manutenção de máquinas,Produção,Despesa recorrente,2025-01-17,2025-02-14,5750.34,Boleto,2025-02-14,0.0,5750.34,Pago
+CP000014,F002,Siderúrgica Vale do Pará Ltda.,NF 75459 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-02-17,35353.84,Boleto,2025-02-17,0.0,35353.84,Pago
+CP000015,F002,Siderúrgica Vale do Pará Ltda.,NF 75506 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-02-17,3985.76,Boleto,2025-02-17,0.0,3985.76,Pago
+CP000016,F002,Siderúrgica Vale do Pará Ltda.,NF 75551 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-02-17,7575.44,Boleto,2025-02-17,0.0,7575.44,Pago
+CP000017,F016,Companhia de Saneamento Regional (fictícia),Conta de água 01/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-02-01,2025-02-17,829.24,PIX,2025-02-17,0.0,829.24,Pago
+CP000018,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 01/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-02-01,2025-02-17,10143.11,Boleto,2025-02-17,0.0,10143.11,Pago
+CP000019,F020,Manutenção Industrial MG Ltda.,NFS-e 9403,Manutenção de máquinas,Produção,Despesa recorrente,2025-01-23,2025-02-20,8489.15,Boleto,2025-02-20,0.0,8489.15,Pago
+CP000020,F021,Posto Rodovia Oeste Ltda.,Fatura frota 01/2025,Combustível,Montagem externa,Despesa recorrente,2025-02-01,2025-02-20,6653.4,Boleto,2025-02-20,0.0,6653.4,Pago
+CP000021,F031,FGTS Digital – Caixa,FGTS 01/2025,FGTS,Pessoal,Tributo,2025-01-31,2025-02-20,21040.0,Guia,2025-02-20,0.0,21040.0,Pago
+CP000022,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 01/2025,INSS,Pessoal,Tributo,2025-01-31,2025-02-20,73114.0,Guia,2025-02-20,0.0,73114.0,Pago
+CP000023,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 01/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-02-01,2025-02-25,10253.56,Boleto,2025-02-25,0.0,10253.56,Pago
+CP000024,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 01/2025,PIS/COFINS,Tributos,Tributo,2025-01-31,2025-02-25,25396.97,Guia,2025-02-25,0.0,25396.97,Pago
+CP000025,F010,Parafusos Itaúna Ltda.,NF 25499 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-29,2025-02-26,84774.53,Boleto,2025-02-26,0.0,84774.53,Pago
+CP000026,F002,Siderúrgica Vale do Pará Ltda.,NF 75569 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-29,2025-02-28,2489.62,Boleto,2025-02-28,0.0,2489.62,Pago
+CP000027,F013,Elétrica Contato Distribuidora Ltda.,NF 72361 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-03,2025-03-03,18134.73,Boleto,2025-03-03,0.0,18134.73,Pago
+CP000028,F001,Aços Centro-Oeste Ltda.,NF 5950 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-06,2025-03-06,13959.0,Boleto,2025-03-06,0.0,13959.0,Pago
+CP000029,F028,Funcionários – folha de pagamento,Folha 02/2025,Salários,Pessoal,Folha,2025-02-28,2025-03-07,239330.0,Transferência,2025-03-07,0.0,239330.0,Pago
+CP000030,F020,Manutenção Industrial MG Ltda.,NFS-e 7036,Manutenção de máquinas,Produção,Despesa recorrente,2025-02-10,2025-03-10,3196.93,Boleto,2025-03-10,0.0,3196.93,Pago
+CP000031,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 02/2025,Saúde ocupacional,RH,Despesa recorrente,2025-03-01,2025-03-10,1600.28,Boleto,2025-03-10,0.0,1600.28,Pago
+CP000032,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 02/2025,ICMS,Tributos,Tributo,2025-02-28,2025-03-10,17477.61,Guia,2025-03-10,0.0,17477.61,Pago
+CP000033,F017,Link Fibra Telecom Ltda.,Fatura 03/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-03-01,2025-03-10,649.9,Boleto,2025-03-10,0.0,649.9,Pago
+CP000034,F018,Contabilidade Exata Ltda.,Honorários 03/2025,Contabilidade,Administrativo,Despesa recorrente,2025-03-01,2025-03-10,4800.0,Boleto,2025-03-10,0.0,4800.0,Pago
+CP000035,F005,Eletromotores Minas Ltda.,NF 19719 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-11,2025-03-11,43103.82,Boleto,2025-03-11,0.0,43103.82,Pago
+CP000036,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 02/2025,Energia elétrica,Produção,Despesa recorrente,2025-03-01,2025-03-12,16929.68,Boleto,2025-03-12,0.0,16929.68,Pago
+CP000037,F003,Distribuidora Metal Forte Ltda.,NF 44303 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-14,2025-03-14,51089.0,Boleto,2025-03-14,0.0,51089.0,Pago
+CP000038,F003,Distribuidora Metal Forte Ltda.,NF 44330 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-14,2025-03-14,98076.0,Boleto,2025-03-14,0.0,98076.0,Pago
+CP000039,F014,Automação Prisma Ltda.,NF 28006 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-14,2025-03-17,3802.74,Boleto,2025-03-17,0.0,3802.74,Pago
+CP000040,F016,Companhia de Saneamento Regional (fictícia),Conta de água 02/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-03-01,2025-03-17,1013.85,Boleto,2025-03-17,0.0,1013.85,Pago
+CP000041,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 02/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-03-01,2025-03-17,7380.25,Boleto,2025-03-17,0.0,7380.25,Pago
+CP000042,F023,Ambiental Recicla Ltda.,Coleta e destinação 02/2025,Destinação de resíduos,Produção,Despesa recorrente,2025-03-01,2025-03-17,2181.66,Boleto,2025-03-17,0.0,2181.66,Pago
+CP000043,F002,Siderúrgica Vale do Pará Ltda.,NF 75459 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-03-18,35353.84,Boleto,2025-03-18,0.0,35353.84,Pago
+CP000044,F002,Siderúrgica Vale do Pará Ltda.,NF 75506 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-03-18,3985.76,Boleto,2025-03-18,0.0,3985.76,Pago
+CP000045,F002,Siderúrgica Vale do Pará Ltda.,NF 75551 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-03-18,7575.44,Boleto,2025-03-18,0.0,7575.44,Pago
+CP000046,F006,Rolamentos Central Ltda.,NF 44589 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-18,2025-03-18,4818.04,Boleto,2025-03-24,105.9,4923.94,Pago com atraso
+CP000047,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 1/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-03-18,2380.0,Boleto,2025-03-18,0.0,2380.0,Pago
+CP000048,F021,Posto Rodovia Oeste Ltda.,Fatura frota 02/2025,Combustível,Montagem externa,Despesa recorrente,2025-03-01,2025-03-20,8601.38,Boleto,2025-03-20,0.0,8601.38,Pago
+CP000049,F031,FGTS Digital – Caixa,FGTS 02/2025,FGTS,Pessoal,Tributo,2025-02-28,2025-03-20,21040.0,Guia,2025-03-20,0.0,21040.0,Pago
+CP000050,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 02/2025,INSS,Pessoal,Tributo,2025-02-28,2025-03-20,73114.0,Guia,2025-03-20,0.0,73114.0,Pago
+CP000051,F002,Siderúrgica Vale do Pará Ltda.,NF 75599 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-19,2025-03-21,11837.8,Boleto,2025-03-24,248.48,12086.28,Pago com atraso
+CP000052,F007,Transmissão & Cia Ltda.,NF 24336 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-24,2025-03-24,15984.89,Boleto,2025-03-24,0.0,15984.89,Pago
+CP000053,F007,Transmissão & Cia Ltda.,NF 24349 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-24,2025-03-24,11464.14,Boleto,2025-03-31,255.76,11719.9,Pago com atraso
+CP000054,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 02/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-03-01,2025-03-25,6859.75,Boleto,2025-03-25,0.0,6859.75,Pago
+CP000055,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 02/2025,PIS/COFINS,Tributos,Tributo,2025-02-28,2025-03-25,14835.64,Guia,2025-03-25,0.0,14835.64,Pago
+CP000056,F004,Motores Ômega Comércio Ltda.,NF 15669 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-28,2025-03-28,26609.74,Boleto,2025-03-28,0.0,26609.74,Pago
+CP000057,F006,Rolamentos Central Ltda.,NF 44617 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-28,2025-03-28,17027.37,Boleto,2025-03-28,0.0,17027.37,Pago
+CP000058,F002,Siderúrgica Vale do Pará Ltda.,NF 75569 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-29,2025-03-31,2489.62,Boleto,2025-03-31,0.0,2489.62,Pago
+CP000059,F013,Elétrica Contato Distribuidora Ltda.,NF 72361 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-03,2025-03-31,18134.73,Boleto,2025-03-31,0.0,18134.73,Pago
+CP000060,F001,Aços Centro-Oeste Ltda.,NF 5950 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-06,2025-04-03,13959.0,Boleto,2025-04-03,0.0,13959.0,Pago
+CP000061,F011,Solda Fácil Comércio Ltda.,NF 58110 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-07,2025-04-04,316.36,Boleto,2025-04-04,0.0,316.36,Pago
+CP000062,F005,Eletromotores Minas Ltda.,NF 19773 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-07,2025-04-04,18919.28,Boleto,2025-04-04,0.0,18919.28,Pago
+CP000063,F009,Colorpaint Distribuidora Ltda.,NF 53527 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-07,2025-04-07,8046.38,PIX,2025-04-07,0.0,8046.38,Pago
+CP000064,F028,Funcionários – folha de pagamento,Folha 03/2025,Salários,Pessoal,Folha,2025-03-31,2025-04-07,242788.0,Transferência,2025-04-07,0.0,242788.0,Pago
+CP000065,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 03/2025,Saúde ocupacional,RH,Despesa recorrente,2025-04-01,2025-04-10,1903.53,Boleto,2025-04-10,0.0,1903.53,Pago
+CP000066,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 03/2025,ICMS,Tributos,Tributo,2025-03-31,2025-04-10,50393.68,Guia,2025-04-10,0.0,50393.68,Pago
+CP000067,F017,Link Fibra Telecom Ltda.,Fatura 04/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-04-01,2025-04-10,649.9,PIX,2025-04-10,0.0,649.9,Pago
+CP000068,F018,Contabilidade Exata Ltda.,Honorários 04/2025,Contabilidade,Administrativo,Despesa recorrente,2025-04-01,2025-04-10,4800.0,Boleto,2025-04-10,0.0,4800.0,Pago
+CP000069,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 1/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-04-10,75758.76,Débito em conta,2025-04-10,0.0,75758.76,Pago
+CP000070,F008,Tintas Real Industrial Ltda.,NF 50131 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-04-11,5146.19,Boleto,2025-04-11,0.0,5146.19,Pago
+CP000071,F002,Siderúrgica Vale do Pará Ltda.,NF 75658 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-04-14,23637.89,Boleto,2025-04-14,0.0,23637.89,Pago
+CP000072,F002,Siderúrgica Vale do Pará Ltda.,NF 75701 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-04-14,21210.74,Boleto,2025-04-14,0.0,21210.74,Pago
+CP000073,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 03/2025,Energia elétrica,Produção,Despesa recorrente,2025-04-01,2025-04-14,20169.32,Boleto,2025-04-14,0.0,20169.32,Pago
+CP000074,F020,Manutenção Industrial MG Ltda.,NFS-e 3472,Manutenção de máquinas,Produção,Despesa recorrente,2025-03-17,2025-04-14,7980.21,Boleto,2025-04-14,0.0,7980.21,Pago
+CP000075,F014,Automação Prisma Ltda.,NF 28006 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-14,2025-04-15,3802.74,Boleto,2025-04-15,0.0,3802.74,Pago
+CP000076,F016,Companhia de Saneamento Regional (fictícia),Conta de água 03/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-04-01,2025-04-15,1179.1,Boleto,2025-04-15,0.0,1179.1,Pago
+CP000077,F020,Manutenção Industrial MG Ltda.,NFS-e 6401,Manutenção de máquinas,Produção,Despesa recorrente,2025-03-18,2025-04-15,3036.63,PIX,2025-04-15,0.0,3036.63,Pago
+CP000078,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 03/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-04-01,2025-04-15,8688.26,Boleto,2025-04-15,0.0,8688.26,Pago
+CP000079,F002,Siderúrgica Vale do Pará Ltda.,NF 75459 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-04-17,35353.83,Boleto,2025-04-17,0.0,35353.83,Pago
+CP000080,F002,Siderúrgica Vale do Pará Ltda.,NF 75506 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-04-17,3985.76,Boleto,2025-04-17,0.0,3985.76,Pago
+CP000081,F002,Siderúrgica Vale do Pará Ltda.,NF 75551 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-17,2025-04-17,7575.44,Boleto,2025-04-17,0.0,7575.44,Pago
+CP000082,F007,Transmissão & Cia Ltda.,NF 24392 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-21,2025-04-18,19095.91,Boleto,2025-04-18,0.0,19095.91,Pago
+CP000083,F006,Rolamentos Central Ltda.,NF 44669 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-21,2025-04-18,231.89,Boleto,2025-04-18,0.0,231.89,Pago
+CP000084,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 2/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-04-18,2380.0,Boleto,2025-04-18,0.0,2380.0,Pago
+CP000085,F002,Siderúrgica Vale do Pará Ltda.,NF 75599 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-19,2025-04-21,11837.8,Boleto,2025-04-21,0.0,11837.8,Pago
+CP000086,F007,Transmissão & Cia Ltda.,NF 24336 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-24,2025-04-21,15984.89,Boleto,2025-04-21,0.0,15984.89,Pago
+CP000087,F007,Transmissão & Cia Ltda.,NF 24349 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-24,2025-04-21,11464.14,Boleto,2025-04-21,0.0,11464.14,Pago
+CP000088,F020,Manutenção Industrial MG Ltda.,NFS-e 9431,Manutenção de máquinas,Produção,Despesa recorrente,2025-03-24,2025-04-21,5142.39,Boleto,2025-04-21,0.0,5142.39,Pago
+CP000089,F021,Posto Rodovia Oeste Ltda.,Fatura frota 03/2025,Combustível,Montagem externa,Despesa recorrente,2025-04-01,2025-04-21,7220.06,PIX,2025-04-21,0.0,7220.06,Pago
+CP000090,F031,FGTS Digital – Caixa,FGTS 03/2025,FGTS,Pessoal,Tributo,2025-03-31,2025-04-21,21344.0,Guia,2025-04-21,0.0,21344.0,Pago
+CP000091,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 03/2025,INSS,Pessoal,Tributo,2025-03-31,2025-04-21,74170.4,Guia,2025-04-21,0.0,74170.4,Pago
+CP000092,F013,Elétrica Contato Distribuidora Ltda.,NF 72370 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-26,2025-04-23,23899.54,Boleto,2025-04-23,0.0,23899.54,Pago
+CP000093,F004,Motores Ômega Comércio Ltda.,NF 15669 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-28,2025-04-25,26609.74,Boleto,2025-04-28,558.54,27168.28,Pago com atraso
+CP000094,F013,Elétrica Contato Distribuidora Ltda.,NF 72409 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-28,2025-04-25,21295.28,Boleto,2025-04-25,0.0,21295.28,Pago
+CP000095,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 03/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-04-01,2025-04-25,14864.89,Boleto,2025-04-25,0.0,14864.89,Pago
+CP000096,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 03/2025,PIS/COFINS,Tributos,Tributo,2025-03-31,2025-04-25,42776.03,Guia,2025-04-25,0.0,42776.03,Pago
+CP000097,F003,Distribuidora Metal Forte Ltda.,NF 44380 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-31,2025-04-28,11745.0,Boleto,2025-04-28,0.0,11745.0,Pago
+CP000098,F002,Siderúrgica Vale do Pará Ltda.,NF 75569 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-01-29,2025-04-29,2489.62,Boleto,2025-04-29,0.0,2489.62,Pago
+CP000099,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 1º tri 2025,IRPJ/CSLL,Tributos,Tributo,2025-03-31,2025-04-30,59129.45,Guia,2025-04-30,0.0,59129.45,Pago
+CP000100,F014,Automação Prisma Ltda.,NF 28054 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-05-01,22364.79,Boleto,2025-05-01,0.0,22364.79,Pago
+CP000101,F002,Siderúrgica Vale do Pará Ltda.,NF 75720 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-05-01,30542.5,Boleto,2025-05-01,0.0,30542.5,Pago
+CP000102,F020,Manutenção Industrial MG Ltda.,NFS-e 2690,Manutenção de máquinas,Produção,Despesa recorrente,2025-04-04,2025-05-02,6424.5,Boleto,2025-05-02,0.0,6424.5,Pago
+CP000103,F001,Aços Centro-Oeste Ltda.,NF 6009 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-07,2025-05-05,37480.75,Boleto,2025-05-05,0.0,37480.75,Pago
+CP000104,F028,Funcionários – folha de pagamento,Folha 04/2025,Salários,Pessoal,Folha,2025-04-30,2025-05-07,242788.0,Transferência,2025-05-07,0.0,242788.0,Pago
+CP000105,F020,Manutenção Industrial MG Ltda.,NFS-e 9983,Manutenção de máquinas,Produção,Despesa recorrente,2025-04-10,2025-05-08,4140.9,Boleto,2025-05-08,0.0,4140.9,Pago
+CP000106,F002,Siderúrgica Vale do Pará Ltda.,NF 75783 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-11,2025-05-12,37961.7,Boleto,2025-05-12,0.0,37961.7,Pago
+CP000107,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 04/2025,Energia elétrica,Produção,Despesa recorrente,2025-05-01,2025-05-12,27772.0,Boleto,2025-05-12,0.0,27772.0,Pago
+CP000108,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 04/2025,Saúde ocupacional,RH,Despesa recorrente,2025-05-01,2025-05-12,2288.87,Boleto,2025-05-12,0.0,2288.87,Pago
+CP000109,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 04/2025,ICMS,Tributos,Tributo,2025-04-30,2025-05-12,61314.02,Guia,2025-05-12,0.0,61314.02,Pago
+CP000110,F017,Link Fibra Telecom Ltda.,Fatura 05/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-05-01,2025-05-12,649.9,Boleto,2025-05-12,0.0,649.9,Pago
+CP000111,F018,Contabilidade Exata Ltda.,Honorários 05/2025,Contabilidade,Administrativo,Despesa recorrente,2025-05-01,2025-05-12,4800.0,Boleto,2025-05-12,0.0,4800.0,Pago
+CP000112,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 2/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-05-12,75758.76,Débito em conta,2025-05-12,0.0,75758.76,Pago
+CP000113,F002,Siderúrgica Vale do Pará Ltda.,NF 75658 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-05-13,23637.89,Boleto,2025-05-13,0.0,23637.89,Pago
+CP000114,F002,Siderúrgica Vale do Pará Ltda.,NF 75701 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-05-13,21210.74,Boleto,2025-05-13,0.0,21210.74,Pago
+CP000115,F003,Distribuidora Metal Forte Ltda.,NF 44387 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-15,2025-05-13,104159.0,Boleto,2025-05-13,0.0,104159.0,Pago
+CP000116,F013,Elétrica Contato Distribuidora Ltda.,NF 72467 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-15,2025-05-13,686.7,Boleto,2025-05-13,0.0,686.7,Pago
+CP000117,F002,Siderúrgica Vale do Pará Ltda.,NF 75744 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-14,2025-05-14,31834.65,Boleto,2025-05-14,0.0,31834.65,Pago
+CP000118,F014,Automação Prisma Ltda.,NF 28006 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-14,2025-05-15,3802.75,Boleto,2025-05-15,0.0,3802.75,Pago
+CP000119,F016,Companhia de Saneamento Regional (fictícia),Conta de água 04/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-05-01,2025-05-15,782.25,PIX,2025-05-15,0.0,782.25,Pago
+CP000120,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 04/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-05-01,2025-05-15,10907.52,Boleto,2025-05-15,0.0,10907.52,Pago
+CP000121,F023,Ambiental Recicla Ltda.,Coleta e destinação 04/2025,Destinação de resíduos,Produção,Despesa recorrente,2025-05-01,2025-05-15,3312.81,Boleto,2025-05-15,0.0,3312.81,Pago
+CP000122,F007,Transmissão & Cia Ltda.,NF 24392 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-21,2025-05-16,19095.91,Boleto,2025-05-16,0.0,19095.91,Pago
+CP000123,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 3/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-05-19,2380.0,Boleto,2025-05-19,0.0,2380.0,Pago
+CP000124,F002,Siderúrgica Vale do Pará Ltda.,NF 75599 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-02-19,2025-05-20,11837.8,Boleto,2025-05-20,0.0,11837.8,Pago
+CP000125,F021,Posto Rodovia Oeste Ltda.,Fatura frota 04/2025,Combustível,Montagem externa,Despesa recorrente,2025-05-01,2025-05-20,7495.74,PIX,2025-05-20,0.0,7495.74,Pago
+CP000126,F031,FGTS Digital – Caixa,FGTS 04/2025,FGTS,Pessoal,Tributo,2025-04-30,2025-05-20,21344.0,Guia,2025-05-20,0.0,21344.0,Pago
+CP000127,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 04/2025,INSS,Pessoal,Tributo,2025-04-30,2025-05-20,74170.4,Guia,2025-05-20,0.0,74170.4,Pago
+CP000128,F013,Elétrica Contato Distribuidora Ltda.,NF 72370 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-26,2025-05-21,23899.53,Boleto,2025-05-21,0.0,23899.53,Pago
+CP000129,F013,Elétrica Contato Distribuidora Ltda.,NF 72409 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-28,2025-05-23,21295.27,Boleto,2025-05-23,0.0,21295.27,Pago
+CP000130,F001,Aços Centro-Oeste Ltda.,NF 6069 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-05-23,51359.6,Boleto,2025-05-23,0.0,51359.6,Pago
+CP000131,F008,Tintas Real Industrial Ltda.,NF 50187 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-05-23,4897.71,Boleto,2025-05-23,0.0,4897.71,Pago
+CP000132,F002,Siderúrgica Vale do Pará Ltda.,NF 75811 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-05-26,10346.77,Boleto,2025-05-26,0.0,10346.77,Pago
+CP000133,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 04/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-05-01,2025-05-26,18070.8,Boleto,2025-05-26,0.0,18070.8,Pago
+CP000134,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 04/2025,PIS/COFINS,Tributos,Tributo,2025-04-30,2025-05-26,52045.62,Guia,2025-05-26,0.0,52045.62,Pago
+CP000135,F009,Colorpaint Distribuidora Ltda.,NF 53543 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-27,2025-05-27,5618.62,PIX,2025-05-27,0.0,5618.62,Pago
+CP000136,F020,Manutenção Industrial MG Ltda.,NFS-e 5091,Manutenção de máquinas,Produção,Despesa recorrente,2025-04-30,2025-05-28,5187.97,Boleto,2025-05-28,0.0,5187.97,Pago
+CP000137,F005,Eletromotores Minas Ltda.,NF 19778 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-01,2025-05-29,71648.29,Boleto,2025-05-29,0.0,71648.29,Pago
+CP000138,F003,Distribuidora Metal Forte Ltda.,NF 44423 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-05-30,26131.1,Boleto,2025-05-30,0.0,26131.1,Pago
+CP000139,F001,Aços Centro-Oeste Ltda.,NF 6076 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-05-30,23193.75,Boleto,2025-05-30,0.0,23193.75,Pago
+CP000140,F014,Automação Prisma Ltda.,NF 28054 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-06-02,22364.79,Boleto,2025-06-02,0.0,22364.79,Pago
+CP000141,F002,Siderúrgica Vale do Pará Ltda.,NF 75720 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-06-02,30542.5,Boleto,2025-06-10,691.48,31233.98,Pago com atraso
+CP000142,F001,Aços Centro-Oeste Ltda.,NF 6009 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-07,2025-06-02,37480.75,Boleto,2025-06-02,0.0,37480.75,Pago
+CP000143,F002,Siderúrgica Vale do Pará Ltda.,NF 75816 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-06-02,35893.83,Boleto,2025-06-02,0.0,35893.83,Pago
+CP000144,F028,Funcionários – folha de pagamento,Folha 05/2025,Salários,Pessoal,Folha,2025-05-31,2025-06-06,242788.0,Transferência,2025-06-06,0.0,242788.0,Pago
+CP000145,F020,Manutenção Industrial MG Ltda.,NFS-e 3211,Manutenção de máquinas,Produção,Despesa recorrente,2025-05-12,2025-06-09,4588.15,Boleto,2025-06-09,0.0,4588.15,Pago
+CP000146,F002,Siderúrgica Vale do Pará Ltda.,NF 75783 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-11,2025-06-10,37961.7,Boleto,2025-06-10,0.0,37961.7,Pago
+CP000147,F013,Elétrica Contato Distribuidora Ltda.,NF 72467 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-15,2025-06-10,686.7,Boleto,2025-06-10,0.0,686.7,Pago
+CP000148,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 05/2025,Saúde ocupacional,RH,Despesa recorrente,2025-06-01,2025-06-10,2250.74,Boleto,2025-06-10,0.0,2250.74,Pago
+CP000149,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 05/2025,ICMS,Tributos,Tributo,2025-05-31,2025-06-10,9438.59,Guia,2025-06-10,0.0,9438.59,Pago
+CP000150,F017,Link Fibra Telecom Ltda.,Fatura 06/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-06-01,2025-06-10,649.9,Boleto,2025-06-10,0.0,649.9,Pago
+CP000151,F018,Contabilidade Exata Ltda.,Honorários 06/2025,Contabilidade,Administrativo,Despesa recorrente,2025-06-01,2025-06-10,4800.0,Boleto,2025-06-10,0.0,4800.0,Pago
+CP000152,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 3/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-06-10,75758.76,Débito em conta,2025-06-10,0.0,75758.76,Pago
+CP000153,F002,Siderúrgica Vale do Pará Ltda.,NF 75658 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-06-12,23637.88,Boleto,2025-06-12,0.0,23637.88,Pago
+CP000154,F002,Siderúrgica Vale do Pará Ltda.,NF 75701 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-03-14,2025-06-12,21210.74,Boleto,2025-06-12,0.0,21210.74,Pago
+CP000155,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 05/2025,Energia elétrica,Produção,Despesa recorrente,2025-06-01,2025-06-12,15781.89,PIX,2025-06-12,0.0,15781.89,Pago
+CP000156,F002,Siderúrgica Vale do Pará Ltda.,NF 75744 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-14,2025-06-13,31834.65,Boleto,2025-06-13,0.0,31834.65,Pago
+CP000157,F010,Parafusos Itaúna Ltda.,NF 25530 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-19,2025-06-16,160699.98,Boleto,2025-06-16,0.0,160699.98,Pago
+CP000158,F016,Companhia de Saneamento Regional (fictícia),Conta de água 05/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-06-01,2025-06-16,886.54,PIX,2025-06-16,0.0,886.54,Pago
+CP000159,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 05/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-06-01,2025-06-16,4948.73,Boleto,2025-06-16,0.0,4948.73,Pago
+CP000160,F013,Elétrica Contato Distribuidora Ltda.,NF 72510 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-20,2025-06-17,2684.94,Boleto,2025-06-17,0.0,2684.94,Pago
+CP000161,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 4/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-06-18,2380.0,Boleto,2025-06-18,0.0,2380.0,Pago
+CP000162,F001,Aços Centro-Oeste Ltda.,NF 6069 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-06-20,51359.6,Boleto,2025-06-20,0.0,51359.6,Pago
+CP000163,F011,Solda Fácil Comércio Ltda.,NF 58134 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-23,2025-06-20,19414.52,Boleto,2025-06-20,0.0,19414.52,Pago
+CP000164,F021,Posto Rodovia Oeste Ltda.,Fatura frota 05/2025,Combustível,Montagem externa,Despesa recorrente,2025-06-01,2025-06-20,6249.13,PIX,2025-06-20,0.0,6249.13,Pago
+CP000165,F031,FGTS Digital – Caixa,FGTS 05/2025,FGTS,Pessoal,Tributo,2025-05-31,2025-06-20,21344.0,Guia,2025-06-20,0.0,21344.0,Pago
+CP000166,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 05/2025,INSS,Pessoal,Tributo,2025-05-31,2025-06-20,74170.4,Guia,2025-06-20,0.0,74170.4,Pago
+CP000167,F002,Siderúrgica Vale do Pará Ltda.,NF 75811 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-06-24,10346.77,Boleto,2025-06-24,0.0,10346.77,Pago
+CP000168,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 05/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-06-01,2025-06-25,3708.83,Boleto,2025-06-25,0.0,3708.83,Pago
+CP000169,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 05/2025,PIS/COFINS,Tributos,Tributo,2025-05-31,2025-06-25,8011.82,Guia,2025-06-25,0.0,8011.82,Pago
+CP000170,F002,Siderúrgica Vale do Pará Ltda.,NF 75860 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-27,2025-06-26,41527.17,Boleto,2025-07-04,940.18,42467.35,Pago com atraso
+CP000171,F001,Aços Centro-Oeste Ltda.,NF 6076 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-06-27,23193.75,Boleto,2025-06-27,0.0,23193.75,Pago
+CP000172,F020,Manutenção Industrial MG Ltda.,NFS-e 2459,Manutenção de máquinas,Produção,Despesa recorrente,2025-05-30,2025-06-27,1373.8,Boleto,2025-06-27,0.0,1373.8,Pago
+CP000173,F014,Automação Prisma Ltda.,NF 28054 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-06-30,22364.78,Boleto,2025-06-30,0.0,22364.78,Pago
+CP000174,F002,Siderúrgica Vale do Pará Ltda.,NF 75720 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-01,2025-06-30,30542.5,Boleto,2025-06-30,0.0,30542.5,Pago
+CP000175,F002,Siderúrgica Vale do Pará Ltda.,NF 75816 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-07-01,35893.83,Boleto,2025-07-01,0.0,35893.83,Pago
+CP000176,F020,Manutenção Industrial MG Ltda.,NFS-e 5097,Manutenção de máquinas,Produção,Despesa recorrente,2025-06-05,2025-07-03,3353.42,Boleto,2025-07-03,0.0,3353.42,Pago
+CP000177,F003,Distribuidora Metal Forte Ltda.,NF 44467 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-09,2025-07-07,46973.5,Boleto,2025-07-07,0.0,46973.5,Pago
+CP000178,F028,Funcionários – folha de pagamento,Folha 06/2025,Salários,Pessoal,Folha,2025-06-30,2025-07-07,242788.0,Transferência,2025-07-07,0.0,242788.0,Pago
+CP000179,F002,Siderúrgica Vale do Pará Ltda.,NF 75783 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-11,2025-07-10,37961.7,Boleto,2025-07-11,771.76,38733.46,Pago com atraso
+CP000180,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 06/2025,Saúde ocupacional,RH,Despesa recorrente,2025-07-01,2025-07-10,1145.76,PIX,2025-07-10,0.0,1145.76,Pago
+CP000181,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 06/2025,ICMS,Tributos,Tributo,2025-06-30,2025-07-10,27876.77,Guia,2025-07-10,0.0,27876.77,Pago
+CP000182,F017,Link Fibra Telecom Ltda.,Fatura 07/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-07-01,2025-07-10,649.9,Boleto,2025-07-10,0.0,649.9,Pago
+CP000183,F018,Contabilidade Exata Ltda.,Honorários 07/2025,Contabilidade,Administrativo,Despesa recorrente,2025-07-01,2025-07-10,4800.0,Boleto,2025-07-10,0.0,4800.0,Pago
+CP000184,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 4/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-07-10,75758.76,Débito em conta,2025-07-10,0.0,75758.76,Pago
+CP000185,F011,Solda Fácil Comércio Ltda.,NF 58161 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-13,2025-07-11,14.79,Boleto,2025-07-11,0.0,14.79,Pago
+CP000186,F010,Parafusos Itaúna Ltda.,NF 25576 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-13,2025-07-11,38215.4,Boleto,2025-07-11,0.0,38215.4,Pago
+CP000187,F011,Solda Fácil Comércio Ltda.,NF 58211 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-13,2025-07-11,81006.88,Boleto,2025-07-11,0.0,81006.88,Pago
+CP000188,F002,Siderúrgica Vale do Pará Ltda.,NF 75744 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-14,2025-07-14,31834.65,Boleto,2025-07-14,0.0,31834.65,Pago
+CP000189,F002,Siderúrgica Vale do Pará Ltda.,NF 75883 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-12,2025-07-14,1679.08,Boleto,2025-07-14,0.0,1679.08,Pago
+CP000190,F005,Eletromotores Minas Ltda.,NF 19836 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-16,2025-07-14,24414.9,Boleto,2025-07-14,0.0,24414.9,Pago
+CP000191,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 06/2025,Energia elétrica,Produção,Despesa recorrente,2025-07-01,2025-07-14,16964.61,Boleto,2025-07-14,0.0,16964.61,Pago
+CP000192,F013,Elétrica Contato Distribuidora Ltda.,NF 72510 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-20,2025-07-15,2684.93,Boleto,2025-07-15,0.0,2684.93,Pago
+CP000193,F016,Companhia de Saneamento Regional (fictícia),Conta de água 06/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-07-01,2025-07-15,967.35,PIX,2025-07-15,0.0,967.35,Pago
+CP000194,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 06/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-07-01,2025-07-15,6893.03,Boleto,,0.0,,Vencido
+CP000195,F023,Ambiental Recicla Ltda.,Coleta e destinação 06/2025,Destinação de resíduos,Produção,Despesa recorrente,2025-07-01,2025-07-15,2661.97,Boleto,2025-07-15,0.0,2661.97,Pago
+CP000196,F027,Sócios – distribuição de lucros,Lucros 2º tri 2025,Distribuição de lucros,Sócios,Tributo,2025-06-28,2025-07-15,220000.0,Transferência,2025-07-15,0.0,220000.0,Pago
+CP000197,F013,Elétrica Contato Distribuidora Ltda.,NF 72517 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-18,2025-07-16,11346.24,Boleto,2025-07-16,0.0,11346.24,Pago
+CP000198,F004,Motores Ômega Comércio Ltda.,NF 15718 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-20,2025-07-18,93492.88,Boleto,2025-07-18,0.0,93492.88,Pago
+CP000199,F013,Elétrica Contato Distribuidora Ltda.,NF 72544 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-20,2025-07-18,4335.86,Boleto,2025-07-18,0.0,4335.86,Pago
+CP000200,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 5/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-07-18,2380.0,Boleto,2025-07-18,0.0,2380.0,Pago
+CP000201,F003,Distribuidora Metal Forte Ltda.,NF 44514 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-23,2025-07-21,173954.04,Boleto,2025-07-21,0.0,173954.04,Pago
+CP000202,F021,Posto Rodovia Oeste Ltda.,Fatura frota 06/2025,Combustível,Montagem externa,Despesa recorrente,2025-07-01,2025-07-21,6551.09,Boleto,2025-07-21,0.0,6551.09,Pago
+CP000203,F031,FGTS Digital – Caixa,FGTS 06/2025,FGTS,Pessoal,Tributo,2025-06-30,2025-07-21,21344.0,Guia,2025-07-21,0.0,21344.0,Pago
+CP000204,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 06/2025,INSS,Pessoal,Tributo,2025-06-30,2025-07-21,74170.4,Guia,2025-07-21,0.0,74170.4,Pago
+CP000205,F002,Siderúrgica Vale do Pará Ltda.,NF 75811 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-04-25,2025-07-24,10346.76,Boleto,2025-07-30,227.42,10574.18,Pago com atraso
+CP000206,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 06/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-07-01,2025-07-25,10507.4,Boleto,2025-07-25,0.0,10507.4,Pago
+CP000207,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 06/2025,PIS/COFINS,Tributos,Tributo,2025-06-30,2025-07-25,23662.84,Guia,2025-07-25,0.0,23662.84,Pago
+CP000208,F002,Siderúrgica Vale do Pará Ltda.,NF 75860 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-27,2025-07-28,41527.17,Boleto,2025-07-28,0.0,41527.17,Pago
+CP000209,F002,Siderúrgica Vale do Pará Ltda.,NF 75816 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-02,2025-07-31,35893.84,Boleto,2025-07-31,0.0,35893.84,Pago
+CP000210,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 2º tri 2025,IRPJ/CSLL,Tributos,Tributo,2025-06-30,2025-07-31,59636.37,Guia,2025-07-31,0.0,59636.37,Pago
+CP000211,F013,Elétrica Contato Distribuidora Ltda.,NF 72593 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-07-07,2025-08-04,16650.88,Boleto,2025-08-04,0.0,16650.88,Pago
+CP000212,F008,Tintas Real Industrial Ltda.,NF 50196 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-07-08,2025-08-05,8253.04,Boleto,2025-08-05,0.0,8253.04,Pago
+CP000213,F028,Funcionários – folha de pagamento,Folha 07/2025,Salários,Pessoal,Folha,2025-07-31,2025-08-07,242788.0,Transferência,2025-08-07,0.0,242788.0,Pago
+CP000214,F010,Parafusos Itaúna Ltda.,NF 25584 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-07-11,2025-08-08,97330.35,Boleto,2025-08-08,0.0,97330.35,Pago
+CP000215,F002,Siderúrgica Vale do Pará Ltda.,NF 75883 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-12,2025-08-11,1679.08,Boleto,2025-08-11,0.0,1679.08,Pago
+CP000216,F020,Manutenção Industrial MG Ltda.,NFS-e 2705,Manutenção de máquinas,Produção,Despesa recorrente,2025-07-14,2025-08-11,6899.59,Boleto,2025-08-11,0.0,6899.59,Pago
+CP000217,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 07/2025,Saúde ocupacional,RH,Despesa recorrente,2025-08-01,2025-08-11,1658.85,PIX,2025-08-11,0.0,1658.85,Pago
+CP000218,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 07/2025,ICMS,Tributos,Tributo,2025-07-31,2025-08-11,13375.0,Guia,2025-08-11,0.0,13375.0,Pago
+CP000219,F017,Link Fibra Telecom Ltda.,Fatura 08/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-08-01,2025-08-11,649.9,PIX,2025-08-11,0.0,649.9,Pago
+CP000220,F018,Contabilidade Exata Ltda.,Honorários 08/2025,Contabilidade,Administrativo,Despesa recorrente,2025-08-01,2025-08-11,4800.0,Boleto,2025-08-11,0.0,4800.0,Pago
+CP000221,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 5/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-08-11,75758.76,Débito em conta,2025-08-11,0.0,75758.76,Pago
+CP000222,F020,Manutenção Industrial MG Ltda.,NFS-e 2705,Manutenção de máquinas,Produção,Despesa recorrente,2025-07-14,2025-08-11,6899.59,Boleto,2025-08-12,0.0,6899.59,Pago
+CP000223,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 07/2025,Energia elétrica,Produção,Despesa recorrente,2025-08-01,2025-08-12,16216.09,PIX,2025-08-12,0.0,16216.09,Pago
+CP000224,F013,Elétrica Contato Distribuidora Ltda.,NF 72517 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-18,2025-08-13,11346.24,Boleto,2025-08-13,0.0,11346.24,Pago
+CP000225,F004,Motores Ômega Comércio Ltda.,NF 15718 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-20,2025-08-15,93492.87,Boleto,2025-08-15,0.0,93492.87,Pago
+CP000226,F013,Elétrica Contato Distribuidora Ltda.,NF 72544 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-20,2025-08-15,4335.85,Boleto,2025-08-20,93.87,4429.72,Pago com atraso
+CP000227,F016,Companhia de Saneamento Regional (fictícia),Conta de água 07/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-08-01,2025-08-15,783.7,Boleto,2025-08-15,0.0,783.7,Pago
+CP000228,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 07/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-08-01,2025-08-15,4940.25,Boleto,2025-08-15,0.0,4940.25,Pago
+CP000229,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 6/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-08-18,2380.0,Boleto,2025-08-18,0.0,2380.0,Pago
+CP000230,F003,Distribuidora Metal Forte Ltda.,NF 44545 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-07-22,2025-08-19,320996.09,Boleto,2025-08-19,0.0,320996.09,Pago
+CP000231,F020,Manutenção Industrial MG Ltda.,NFS-e 1813,Manutenção de máquinas,Produção,Despesa recorrente,2025-07-22,2025-08-19,1842.03,Boleto,2025-08-19,0.0,1842.03,Pago
+CP000232,F021,Posto Rodovia Oeste Ltda.,Fatura frota 07/2025,Combustível,Montagem externa,Despesa recorrente,2025-08-01,2025-08-20,6745.18,Boleto,2025-08-20,0.0,6745.18,Pago
+CP000233,F031,FGTS Digital – Caixa,FGTS 07/2025,FGTS,Pessoal,Tributo,2025-07-31,2025-08-20,21344.0,Guia,2025-08-20,0.0,21344.0,Pago
+CP000234,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 07/2025,INSS,Pessoal,Tributo,2025-07-31,2025-08-20,74170.4,Guia,2025-08-20,0.0,74170.4,Pago
+CP000235,F002,Siderúrgica Vale do Pará Ltda.,NF 75860 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-05-27,2025-08-25,41527.16,Boleto,2025-08-25,0.0,41527.16,Pago
+CP000236,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 07/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-08-01,2025-08-25,4187.79,Boleto,2025-08-25,0.0,4187.79,Pago
+CP000237,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 07/2025,PIS/COFINS,Tributos,Tributo,2025-07-31,2025-08-25,11353.2,Guia,2025-08-25,0.0,11353.2,Pago
+CP000238,F013,Elétrica Contato Distribuidora Ltda.,NF 72593 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-07-07,2025-09-01,16650.87,Boleto,2025-09-01,0.0,16650.87,Pago
+CP000239,F005,Eletromotores Minas Ltda.,NF 19843 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-08,2025-09-05,4769.08,Boleto,2025-09-15,111.12,4880.2,Pago com atraso
+CP000240,F028,Funcionários – folha de pagamento,Folha 08/2025,Salários,Pessoal,Folha,2025-08-31,2025-09-05,242788.0,Transferência,2025-09-05,0.0,242788.0,Pago
+CP000241,F004,Motores Ômega Comércio Ltda.,NF 15777 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-11,2025-09-08,2202.92,Boleto,2025-09-08,0.0,2202.92,Pago
+CP000242,F001,Aços Centro-Oeste Ltda.,NF 6080 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-11,2025-09-08,118646.83,Boleto,2025-09-08,0.0,118646.83,Pago
+CP000243,F009,Colorpaint Distribuidora Ltda.,NF 53559 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-09,2025-09-09,7071.59,PIX,2025-09-09,0.0,7071.59,Pago
+CP000244,F002,Siderúrgica Vale do Pará Ltda.,NF 75883 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-06-12,2025-09-10,1679.07,Boleto,2025-09-10,0.0,1679.07,Pago
+CP000245,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 08/2025,Saúde ocupacional,RH,Despesa recorrente,2025-09-01,2025-09-10,652.31,Boleto,2025-09-10,0.0,652.31,Pago
+CP000246,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 08/2025,ICMS,Tributos,Tributo,2025-08-31,2025-09-10,67498.71,Guia,2025-09-10,0.0,67498.71,Pago
+CP000247,F017,Link Fibra Telecom Ltda.,Fatura 09/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-09-01,2025-09-10,649.9,Boleto,2025-09-10,0.0,649.9,Pago
+CP000248,F018,Contabilidade Exata Ltda.,Honorários 09/2025,Contabilidade,Administrativo,Despesa recorrente,2025-09-01,2025-09-10,4800.0,Boleto,2025-09-10,0.0,4800.0,Pago
+CP000249,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 6/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-09-10,75758.76,Débito em conta,2025-09-10,0.0,75758.76,Pago
+CP000250,F013,Elétrica Contato Distribuidora Ltda.,NF 72644 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-14,2025-09-11,18268.53,Boleto,2025-09-11,0.0,18268.53,Pago
+CP000251,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 08/2025,Energia elétrica,Produção,Despesa recorrente,2025-09-01,2025-09-12,32273.92,PIX,2025-09-12,0.0,32273.92,Pago
+CP000252,F002,Siderúrgica Vale do Pará Ltda.,NF 75901 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-15,2025-09-15,22351.72,Boleto,2025-09-15,0.0,22351.72,Pago
+CP000253,F012,Gases Industriais do Oeste Ltda.,NF 22781 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-18,2025-09-15,76636.66,Boleto,2025-09-15,0.0,76636.66,Pago
+CP000254,F016,Companhia de Saneamento Regional (fictícia),Conta de água 08/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-09-01,2025-09-15,1024.43,Boleto,2025-09-15,0.0,1024.43,Pago
+CP000255,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 08/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-09-01,2025-09-15,4566.74,PIX,2025-09-15,0.0,4566.74,Pago
+CP000256,F023,Ambiental Recicla Ltda.,Coleta e destinação 08/2025,Destinação de resíduos,Produção,Despesa recorrente,2025-09-01,2025-09-15,3657.88,Boleto,2025-09-15,0.0,3657.88,Pago
+CP000257,F001,Aços Centro-Oeste Ltda.,NF 6128 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-19,2025-09-16,30970.77,Boleto,2025-09-16,0.0,30970.77,Pago
+CP000258,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 7/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-09-18,2380.0,Boleto,2025-09-18,0.0,2380.0,Pago
+CP000259,F003,Distribuidora Metal Forte Ltda.,NF 44596 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-22,2025-09-19,17589.0,Boleto,2025-09-19,0.0,17589.0,Pago
+CP000260,F003,Distribuidora Metal Forte Ltda.,NF 44638 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-22,2025-09-19,108812.06,Boleto,2025-09-19,0.0,108812.06,Pago
+CP000261,F009,Colorpaint Distribuidora Ltda.,NF 53604 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-19,2025-09-19,6078.04,PIX,2025-09-19,0.0,6078.04,Pago
+CP000262,F005,Eletromotores Minas Ltda.,NF 19872 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-25,2025-09-22,25552.5,Boleto,2025-09-22,0.0,25552.5,Pago
+CP000263,F020,Manutenção Industrial MG Ltda.,NFS-e 3033,Manutenção de máquinas,Produção,Despesa recorrente,2025-08-25,2025-09-22,5687.5,Boleto,2025-09-22,0.0,5687.5,Pago
+CP000264,F021,Posto Rodovia Oeste Ltda.,Fatura frota 08/2025,Combustível,Montagem externa,Despesa recorrente,2025-09-01,2025-09-22,13384.04,Boleto,2025-09-22,0.0,13384.04,Pago
+CP000265,F031,FGTS Digital – Caixa,FGTS 08/2025,FGTS,Pessoal,Tributo,2025-08-31,2025-09-22,21344.0,Guia,2025-09-22,0.0,21344.0,Pago
+CP000266,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 08/2025,INSS,Pessoal,Tributo,2025-08-31,2025-09-22,74170.4,Guia,2025-09-22,0.0,74170.4,Pago
+CP000267,F006,Rolamentos Central Ltda.,NF 44694 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-27,2025-09-24,4981.87,Boleto,2025-09-24,0.0,4981.87,Pago
+CP000268,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 08/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-09-01,2025-09-25,20686.4,Boleto,2025-09-25,0.0,20686.4,Pago
+CP000269,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 08/2025,PIS/COFINS,Tributos,Tributo,2025-08-31,2025-09-25,57295.42,Guia,2025-09-25,0.0,57295.42,Pago
+CP000270,F003,Distribuidora Metal Forte Ltda.,NF 44649 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-01,2025-09-29,15013.1,Boleto,2025-09-29,0.0,15013.1,Pago
+CP000271,F004,Motores Ômega Comércio Ltda.,NF 15777 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-11,2025-10-06,2202.92,Boleto,2025-10-06,0.0,2202.92,Pago
+CP000272,F001,Aços Centro-Oeste Ltda.,NF 6080 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-11,2025-10-06,118646.82,Boleto,2025-10-06,0.0,118646.82,Pago
+CP000273,F028,Funcionários – folha de pagamento,Folha 09/2025,Salários,Pessoal,Folha,2025-09-30,2025-10-07,242788.0,Transferência,2025-10-07,0.0,242788.0,Pago
+CP000274,F013,Elétrica Contato Distribuidora Ltda.,NF 72644 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-14,2025-10-09,18268.53,Boleto,2025-10-09,0.0,18268.53,Pago
+CP000275,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 09/2025,Saúde ocupacional,RH,Despesa recorrente,2025-10-01,2025-10-10,1223.89,Boleto,2025-10-10,0.0,1223.89,Pago
+CP000276,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 09/2025,ICMS,Tributos,Tributo,2025-09-30,2025-10-10,27801.47,Guia,2025-10-10,0.0,27801.47,Pago
+CP000277,F017,Link Fibra Telecom Ltda.,Fatura 10/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-10-01,2025-10-10,649.9,PIX,2025-10-10,0.0,649.9,Pago
+CP000278,F018,Contabilidade Exata Ltda.,Honorários 10/2025,Contabilidade,Administrativo,Despesa recorrente,2025-10-01,2025-10-10,4800.0,Boleto,,0.0,,Vencido
+CP000279,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 7/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-10-10,75758.76,Débito em conta,2025-10-10,0.0,75758.76,Pago
+CP000280,F001,Aços Centro-Oeste Ltda.,NF 6134 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-15,2025-10-13,110551.3,Boleto,2025-10-13,0.0,110551.3,Pago
+CP000281,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 09/2025,Energia elétrica,Produção,Despesa recorrente,2025-10-01,2025-10-13,20156.31,Boleto,2025-10-13,0.0,20156.31,Pago
+CP000282,F002,Siderúrgica Vale do Pará Ltda.,NF 75901 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-15,2025-10-14,22351.72,Boleto,2025-10-24,520.8,22872.52,Pago com atraso
+CP000283,F001,Aços Centro-Oeste Ltda.,NF 6128 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-19,2025-10-14,30970.77,Boleto,2025-10-14,0.0,30970.77,Pago
+CP000284,F016,Companhia de Saneamento Regional (fictícia),Conta de água 09/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-10-01,2025-10-15,951.13,Boleto,2025-10-21,20.91,972.04,Pago com atraso
+CP000285,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 09/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-10-01,2025-10-15,6046.28,Boleto,2025-10-15,0.0,6046.28,Pago
+CP000286,F027,Sócios – distribuição de lucros,Lucros 3º tri 2025,Distribuição de lucros,Sócios,Tributo,2025-09-28,2025-10-15,220000.0,Transferência,2025-10-15,0.0,220000.0,Pago
+CP000287,F005,Eletromotores Minas Ltda.,NF 19907 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-19,2025-10-17,6340.22,Boleto,2025-10-17,0.0,6340.22,Pago
+CP000288,F020,Manutenção Industrial MG Ltda.,NFS-e 5620,Manutenção de máquinas,Produção,Despesa recorrente,2025-09-22,2025-10-20,7566.12,Boleto,2025-10-20,0.0,7566.12,Pago
+CP000289,F021,Posto Rodovia Oeste Ltda.,Fatura frota 09/2025,Combustível,Montagem externa,Despesa recorrente,2025-10-01,2025-10-20,13675.98,Boleto,2025-10-20,0.0,13675.98,Pago
+CP000290,F031,FGTS Digital – Caixa,FGTS 09/2025,FGTS,Pessoal,Tributo,2025-09-30,2025-10-20,21344.0,Guia,2025-10-20,0.0,21344.0,Pago
+CP000291,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 09/2025,INSS,Pessoal,Tributo,2025-09-30,2025-10-20,74170.4,Guia,2025-10-20,0.0,74170.4,Pago
+CP000292,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 8/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-10-20,2380.0,Boleto,2025-10-20,0.0,2380.0,Pago
+CP000293,F005,Eletromotores Minas Ltda.,NF 19945 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-29,2025-10-27,53480.4,Boleto,2025-10-27,0.0,53480.4,Pago
+CP000294,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 09/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-10-01,2025-10-27,7122.98,PIX,2025-10-27,0.0,7122.98,Pago
+CP000295,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 09/2025,PIS/COFINS,Tributos,Tributo,2025-09-30,2025-10-27,23598.93,Guia,2025-10-27,0.0,23598.93,Pago
+CP000296,F011,Solda Fácil Comércio Ltda.,NF 58253 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-01,2025-10-29,46136.09,Boleto,2025-10-29,0.0,46136.09,Pago
+CP000297,F003,Distribuidora Metal Forte Ltda.,NF 44661 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-03,2025-10-31,54085.5,Boleto,2025-10-31,0.0,54085.5,Pago
+CP000298,F006,Rolamentos Central Ltda.,NF 44711 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-03,2025-10-31,648.06,Boleto,2025-11-03,13.6,661.66,Pago com atraso
+CP000299,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 3º tri 2025,IRPJ/CSLL,Tributos,Tributo,2025-09-30,2025-10-31,65710.58,Guia,2025-10-31,0.0,65710.58,Pago
+CP000300,F003,Distribuidora Metal Forte Ltda.,NF 44683 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-10,2025-11-07,55627.83,Boleto,2025-11-07,0.0,55627.83,Pago
+CP000301,F028,Funcionários – folha de pagamento,Folha 10/2025,Salários,Pessoal,Folha,2025-10-31,2025-11-07,242788.0,Transferência,2025-11-07,0.0,242788.0,Pago
+CP000302,F001,Aços Centro-Oeste Ltda.,NF 6134 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-09-15,2025-11-10,110551.3,Boleto,2025-11-10,0.0,110551.3,Pago
+CP000303,F010,Parafusos Itaúna Ltda.,NF 25642 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-13,2025-11-10,130581.25,Boleto,2025-11-10,0.0,130581.25,Pago
+CP000304,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 10/2025,Saúde ocupacional,RH,Despesa recorrente,2025-11-01,2025-11-10,1830.26,Boleto,2025-11-10,0.0,1830.26,Pago
+CP000305,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 10/2025,ICMS,Tributos,Tributo,2025-10-31,2025-11-10,65170.59,Guia,2025-11-10,0.0,65170.59,Pago
+CP000306,F017,Link Fibra Telecom Ltda.,Fatura 11/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-11-01,2025-11-10,649.9,PIX,2025-11-10,0.0,649.9,Pago
+CP000307,F018,Contabilidade Exata Ltda.,Honorários 11/2025,Contabilidade,Administrativo,Despesa recorrente,2025-11-01,2025-11-10,4800.0,Boleto,2025-11-10,0.0,4800.0,Pago
+CP000308,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 8/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-11-10,75758.76,Débito em conta,2025-11-10,0.0,75758.76,Pago
+CP000309,F001,Aços Centro-Oeste Ltda.,NF 6185 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-14,2025-11-11,69411.51,Boleto,2025-11-11,0.0,69411.51,Pago
+CP000310,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 10/2025,Energia elétrica,Produção,Despesa recorrente,2025-11-01,2025-11-12,31811.08,PIX,2025-11-12,0.0,31811.08,Pago
+CP000311,F002,Siderúrgica Vale do Pará Ltda.,NF 75901 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-08-15,2025-11-13,22351.72,Boleto,2025-11-13,0.0,22351.72,Pago
+CP000312,F016,Companhia de Saneamento Regional (fictícia),Conta de água 10/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-11-01,2025-11-17,1019.97,Boleto,2025-11-17,0.0,1019.97,Pago
+CP000313,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 10/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-11-01,2025-11-17,4168.73,Boleto,2025-11-17,0.0,4168.73,Pago
+CP000314,F023,Ambiental Recicla Ltda.,Coleta e destinação 10/2025,Destinação de resíduos,Produção,Despesa recorrente,2025-11-01,2025-11-17,2176.32,Boleto,2025-11-17,0.0,2176.32,Pago
+CP000315,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 9/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-11-18,2380.0,Boleto,2025-11-18,0.0,2380.0,Pago
+CP000316,F021,Posto Rodovia Oeste Ltda.,Fatura frota 10/2025,Combustível,Montagem externa,Despesa recorrente,2025-11-01,2025-11-20,9958.86,PIX,2025-11-20,0.0,9958.86,Pago
+CP000317,F031,FGTS Digital – Caixa,FGTS 10/2025,FGTS,Pessoal,Tributo,2025-10-31,2025-11-20,21344.0,Guia,2025-11-20,0.0,21344.0,Pago
+CP000318,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 10/2025,INSS,Pessoal,Tributo,2025-10-31,2025-11-20,74170.4,Guia,2025-11-20,0.0,74170.4,Pago
+CP000319,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 10/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-11-01,2025-11-25,18380.3,Boleto,2025-11-25,0.0,18380.3,Pago
+CP000320,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 10/2025,PIS/COFINS,Tributos,Tributo,2025-10-31,2025-11-25,55319.22,Guia,2025-11-25,0.0,55319.22,Pago
+CP000321,F020,Manutenção Industrial MG Ltda.,NFS-e 2483,Manutenção de máquinas,Produção,Despesa recorrente,2025-10-31,2025-11-28,8314.58,Boleto,2025-11-28,0.0,8314.58,Pago
+CP000322,F028,Funcionários – folha de pagamento,13º salário 2025 – 1ª parcela,Salários,Pessoal,Folha,2025-11-01,2025-11-28,132300.0,Transferência,2025-11-28,0.0,132300.0,Pago
+CP000323,F002,Siderúrgica Vale do Pará Ltda.,NF 75950 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-30,2025-12-01,31239.43,Boleto,2025-12-01,0.0,31239.43,Pago
+CP000324,F020,Manutenção Industrial MG Ltda.,NFS-e 1121,Manutenção de máquinas,Produção,Despesa recorrente,2025-11-04,2025-12-02,8006.28,Boleto,2025-12-02,0.0,8006.28,Pago
+CP000325,F005,Eletromotores Minas Ltda.,NF 19995 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-07,2025-12-05,173751.29,Boleto,2025-12-05,0.0,173751.29,Pago
+CP000326,F028,Funcionários – folha de pagamento,Folha 11/2025,Salários,Pessoal,Folha,2025-11-30,2025-12-05,240786.0,Transferência,2025-12-05,0.0,240786.0,Pago
+CP000327,F014,Automação Prisma Ltda.,NF 28061 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-06,2025-12-08,32590.48,Boleto,2025-12-08,0.0,32590.48,Pago
+CP000328,F001,Aços Centro-Oeste Ltda.,NF 6185 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-14,2025-12-09,69411.5,Boleto,2025-12-09,0.0,69411.5,Pago
+CP000329,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 11/2025,Saúde ocupacional,RH,Despesa recorrente,2025-12-01,2025-12-10,1553.71,PIX,2025-12-10,0.0,1553.71,Pago
+CP000330,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 11/2025,ICMS,Tributos,Tributo,2025-11-30,2025-12-10,64035.25,Guia,2025-12-10,0.0,64035.25,Pago
+CP000331,F017,Link Fibra Telecom Ltda.,Fatura 12/2025,Telefonia e internet,Administrativo,Despesa recorrente,2025-12-01,2025-12-10,649.9,Boleto,2025-12-10,0.0,649.9,Pago
+CP000332,F018,Contabilidade Exata Ltda.,Honorários 12/2025,Contabilidade,Administrativo,Despesa recorrente,2025-12-01,2025-12-10,4800.0,Boleto,2025-12-10,0.0,4800.0,Pago
+CP000333,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 9/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2025-12-10,75758.76,Débito em conta,2025-12-10,0.0,75758.76,Pago
+CP000334,F003,Distribuidora Metal Forte Ltda.,NF 44721 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-14,2025-12-12,79023.11,Boleto,2025-12-19,1763.01,80786.12,Pago com atraso
+CP000335,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 11/2025,Energia elétrica,Produção,Despesa recorrente,2025-12-01,2025-12-12,25845.55,Boleto,2025-12-12,0.0,25845.55,Pago
+CP000336,F016,Companhia de Saneamento Regional (fictícia),Conta de água 11/2025,Água e esgoto,Administrativo,Despesa recorrente,2025-12-01,2025-12-15,880.65,Boleto,2025-12-15,0.0,880.65,Pago
+CP000337,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 11/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2025-12-01,2025-12-15,6057.16,Boleto,2025-12-15,0.0,6057.16,Pago
+CP000338,F020,Manutenção Industrial MG Ltda.,NFS-e 5951,Manutenção de máquinas,Produção,Despesa recorrente,2025-11-20,2025-12-18,5491.74,Boleto,2025-12-18,0.0,5491.74,Pago
+CP000339,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2025 parc. 10/10,Seguros,Administrativo,Despesa recorrente,2025-03-01,2025-12-18,2380.0,Boleto,2025-12-19,48.39,2428.39,Pago com atraso
+CP000340,F028,Funcionários – folha de pagamento,13º salário 2025 – 2ª parcela,Salários,Pessoal,Folha,2025-12-01,2025-12-19,121826.25,Transferência,2025-12-19,0.0,121826.25,Pago
+CP000341,F021,Posto Rodovia Oeste Ltda.,Fatura frota 11/2025,Combustível,Montagem externa,Despesa recorrente,2025-12-01,2025-12-22,13451.63,Boleto,2025-12-22,0.0,13451.63,Pago
+CP000342,F031,FGTS Digital – Caixa,FGTS 11/2025,FGTS,Pessoal,Tributo,2025-11-30,2025-12-22,21168.0,Guia,2025-12-22,0.0,21168.0,Pago
+CP000343,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 11/2025,INSS,Pessoal,Tributo,2025-11-30,2025-12-22,73558.8,Guia,2025-12-22,0.0,73558.8,Pago
+CP000344,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 11/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2025-12-01,2025-12-25,16804.19,PIX,2025-12-25,0.0,16804.19,Pago
+CP000345,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 11/2025,PIS/COFINS,Tributos,Tributo,2025-11-30,2025-12-25,54355.5,Guia,2025-12-25,0.0,54355.5,Pago
+CP000346,F003,Distribuidora Metal Forte Ltda.,NF 44806 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-28,2025-12-26,59096.88,Boleto,2025-12-26,0.0,59096.88,Pago
+CP000347,F002,Siderúrgica Vale do Pará Ltda.,NF 75950 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-30,2025-12-29,31239.43,Boleto,2025-12-29,0.0,31239.43,Pago
+CP000348,F003,Distribuidora Metal Forte Ltda.,NF 44748 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-01,2025-12-29,108870.92,Boleto,2025-12-29,0.0,108870.92,Pago
+CP000349,F003,Distribuidora Metal Forte Ltda.,NF 44751 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-01,2025-12-29,43212.0,Boleto,2026-01-06,978.32,44190.32,Pago com atraso
+CP000350,F007,Transmissão & Cia Ltda.,NF 24428 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-05,2026-01-02,562.94,Boleto,2026-01-02,0.0,562.94,Pago
+CP000351,F008,Tintas Real Industrial Ltda.,NF 50254 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-05,2026-01-02,5713.4,Boleto,2026-01-02,0.0,5713.4,Pago
+CP000352,F005,Eletromotores Minas Ltda.,NF 20030 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-05,2026-01-02,4536.96,Boleto,2026-01-02,0.0,4536.96,Pago
+CP000353,F005,Eletromotores Minas Ltda.,NF 20046 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-05,2026-01-02,80835.3,Boleto,2026-01-02,0.0,80835.3,Pago
+CP000354,F014,Automação Prisma Ltda.,NF 28061 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-06,2026-01-05,32590.48,Boleto,2026-01-05,0.0,32590.48,Pago
+CP000355,F001,Aços Centro-Oeste Ltda.,NF 6196 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-10,2026-01-07,105068.86,Boleto,2026-01-07,0.0,105068.86,Pago
+CP000356,F028,Funcionários – folha de pagamento,Folha 12/2025,Salários,Pessoal,Folha,2025-12-31,2026-01-07,243652.5,Transferência,2026-01-07,0.0,243652.5,Pago
+CP000357,F002,Siderúrgica Vale do Pará Ltda.,NF 75987 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-09,2026-01-08,19106.2,Boleto,2026-01-08,0.0,19106.2,Pago
+CP000358,F010,Parafusos Itaúna Ltda.,NF 25692 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-12,2026-01-09,66611.95,Boleto,2026-01-09,0.0,66611.95,Pago
+CP000359,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 12/2025,Energia elétrica,Produção,Despesa recorrente,2026-01-01,2026-01-12,27180.26,Boleto,2026-01-12,0.0,27180.26,Pago
+CP000360,F020,Manutenção Industrial MG Ltda.,NFS-e 1970,Manutenção de máquinas,Produção,Despesa recorrente,2025-12-15,2026-01-12,1344.31,PIX,2026-01-12,0.0,1344.31,Pago
+CP000361,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 12/2025,Saúde ocupacional,RH,Despesa recorrente,2026-01-01,2026-01-12,1617.65,Boleto,2026-01-12,0.0,1617.65,Pago
+CP000362,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 12/2025,ICMS,Tributos,Tributo,2025-12-31,2026-01-12,105639.15,Guia,2026-01-12,0.0,105639.15,Pago
+CP000363,F017,Link Fibra Telecom Ltda.,Fatura 01/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-01-01,2026-01-12,649.9,Boleto,2026-01-12,0.0,649.9,Pago
+CP000364,F018,Contabilidade Exata Ltda.,Honorários 01/2026,Contabilidade,Administrativo,Despesa recorrente,2026-01-01,2026-01-12,5150.0,Boleto,2026-01-12,0.0,5150.0,Pago
+CP000365,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 10/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-01-12,75758.76,Débito em conta,2026-01-12,0.0,75758.76,Pago
+CP000366,F003,Distribuidora Metal Forte Ltda.,NF 44866 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-16,2026-01-13,185136.0,Boleto,2026-01-13,0.0,185136.0,Pago
+CP000367,F016,Companhia de Saneamento Regional (fictícia),Conta de água 12/2025,Água e esgoto,Administrativo,Despesa recorrente,2026-01-01,2026-01-15,1027.89,Boleto,2026-01-15,0.0,1027.89,Pago
+CP000368,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 12/2025,Viagens de montagem,Montagem externa,Despesa recorrente,2026-01-01,2026-01-15,4255.94,Boleto,2026-01-15,0.0,4255.94,Pago
+CP000369,F023,Ambiental Recicla Ltda.,Coleta e destinação 12/2025,Destinação de resíduos,Produção,Despesa recorrente,2026-01-01,2026-01-15,2292.48,Boleto,2026-01-20,49.63,2342.11,Pago com atraso
+CP000370,F027,Sócios – distribuição de lucros,Lucros 4º tri 2025,Distribuição de lucros,Sócios,Tributo,2025-12-28,2026-01-15,220000.0,Transferência,2026-01-15,0.0,220000.0,Pago
+CP000371,F004,Motores Ômega Comércio Ltda.,NF 15837 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-19,2026-01-16,48584.33,Boleto,2026-01-16,0.0,48584.33,Pago
+CP000372,F007,Transmissão & Cia Ltda.,NF 24451 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-19,2026-01-16,796.61,Boleto,2026-01-16,0.0,796.61,Pago
+CP000373,F003,Distribuidora Metal Forte Ltda.,NF 44880 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-22,2026-01-19,27327.8,Boleto,2026-01-19,0.0,27327.8,Pago
+CP000374,F021,Posto Rodovia Oeste Ltda.,Fatura frota 12/2025,Combustível,Montagem externa,Despesa recorrente,2026-01-01,2026-01-20,8531.97,Boleto,2026-01-20,0.0,8531.97,Pago
+CP000375,F031,FGTS Digital – Caixa,FGTS 12/2025,FGTS,Pessoal,Tributo,2025-12-31,2026-01-20,21420.0,Guia,2026-01-20,0.0,21420.0,Pago
+CP000376,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 12/2025,INSS,Pessoal,Tributo,2025-12-31,2026-01-20,74434.5,Guia,2026-01-20,0.0,74434.5,Pago
+CP000377,F021,Posto Rodovia Oeste Ltda.,Fatura frota 12/2025,Combustível,Montagem externa,Despesa recorrente,2026-01-01,2026-01-20,8531.97,Boleto,2026-01-26,0.0,8531.97,Pago
+CP000378,F007,Transmissão & Cia Ltda.,NF 24456 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-01-23,1055.6,Boleto,2026-01-23,0.0,1055.6,Pago
+CP000379,F014,Automação Prisma Ltda.,NF 28083 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-01-26,789.53,Boleto,2026-01-26,0.0,789.53,Pago
+CP000380,F014,Automação Prisma Ltda.,NF 28104 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-01-26,24534.44,Boleto,2026-01-26,0.0,24534.44,Pago
+CP000381,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 12/2025,Fretes sobre vendas,Comercial,Despesa recorrente,2026-01-01,2026-01-26,31545.55,Boleto,2026-01-26,0.0,31545.55,Pago
+CP000382,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 12/2025,PIS/COFINS,Tributos,Tributo,2025-12-31,2026-01-26,89670.44,Guia,2026-01-26,0.0,89670.44,Pago
+CP000383,F002,Siderúrgica Vale do Pará Ltda.,NF 75950 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-10-30,2026-01-28,31239.42,Boleto,2026-01-28,0.0,31239.42,Pago
+CP000384,F007,Transmissão & Cia Ltda.,NF 24428 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-05,2026-01-30,562.93,Boleto,2026-01-30,0.0,562.93,Pago
+CP000385,F003,Distribuidora Metal Forte Ltda.,NF 44940 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-02,2026-01-30,147256.25,Boleto,2026-01-30,0.0,147256.25,Pago
+CP000386,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 4º tri 2025,IRPJ/CSLL,Tributos,Tributo,2025-12-31,2026-01-30,141999.29,Guia,2026-01-30,0.0,141999.29,Pago
+CP000387,F014,Automação Prisma Ltda.,NF 28061 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-11-06,2026-02-04,32590.49,Boleto,2026-02-04,0.0,32590.49,Pago
+CP000388,F001,Aços Centro-Oeste Ltda.,NF 6196 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-10,2026-02-04,105068.85,Boleto,2026-02-11,2344.09,107412.94,Pago com atraso
+CP000389,F013,Elétrica Contato Distribuidora Ltda.,NF 72648 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-09,2026-02-06,14065.03,Boleto,2026-02-06,0.0,14065.03,Pago
+CP000390,F028,Funcionários – folha de pagamento,Folha 01/2026,Salários,Pessoal,Folha,2026-01-31,2026-02-06,246200.5,Transferência,2026-02-06,0.0,246200.5,Pago
+CP000391,F002,Siderúrgica Vale do Pará Ltda.,NF 75987 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-09,2026-02-09,19106.2,Boleto,2026-02-09,0.0,19106.2,Pago
+CP000392,F002,Siderúrgica Vale do Pará Ltda.,NF 76012 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-09,2026-02-09,61538.33,Boleto,2026-02-13,1312.0,62850.33,Pago com atraso
+CP000393,F020,Manutenção Industrial MG Ltda.,NFS-e 6101,Manutenção de máquinas,Produção,Despesa recorrente,2026-01-12,2026-02-09,7110.68,Boleto,2026-02-09,0.0,7110.68,Pago
+CP000394,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 01/2026,Saúde ocupacional,RH,Despesa recorrente,2026-02-01,2026-02-10,1763.61,Boleto,2026-02-10,0.0,1763.61,Pago
+CP000395,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 01/2026,ICMS,Tributos,Tributo,2026-01-31,2026-02-10,7720.81,Guia,2026-02-10,0.0,7720.81,Pago
+CP000396,F017,Link Fibra Telecom Ltda.,Fatura 02/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-02-01,2026-02-10,649.9,Boleto,2026-02-10,0.0,649.9,Pago
+CP000397,F018,Contabilidade Exata Ltda.,Honorários 02/2026,Contabilidade,Administrativo,Despesa recorrente,2026-02-01,2026-02-10,5150.0,PIX,2026-02-10,0.0,5150.0,Pago
+CP000398,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 11/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-02-10,75758.76,Débito em conta,2026-02-10,0.0,75758.76,Pago
+CP000399,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 01/2026,Energia elétrica,Produção,Despesa recorrente,2026-02-01,2026-02-12,18859.31,Boleto,2026-02-12,0.0,18859.31,Pago
+CP000400,F004,Motores Ômega Comércio Ltda.,NF 15837 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-19,2026-02-13,48584.33,Boleto,2026-02-13,0.0,48584.33,Pago
+CP000401,F007,Transmissão & Cia Ltda.,NF 24451 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-19,2026-02-13,796.6,Boleto,2026-02-13,0.0,796.6,Pago
+CP000402,F006,Rolamentos Central Ltda.,NF 44763 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-16,2026-02-13,12119.12,Boleto,2026-02-13,0.0,12119.12,Pago
+CP000403,F001,Aços Centro-Oeste Ltda.,NF 6219 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-16,2026-02-13,34234.87,Boleto,2026-02-13,0.0,34234.87,Pago
+CP000404,F010,Parafusos Itaúna Ltda.,NF 25739 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-16,2026-02-13,130978.69,Boleto,2026-02-13,0.0,130978.69,Pago
+CP000405,F009,Colorpaint Distribuidora Ltda.,NF 53628 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-13,2026-02-13,7144.07,PIX,2026-02-13,0.0,7144.07,Pago
+CP000406,F016,Companhia de Saneamento Regional (fictícia),Conta de água 01/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-02-01,2026-02-16,1177.53,Boleto,2026-02-16,0.0,1177.53,Pago
+CP000407,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 01/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-02-01,2026-02-16,10593.25,Boleto,2026-02-16,0.0,10593.25,Pago
+CP000408,F007,Transmissão & Cia Ltda.,NF 24456 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-02-20,1055.59,Boleto,2026-02-20,0.0,1055.59,Pago
+CP000409,F021,Posto Rodovia Oeste Ltda.,Fatura frota 01/2026,Combustível,Montagem externa,Despesa recorrente,2026-02-01,2026-02-20,13188.54,PIX,2026-02-20,0.0,13188.54,Pago
+CP000410,F031,FGTS Digital – Caixa,FGTS 01/2026,FGTS,Pessoal,Tributo,2026-01-31,2026-02-20,21644.0,Guia,2026-02-20,0.0,21644.0,Pago
+CP000411,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 01/2026,INSS,Pessoal,Tributo,2026-01-31,2026-02-20,75212.9,Guia,2026-02-20,0.0,75212.9,Pago
+CP000412,F014,Automação Prisma Ltda.,NF 28083 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-02-24,789.53,Boleto,2026-02-24,0.0,789.53,Pago
+CP000413,F014,Automação Prisma Ltda.,NF 28104 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-02-24,24534.44,Boleto,2026-02-24,0.0,24534.44,Pago
+CP000414,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 01/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-02-01,2026-02-25,3143.01,Boleto,2026-02-25,0.0,3143.01,Pago
+CP000415,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 01/2026,PIS/COFINS,Tributos,Tributo,2026-01-31,2026-02-25,6553.71,Guia,2026-02-25,0.0,6553.71,Pago
+CP000416,F020,Manutenção Industrial MG Ltda.,NFS-e 5989,Manutenção de máquinas,Produção,Despesa recorrente,2026-01-29,2026-02-26,2822.58,PIX,2026-02-26,0.0,2822.58,Pago
+CP000417,F006,Rolamentos Central Ltda.,NF 44821 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-30,2026-02-27,40852.79,Boleto,2026-02-27,0.0,40852.79,Pago
+CP000418,F013,Elétrica Contato Distribuidora Ltda.,NF 72651 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-03,2026-03-03,35576.37,Boleto,2026-03-12,817.19,36393.56,Pago com atraso
+CP000419,F020,Manutenção Industrial MG Ltda.,NFS-e 8941,Manutenção de máquinas,Produção,Despesa recorrente,2026-02-04,2026-03-04,7874.66,Boleto,2026-03-04,0.0,7874.66,Pago
+CP000420,F013,Elétrica Contato Distribuidora Ltda.,NF 72648 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-09,2026-03-06,14065.03,Boleto,2026-03-06,0.0,14065.03,Pago
+CP000421,F028,Funcionários – folha de pagamento,Folha 02/2026,Salários,Pessoal,Folha,2026-02-28,2026-03-06,242151.0,Transferência,2026-03-06,0.0,242151.0,Pago
+CP000422,F002,Siderúrgica Vale do Pará Ltda.,NF 75987 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-09,2026-03-09,19106.2,Boleto,2026-03-09,0.0,19106.2,Pago
+CP000423,F002,Siderúrgica Vale do Pará Ltda.,NF 76012 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-09,2026-03-10,61538.33,Boleto,2026-03-10,0.0,61538.33,Pago
+CP000424,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 02/2026,Saúde ocupacional,RH,Despesa recorrente,2026-03-01,2026-03-10,967.61,PIX,2026-03-10,0.0,967.61,Pago
+CP000425,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 02/2026,ICMS,Tributos,Tributo,2026-02-28,2026-03-10,77615.51,Guia,2026-03-10,0.0,77615.51,Pago
+CP000426,F017,Link Fibra Telecom Ltda.,Fatura 03/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-03-01,2026-03-10,649.9,Boleto,2026-03-10,0.0,649.9,Pago
+CP000427,F018,Contabilidade Exata Ltda.,Honorários 03/2026,Contabilidade,Administrativo,Despesa recorrente,2026-03-01,2026-03-10,5150.0,Boleto,2026-03-10,0.0,5150.0,Pago
+CP000428,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 12/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-03-10,75758.76,Débito em conta,2026-03-10,0.0,75758.76,Pago
+CP000429,F005,Eletromotores Minas Ltda.,NF 20088 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-11,2026-03-11,102106.34,Boleto,2026-03-11,0.0,102106.34,Pago
+CP000430,F020,Manutenção Industrial MG Ltda.,NFS-e 1553,Manutenção de máquinas,Produção,Despesa recorrente,2026-02-11,2026-03-11,4811.26,Boleto,2026-03-11,0.0,4811.26,Pago
+CP000431,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 02/2026,Energia elétrica,Produção,Despesa recorrente,2026-03-01,2026-03-12,31586.84,Boleto,2026-03-12,0.0,31586.84,Pago
+CP000432,F020,Manutenção Industrial MG Ltda.,NFS-e 7478,Manutenção de máquinas,Produção,Despesa recorrente,2026-02-12,2026-03-12,1986.97,Boleto,2026-03-12,0.0,1986.97,Pago
+CP000433,F001,Aços Centro-Oeste Ltda.,NF 6219 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-16,2026-03-13,34234.86,Boleto,2026-03-13,0.0,34234.86,Pago
+CP000434,F002,Siderúrgica Vale do Pará Ltda.,NF 76047 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-13,2026-03-16,10384.2,Boleto,2026-03-16,0.0,10384.2,Pago
+CP000435,F016,Companhia de Saneamento Regional (fictícia),Conta de água 02/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-03-01,2026-03-16,1158.12,Boleto,2026-03-16,0.0,1158.12,Pago
+CP000436,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 02/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-03-01,2026-03-16,9362.62,Boleto,2026-03-16,0.0,9362.62,Pago
+CP000437,F023,Ambiental Recicla Ltda.,Coleta e destinação 02/2026,Destinação de resíduos,Produção,Despesa recorrente,2026-03-01,2026-03-16,3628.42,Boleto,2026-03-16,0.0,3628.42,Pago
+CP000438,F001,Aços Centro-Oeste Ltda.,NF 6262 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-17,2026-03-17,79032.3,Boleto,2026-03-17,0.0,79032.3,Pago
+CP000439,F003,Distribuidora Metal Forte Ltda.,NF 44946 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-18,2026-03-18,98159.06,Boleto,2026-03-18,0.0,98159.06,Pago
+CP000440,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 1/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-03-18,2540.0,Boleto,2026-03-18,0.0,2540.0,Pago
+CP000441,F002,Siderúrgica Vale do Pará Ltda.,NF 76064 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-18,2026-03-20,9267.2,Boleto,2026-03-20,0.0,9267.2,Pago
+CP000442,F012,Gases Industriais do Oeste Ltda.,NF 22796 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-20,2026-03-20,2255.03,Boleto,2026-03-20,0.0,2255.03,Pago
+CP000443,F021,Posto Rodovia Oeste Ltda.,Fatura frota 02/2026,Combustível,Montagem externa,Despesa recorrente,2026-03-01,2026-03-20,8191.14,Boleto,2026-03-20,0.0,8191.14,Pago
+CP000444,F031,FGTS Digital – Caixa,FGTS 02/2026,FGTS,Pessoal,Tributo,2026-02-28,2026-03-20,21288.0,Guia,2026-03-20,0.0,21288.0,Pago
+CP000445,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 02/2026,INSS,Pessoal,Tributo,2026-02-28,2026-03-20,73975.8,Guia,2026-03-20,0.0,73975.8,Pago
+CP000446,F013,Elétrica Contato Distribuidora Ltda.,NF 72663 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-23,2026-03-23,2143.74,Boleto,2026-03-23,0.0,2143.74,Pago
+CP000447,F012,Gases Industriais do Oeste Ltda.,NF 22822 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-23,2026-03-23,96025.42,Boleto,2026-03-23,0.0,96025.42,Pago
+CP000448,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 02/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-03-01,2026-03-25,20295.77,Boleto,2026-03-25,0.0,20295.77,Pago
+CP000449,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 02/2026,PIS/COFINS,Tributos,Tributo,2026-02-28,2026-03-25,65882.94,Guia,2026-03-25,0.0,65882.94,Pago
+CP000450,F014,Automação Prisma Ltda.,NF 28083 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-03-26,789.53,Boleto,2026-03-26,0.0,789.53,Pago
+CP000451,F014,Automação Prisma Ltda.,NF 28104 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2025-12-26,2026-03-26,24534.43,Boleto,2026-03-26,0.0,24534.43,Pago
+CP000452,F012,Gases Industriais do Oeste Ltda.,NF 22806 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-03-27,46771.35,Boleto,2026-03-27,0.0,46771.35,Pago
+CP000453,F002,Siderúrgica Vale do Pará Ltda.,NF 76107 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-03-30,1250.35,Boleto,2026-03-30,0.0,1250.35,Pago
+CP000454,F002,Siderúrgica Vale do Pará Ltda.,NF 76165 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-03-30,12047.5,Boleto,2026-03-30,0.0,12047.5,Pago
+CP000455,F002,Siderúrgica Vale do Pará Ltda.,NF 76201 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-03-30,88230.83,Boleto,2026-03-30,0.0,88230.83,Pago
+CP000456,F013,Elétrica Contato Distribuidora Ltda.,NF 72651 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-03,2026-03-31,35576.36,Boleto,2026-03-31,0.0,35576.36,Pago
+CP000457,F007,Transmissão & Cia Ltda.,NF 24478 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-06,2026-04-03,277.49,Boleto,2026-04-03,0.0,277.49,Pago
+CP000458,F028,Funcionários – folha de pagamento,Folha 03/2026,Salários,Pessoal,Folha,2026-03-31,2026-04-07,242151.0,Transferência,2026-04-07,0.0,242151.0,Pago
+CP000459,F002,Siderúrgica Vale do Pará Ltda.,NF 76012 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-01-09,2026-04-09,61538.34,Boleto,2026-04-09,0.0,61538.34,Pago
+CP000460,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 03/2026,Saúde ocupacional,RH,Despesa recorrente,2026-04-01,2026-04-10,1429.82,Boleto,2026-04-10,0.0,1429.82,Pago
+CP000461,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 03/2026,ICMS,Tributos,Tributo,2026-03-31,2026-04-10,24645.54,Guia,2026-04-10,0.0,24645.54,Pago
+CP000462,F017,Link Fibra Telecom Ltda.,Fatura 04/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-04-01,2026-04-10,649.9,Boleto,2026-04-10,0.0,649.9,Pago
+CP000463,F018,Contabilidade Exata Ltda.,Honorários 04/2026,Contabilidade,Administrativo,Despesa recorrente,2026-04-01,2026-04-10,5150.0,Boleto,2026-04-10,0.0,5150.0,Pago
+CP000464,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 13/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-04-10,75758.76,Débito em conta,2026-04-10,0.0,75758.76,Pago
+CP000465,F012,Gases Industriais do Oeste Ltda.,NF 22880 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-16,2026-04-13,80002.15,Boleto,2026-04-13,0.0,80002.15,Pago
+CP000466,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 03/2026,Energia elétrica,Produção,Despesa recorrente,2026-04-01,2026-04-13,20260.82,Boleto,2026-04-20,452.02,20712.84,Pago com atraso
+CP000467,F002,Siderúrgica Vale do Pará Ltda.,NF 76047 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-13,2026-04-14,10384.2,Boleto,2026-04-14,0.0,10384.2,Pago
+CP000468,F001,Aços Centro-Oeste Ltda.,NF 6262 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-17,2026-04-14,79032.3,Boleto,2026-04-14,0.0,79032.3,Pago
+CP000469,F016,Companhia de Saneamento Regional (fictícia),Conta de água 03/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-04-01,2026-04-15,1229.34,Boleto,2026-04-15,0.0,1229.34,Pago
+CP000470,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 03/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-04-01,2026-04-15,7449.46,PIX,2026-04-15,0.0,7449.46,Pago
+CP000471,F027,Sócios – distribuição de lucros,Lucros 1º tri 2026,Distribuição de lucros,Sócios,Tributo,2026-03-28,2026-04-15,260000.0,Transferência,2026-04-15,0.0,260000.0,Pago
+CP000472,F002,Siderúrgica Vale do Pará Ltda.,NF 76064 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-18,2026-04-20,9267.2,Boleto,2026-04-20,0.0,9267.2,Pago
+CP000473,F013,Elétrica Contato Distribuidora Ltda.,NF 72663 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-23,2026-04-20,2143.74,Boleto,2026-04-20,0.0,2143.74,Pago
+CP000474,F021,Posto Rodovia Oeste Ltda.,Fatura frota 03/2026,Combustível,Montagem externa,Despesa recorrente,2026-04-01,2026-04-20,10481.76,Boleto,2026-04-20,0.0,10481.76,Pago
+CP000475,F031,FGTS Digital – Caixa,FGTS 03/2026,FGTS,Pessoal,Tributo,2026-03-31,2026-04-20,21288.0,Guia,2026-04-20,0.0,21288.0,Pago
+CP000476,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 03/2026,INSS,Pessoal,Tributo,2026-03-31,2026-04-20,73975.8,Guia,2026-04-20,0.0,73975.8,Pago
+CP000477,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 2/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-04-20,2540.0,Boleto,2026-04-22,52.48,2592.48,Pago com atraso
+CP000478,F020,Manutenção Industrial MG Ltda.,NFS-e 1846,Manutenção de máquinas,Produção,Despesa recorrente,2026-03-25,2026-04-22,6005.93,PIX,2026-04-22,0.0,6005.93,Pago
+CP000479,F020,Manutenção Industrial MG Ltda.,NFS-e 3397,Manutenção de máquinas,Produção,Despesa recorrente,2026-03-27,2026-04-24,5190.09,Boleto,2026-04-24,0.0,5190.09,Pago
+CP000480,F002,Siderúrgica Vale do Pará Ltda.,NF 76237 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-27,2026-04-27,29055.33,Boleto,2026-04-27,0.0,29055.33,Pago
+CP000481,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 03/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-04-01,2026-04-27,7599.57,Boleto,2026-04-27,0.0,7599.57,Pago
+CP000482,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 03/2026,PIS/COFINS,Tributos,Tributo,2026-03-31,2026-04-27,20920.05,Guia,2026-04-27,0.0,20920.05,Pago
+CP000483,F002,Siderúrgica Vale do Pará Ltda.,NF 76107 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-04-28,1250.35,Boleto,2026-04-28,0.0,1250.35,Pago
+CP000484,F002,Siderúrgica Vale do Pará Ltda.,NF 76165 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-04-28,12047.5,Boleto,2026-04-28,0.0,12047.5,Pago
+CP000485,F002,Siderúrgica Vale do Pará Ltda.,NF 76201 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-04-28,88230.83,Boleto,2026-04-28,0.0,88230.83,Pago
+CP000486,F004,Motores Ômega Comércio Ltda.,NF 15873 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-31,2026-04-28,49792.36,Boleto,2026-04-28,0.0,49792.36,Pago
+CP000487,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 1º tri 2026,IRPJ/CSLL,Tributos,Tributo,2026-03-31,2026-04-30,66500.66,Guia,2026-04-30,0.0,66500.66,Pago
+CP000488,F007,Transmissão & Cia Ltda.,NF 24478 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-06,2026-05-01,277.48,Boleto,2026-05-01,0.0,277.48,Pago
+CP000489,F003,Distribuidora Metal Forte Ltda.,NF 44954 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-03,2026-05-01,25105.9,Boleto,2026-05-01,0.0,25105.9,Pago
+CP000490,F010,Parafusos Itaúna Ltda.,NF 25771 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-03,2026-05-01,100758.59,Boleto,2026-05-01,0.0,100758.59,Pago
+CP000491,F001,Aços Centro-Oeste Ltda.,NF 6317 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-03,2026-05-01,37888.62,Boleto,2026-05-01,0.0,37888.62,Pago
+CP000492,F028,Funcionários – folha de pagamento,Folha 04/2026,Salários,Pessoal,Folha,2026-04-30,2026-05-07,242151.0,Transferência,2026-05-07,0.0,242151.0,Pago
+CP000493,F020,Manutenção Industrial MG Ltda.,NFS-e 9952,Manutenção de máquinas,Produção,Despesa recorrente,2026-04-13,2026-05-11,4398.13,Boleto,2026-05-11,0.0,4398.13,Pago
+CP000494,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 04/2026,Saúde ocupacional,RH,Despesa recorrente,2026-05-01,2026-05-11,903.7,Boleto,2026-05-11,0.0,903.7,Pago
+CP000495,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 04/2026,ICMS,Tributos,Tributo,2026-04-30,2026-05-11,137468.38,Guia,2026-05-11,0.0,137468.38,Pago
+CP000496,F017,Link Fibra Telecom Ltda.,Fatura 05/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-05-01,2026-05-11,649.9,Boleto,2026-05-11,0.0,649.9,Pago
+CP000497,F018,Contabilidade Exata Ltda.,Honorários 05/2026,Contabilidade,Administrativo,Despesa recorrente,2026-05-01,2026-05-11,5150.0,Boleto,2026-05-11,0.0,5150.0,Pago
+CP000498,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 14/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-05-11,75758.76,Débito em conta,2026-05-11,0.0,75758.76,Pago
+CP000499,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 04/2026,Energia elétrica,Produção,Despesa recorrente,2026-05-01,2026-05-12,38422.16,Boleto,2026-05-12,0.0,38422.16,Pago
+CP000500,F001,Aços Centro-Oeste Ltda.,NF 6434 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-15,2026-05-13,48498.45,Boleto,2026-05-13,0.0,48498.45,Pago
+CP000501,F002,Siderúrgica Vale do Pará Ltda.,NF 76047 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-13,2026-05-14,10384.2,Boleto,2026-05-14,0.0,10384.2,Pago
+CP000502,F001,Aços Centro-Oeste Ltda.,NF 6374 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-16,2026-05-14,5950.0,Boleto,2026-05-14,0.0,5950.0,Pago
+CP000503,F005,Eletromotores Minas Ltda.,NF 20107 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-17,2026-05-15,4709.3,Boleto,2026-05-15,0.0,4709.3,Pago
+CP000504,F016,Companhia de Saneamento Regional (fictícia),Conta de água 04/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-05-01,2026-05-15,1224.59,Boleto,2026-05-15,0.0,1224.59,Pago
+CP000505,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 04/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-05-01,2026-05-15,10797.65,PIX,2026-05-18,226.64,11024.29,Pago com atraso
+CP000506,F023,Ambiental Recicla Ltda.,Coleta e destinação 04/2026,Destinação de resíduos,Produção,Despesa recorrente,2026-05-01,2026-05-15,2681.97,Boleto,2026-05-15,0.0,2681.97,Pago
+CP000507,F014,Automação Prisma Ltda.,NF 28140 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-17,2026-05-18,12342.58,Boleto,2026-05-18,0.0,12342.58,Pago
+CP000508,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 3/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-05-18,2540.0,Boleto,2026-05-28,59.18,2599.18,Pago com atraso
+CP000509,F002,Siderúrgica Vale do Pará Ltda.,NF 76064 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-18,2026-05-19,9267.2,Boleto,2026-05-19,0.0,9267.2,Pago
+CP000510,F021,Posto Rodovia Oeste Ltda.,Fatura frota 04/2026,Combustível,Montagem externa,Despesa recorrente,2026-05-01,2026-05-20,13373.58,Boleto,2026-05-20,0.0,13373.58,Pago
+CP000511,F031,FGTS Digital – Caixa,FGTS 04/2026,FGTS,Pessoal,Tributo,2026-04-30,2026-05-20,21288.0,Guia,2026-05-20,0.0,21288.0,Pago
+CP000512,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 04/2026,INSS,Pessoal,Tributo,2026-04-30,2026-05-20,73975.8,Guia,2026-05-20,0.0,73975.8,Pago
+CP000513,F001,Aços Centro-Oeste Ltda.,NF 6491 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-24,2026-05-22,55272.59,Boleto,2026-05-22,0.0,55272.59,Pago
+CP000514,F020,Manutenção Industrial MG Ltda.,NFS-e 5122,Manutenção de máquinas,Produção,Despesa recorrente,2026-04-27,2026-05-25,3667.99,PIX,2026-05-25,0.0,3667.99,Pago
+CP000515,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 04/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-05-01,2026-05-25,30325.03,Boleto,2026-05-25,0.0,30325.03,Pago
+CP000516,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 04/2026,PIS/COFINS,Tributos,Tributo,2026-04-30,2026-05-25,120111.17,Guia,2026-05-25,0.0,120111.17,Pago
+CP000517,F004,Motores Ômega Comércio Ltda.,NF 15873 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-31,2026-05-26,49792.35,Boleto,2026-05-26,0.0,49792.35,Pago
+CP000518,F002,Siderúrgica Vale do Pará Ltda.,NF 76237 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-27,2026-05-26,29055.33,Boleto,2026-05-26,0.0,29055.33,Pago
+CP000519,F003,Distribuidora Metal Forte Ltda.,NF 45005 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-29,2026-05-27,166639.0,Boleto,2026-05-27,0.0,166639.0,Pago
+CP000520,F002,Siderúrgica Vale do Pará Ltda.,NF 76107 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-05-28,1250.35,Boleto,2026-05-28,0.0,1250.35,Pago
+CP000521,F002,Siderúrgica Vale do Pará Ltda.,NF 76165 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-05-28,12047.5,Boleto,2026-05-28,0.0,12047.5,Pago
+CP000522,F002,Siderúrgica Vale do Pará Ltda.,NF 76201 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-02-27,2026-05-28,88230.84,Boleto,2026-05-28,0.0,88230.84,Pago
+CP000523,F001,Aços Centro-Oeste Ltda.,NF 6317 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-03,2026-05-29,37888.62,Boleto,2026-05-29,0.0,37888.62,Pago
+CP000524,F014,Automação Prisma Ltda.,NF 28146 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-29,2026-05-29,8765.83,Boleto,2026-05-29,0.0,8765.83,Pago
+CP000525,F005,Eletromotores Minas Ltda.,NF 20150 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-01,2026-05-29,69901.8,Boleto,2026-05-29,0.0,69901.8,Pago
+CP000526,F013,Elétrica Contato Distribuidora Ltda.,NF 72722 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-01,2026-05-29,21964.26,Boleto,2026-05-29,0.0,21964.26,Pago
+CP000527,F006,Rolamentos Central Ltda.,NF 44832 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-01,2026-05-29,970.02,Boleto,2026-05-29,0.0,970.02,Pago
+CP000528,F010,Parafusos Itaúna Ltda.,NF 25790 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-04,2026-06-01,117682.5,Boleto,2026-06-01,0.0,117682.5,Pago
+CP000529,F001,Aços Centro-Oeste Ltda.,NF 6527 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-05,2026-06-02,135804.75,Boleto,2026-06-02,0.0,135804.75,Pago
+CP000530,F003,Distribuidora Metal Forte Ltda.,NF 45023 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-06-05,81705.4,Boleto,2026-06-05,0.0,81705.4,Pago
+CP000531,F001,Aços Centro-Oeste Ltda.,NF 6531 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-06-05,46159.86,Boleto,2026-06-05,0.0,46159.86,Pago
+CP000532,F028,Funcionários – folha de pagamento,Folha 05/2026,Salários,Pessoal,Folha,2026-05-31,2026-06-05,242151.0,Transferência,2026-06-05,0.0,242151.0,Pago
+CP000533,F004,Motores Ômega Comércio Ltda.,NF 15908 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-11,2026-06-08,56657.63,Boleto,2026-06-08,0.0,56657.63,Pago
+CP000534,F002,Siderúrgica Vale do Pará Ltda.,NF 76255 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-06-08,22148.63,Boleto,2026-06-08,0.0,22148.63,Pago
+CP000535,F001,Aços Centro-Oeste Ltda.,NF 6434 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-15,2026-06-10,48498.44,Boleto,2026-06-10,0.0,48498.44,Pago
+CP000536,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 05/2026,Saúde ocupacional,RH,Despesa recorrente,2026-06-01,2026-06-10,506.47,Boleto,2026-06-10,0.0,506.47,Pago
+CP000537,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 05/2026,ICMS,Tributos,Tributo,2026-05-31,2026-06-10,30966.6,Guia,2026-06-10,0.0,30966.6,Pago
+CP000538,F017,Link Fibra Telecom Ltda.,Fatura 06/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-06-01,2026-06-10,649.9,Boleto,2026-06-10,0.0,649.9,Pago
+CP000539,F018,Contabilidade Exata Ltda.,Honorários 06/2026,Contabilidade,Administrativo,Despesa recorrente,2026-06-01,2026-06-10,5150.0,Boleto,2026-06-10,0.0,5150.0,Pago
+CP000540,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 15/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-06-10,75758.76,Débito em conta,2026-06-10,0.0,75758.76,Pago
+CP000541,F001,Aços Centro-Oeste Ltda.,NF 6374 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-16,2026-06-11,5950.0,Boleto,2026-06-11,0.0,5950.0,Pago
+CP000542,F005,Eletromotores Minas Ltda.,NF 20185 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-15,2026-06-12,85885.4,Boleto,2026-06-12,0.0,85885.4,Pago
+CP000543,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 05/2026,Energia elétrica,Produção,Despesa recorrente,2026-06-01,2026-06-12,21353.44,Boleto,2026-06-12,0.0,21353.44,Pago
+CP000544,F011,Solda Fácil Comércio Ltda.,NF 58296 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-18,2026-06-15,13397.82,Boleto,2026-06-15,0.0,13397.82,Pago
+CP000545,F016,Companhia de Saneamento Regional (fictícia),Conta de água 05/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-06-01,2026-06-15,1192.07,Boleto,2026-06-15,0.0,1192.07,Pago
+CP000546,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 05/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-06-01,2026-06-15,4146.09,PIX,2026-06-15,0.0,4146.09,Pago
+CP000547,F014,Automação Prisma Ltda.,NF 28140 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-17,2026-06-16,12342.58,Boleto,2026-06-16,0.0,12342.58,Pago
+CP000548,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 4/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-06-18,2540.0,Boleto,2026-06-18,0.0,2540.0,Pago
+CP000549,F001,Aços Centro-Oeste Ltda.,NF 6491 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-24,2026-06-19,55272.59,Boleto,2026-06-19,0.0,55272.59,Pago
+CP000550,F006,Rolamentos Central Ltda.,NF 44884 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-25,2026-06-22,31411.4,Boleto,2026-06-22,0.0,31411.4,Pago
+CP000551,F008,Tintas Real Industrial Ltda.,NF 50298 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-25,2026-06-22,2480.17,Boleto,2026-06-22,0.0,2480.17,Pago
+CP000552,F020,Manutenção Industrial MG Ltda.,NFS-e 1614,Manutenção de máquinas,Produção,Despesa recorrente,2026-05-25,2026-06-22,7250.19,Boleto,2026-06-22,0.0,7250.19,Pago
+CP000553,F021,Posto Rodovia Oeste Ltda.,Fatura frota 05/2026,Combustível,Montagem externa,Despesa recorrente,2026-06-01,2026-06-22,12509.35,Boleto,2026-06-22,0.0,12509.35,Pago
+CP000554,F031,FGTS Digital – Caixa,FGTS 05/2026,FGTS,Pessoal,Tributo,2026-05-31,2026-06-22,21288.0,Guia,2026-06-22,0.0,21288.0,Pago
+CP000555,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 05/2026,INSS,Pessoal,Tributo,2026-05-31,2026-06-22,73975.8,Guia,2026-06-22,0.0,73975.8,Pago
+CP000556,F002,Siderúrgica Vale do Pará Ltda.,NF 76237 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-03-27,2026-06-25,29055.34,Boleto,2026-06-25,0.0,29055.34,Pago
+CP000557,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 05/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-06-01,2026-06-25,8787.71,Boleto,2026-06-25,0.0,8787.71,Pago
+CP000558,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 05/2026,PIS/COFINS,Tributos,Tributo,2026-05-31,2026-06-25,26285.6,Guia,2026-06-25,0.0,26285.6,Pago
+CP000559,F013,Elétrica Contato Distribuidora Ltda.,NF 72722 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-01,2026-06-26,21964.25,Boleto,2026-06-26,0.0,21964.25,Pago
+CP000560,F014,Automação Prisma Ltda.,NF 28146 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-29,2026-06-29,8765.83,Boleto,2026-06-29,0.0,8765.83,Pago
+CP000561,F001,Aços Centro-Oeste Ltda.,NF 6527 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-05,2026-06-30,135804.75,Boleto,2026-06-30,0.0,135804.75,Pago
+CP000562,F001,Aços Centro-Oeste Ltda.,NF 6549 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-02,2026-06-30,7754.5,Boleto,2026-06-30,0.0,7754.5,Pago
+CP000563,F001,Aços Centro-Oeste Ltda.,NF 6531 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-07-03,46159.85,Boleto,2026-07-03,0.0,46159.85,Pago
+CP000564,F004,Motores Ômega Comércio Ltda.,NF 15938 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-05,2026-07-03,28175.47,Boleto,2026-07-03,0.0,28175.47,Pago
+CP000565,F003,Distribuidora Metal Forte Ltda.,NF 45041 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-05,2026-07-03,20750.0,Boleto,2026-07-03,0.0,20750.0,Pago
+CP000566,F004,Motores Ômega Comércio Ltda.,NF 15908 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-11,2026-07-06,56657.62,Boleto,2026-07-06,0.0,56657.62,Pago
+CP000567,F002,Siderúrgica Vale do Pará Ltda.,NF 76255 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-07-07,22148.63,Boleto,2026-07-14,494.14,22642.77,Pago com atraso
+CP000568,F028,Funcionários – folha de pagamento,Folha 06/2026,Salários,Pessoal,Folha,2026-06-30,2026-07-07,238738.5,Transferência,2026-07-07,0.0,238738.5,Pago
+CP000569,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 06/2026,Saúde ocupacional,RH,Despesa recorrente,2026-07-01,2026-07-10,2212.2,Boleto,2026-07-10,0.0,2212.2,Pago
+CP000570,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 06/2026,ICMS,Tributos,Tributo,2026-06-30,2026-07-10,62290.96,Guia,2026-07-10,0.0,62290.96,Pago
+CP000571,F017,Link Fibra Telecom Ltda.,Fatura 07/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-07-01,2026-07-10,649.9,Boleto,2026-07-10,0.0,649.9,Pago
+CP000572,F018,Contabilidade Exata Ltda.,Honorários 07/2026,Contabilidade,Administrativo,Despesa recorrente,2026-07-01,2026-07-10,5150.0,Boleto,2026-07-10,0.0,5150.0,Pago
+CP000573,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 16/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-07-10,75758.76,Débito em conta,2026-07-10,0.0,75758.76,Pago
+CP000574,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 06/2026,Energia elétrica,Produção,Despesa recorrente,2026-07-01,2026-07-13,21745.17,Boleto,2026-07-13,0.0,21745.17,Pago
+CP000575,F016,Companhia de Saneamento Regional (fictícia),Conta de água 06/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-07-01,2026-07-15,879.28,PIX,2026-07-15,0.0,879.28,Pago
+CP000576,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 06/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-07-01,2026-07-15,4780.57,Boleto,2026-07-15,0.0,4780.57,Pago
+CP000577,F023,Ambiental Recicla Ltda.,Coleta e destinação 06/2026,Destinação de resíduos,Produção,Despesa recorrente,2026-07-01,2026-07-15,3222.72,Boleto,2026-07-15,0.0,3222.72,Pago
+CP000578,F027,Sócios – distribuição de lucros,Lucros 2º tri 2026,Distribuição de lucros,Sócios,Tributo,2026-06-28,2026-07-15,260000.0,Transferência,2026-07-15,0.0,260000.0,Pago
+CP000579,F014,Automação Prisma Ltda.,NF 28140 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-17,2026-07-16,12342.59,Boleto,2026-07-16,0.0,12342.59,Pago
+CP000580,F001,Aços Centro-Oeste Ltda.,NF 6599 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-19,2026-07-17,10008.92,Boleto,2026-07-20,210.09,10219.01,Pago com atraso
+CP000581,F011,Solda Fácil Comércio Ltda.,NF 58318 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-22,2026-07-20,745.67,Boleto,2026-07-20,0.0,745.67,Pago
+CP000582,F021,Posto Rodovia Oeste Ltda.,Fatura frota 06/2026,Combustível,Montagem externa,Despesa recorrente,2026-07-01,2026-07-20,10349.91,Boleto,2026-07-20,0.0,10349.91,Pago
+CP000583,F031,FGTS Digital – Caixa,FGTS 06/2026,FGTS,Pessoal,Tributo,2026-06-30,2026-07-20,20988.0,Guia,2026-07-20,0.0,20988.0,Pago
+CP000584,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 06/2026,INSS,Pessoal,Tributo,2026-06-30,2026-07-20,72933.3,Guia,2026-07-20,0.0,72933.3,Pago
+CP000585,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 5/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-07-20,2540.0,Boleto,2026-07-20,0.0,2540.0,Pago
+CP000586,F002,Siderúrgica Vale do Pará Ltda.,NF 76273 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-22,2026-07-22,13930.03,Boleto,2026-07-22,0.0,13930.03,Pago
+CP000587,F001,Aços Centro-Oeste Ltda.,NF 6608 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-26,2026-07-24,43997.43,Boleto,2026-07-24,0.0,43997.43,Pago
+CP000588,F020,Manutenção Industrial MG Ltda.,NFS-e 6846,Manutenção de máquinas,Produção,Despesa recorrente,2026-06-29,2026-07-27,3555.77,PIX,2026-07-27,0.0,3555.77,Pago
+CP000589,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 06/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-07-01,2026-07-27,16682.56,Boleto,2026-07-27,0.0,16682.56,Pago
+CP000590,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 06/2026,PIS/COFINS,Tributos,Tributo,2026-06-30,2026-07-27,52874.88,Guia,2026-07-27,0.0,52874.88,Pago
+CP000591,F014,Automação Prisma Ltda.,NF 28146 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-04-29,2026-07-28,8765.84,Boleto,2026-07-28,0.0,8765.84,Pago
+CP000592,F001,Aços Centro-Oeste Ltda.,NF 6549 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-02,2026-07-28,7754.5,Boleto,2026-07-28,0.0,7754.5,Pago
+CP000593,F004,Motores Ômega Comércio Ltda.,NF 15944 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-30,2026-07-28,40783.6,Boleto,2026-07-28,0.0,40783.6,Pago
+CP000594,F001,Aços Centro-Oeste Ltda.,NF 6657 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-02,2026-07-30,27448.5,Boleto,2026-07-30,0.0,27448.5,Pago
+CP000595,F004,Motores Ômega Comércio Ltda.,NF 15938 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-05,2026-07-31,28175.47,Boleto,2026-07-31,0.0,28175.47,Pago
+CP000596,F010,Parafusos Itaúna Ltda.,NF 25819 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-03,2026-07-31,87777.3,Boleto,2026-07-31,0.0,87777.3,Pago
+CP000597,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 2º tri 2026,IRPJ/CSLL,Tributos,Tributo,2026-06-30,2026-07-31,146140.68,Guia,2026-07-31,0.0,146140.68,Pago
+CP000598,F002,Siderúrgica Vale do Pará Ltda.,NF 76317 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-03,2026-08-03,18361.17,Boleto,2026-08-03,0.0,18361.17,Pago
+CP000599,F020,Manutenção Industrial MG Ltda.,NFS-e 8627,Manutenção de máquinas,Produção,Despesa recorrente,2026-07-06,2026-08-03,6921.75,Boleto,2026-08-03,0.0,6921.75,Pago
+CP000600,F012,Gases Industriais do Oeste Ltda.,NF 22888 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-07,2026-08-04,28.62,Boleto,2026-08-04,0.0,28.62,Pago
+CP000601,F002,Siderúrgica Vale do Pará Ltda.,NF 76339 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-06,2026-08-05,35752.67,Boleto,2026-08-05,0.0,35752.67,Pago
+CP000602,F002,Siderúrgica Vale do Pará Ltda.,NF 76255 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-05-08,2026-08-06,22148.64,Boleto,2026-08-06,0.0,22148.64,Pago
+CP000603,F002,Siderúrgica Vale do Pará Ltda.,NF 76350 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-07,2026-08-06,21779.59,Boleto,2026-08-06,0.0,21779.59,Pago
+CP000604,F028,Funcionários – folha de pagamento,Folha 07/2026,Salários,Pessoal,Folha,2026-07-31,2026-08-07,234916.5,Transferência,2026-08-07,0.0,234916.5,Pago
+CP000605,F014,Automação Prisma Ltda.,NF 28177 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-10,2026-08-10,8594.31,Boleto,2026-08-10,0.0,8594.31,Pago
+CP000606,F001,Aços Centro-Oeste Ltda.,NF 6664 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-13,2026-08-10,71559.34,Boleto,2026-08-10,0.0,71559.34,Pago
+CP000607,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 07/2026,Saúde ocupacional,RH,Despesa recorrente,2026-08-01,2026-08-10,546.64,Boleto,2026-08-10,0.0,546.64,Pago
+CP000608,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 07/2026,ICMS,Tributos,Tributo,2026-07-31,2026-08-10,33122.48,Guia,2026-08-10,0.0,33122.48,Pago
+CP000609,F017,Link Fibra Telecom Ltda.,Fatura 08/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-08-01,2026-08-10,649.9,Boleto,2026-08-10,0.0,649.9,Pago
+CP000610,F018,Contabilidade Exata Ltda.,Honorários 08/2026,Contabilidade,Administrativo,Despesa recorrente,2026-08-01,2026-08-10,5150.0,Boleto,2026-08-17,114.9,5264.9,Pago com atraso
+CP000611,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 17/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-08-10,75758.76,Débito em conta,2026-08-10,0.0,75758.76,Pago
+CP000612,F003,Distribuidora Metal Forte Ltda.,NF 45068 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-15,2026-08-12,104842.5,Boleto,2026-08-12,0.0,104842.5,Pago
+CP000613,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 07/2026,Energia elétrica,Produção,Despesa recorrente,2026-08-01,2026-08-12,22492.98,Boleto,2026-08-12,0.0,22492.98,Pago
+CP000614,F001,Aços Centro-Oeste Ltda.,NF 6599 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-19,2026-08-14,10008.91,Boleto,2026-08-14,0.0,10008.91,Pago
+CP000615,F005,Eletromotores Minas Ltda.,NF 20189 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-17,2026-08-14,30106.89,Boleto,2026-08-14,0.0,30106.89,Pago
+CP000616,F020,Manutenção Industrial MG Ltda.,NFS-e 5969,Manutenção de máquinas,Produção,Despesa recorrente,2026-07-17,2026-08-14,2065.63,Boleto,2026-08-14,0.0,2065.63,Pago
+CP000617,F020,Manutenção Industrial MG Ltda.,NFS-e 5969,Manutenção de máquinas,Produção,Despesa recorrente,2026-07-17,2026-08-14,2065.63,Boleto,2026-08-17,0.0,2065.63,Pago
+CP000618,F016,Companhia de Saneamento Regional (fictícia),Conta de água 07/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-08-01,2026-08-17,1181.21,Boleto,2026-08-17,0.0,1181.21,Pago
+CP000619,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 07/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-08-01,2026-08-17,9498.33,PIX,2026-08-17,0.0,9498.33,Pago
+CP000620,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 6/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-08-18,2540.0,Boleto,2026-08-18,0.0,2540.0,Pago
+CP000621,F014,Automação Prisma Ltda.,NF 28194 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-20,2026-08-19,21410.47,Boleto,2026-08-19,0.0,21410.47,Pago
+CP000622,F020,Manutenção Industrial MG Ltda.,NFS-e 8137,Manutenção de máquinas,Produção,Despesa recorrente,2026-07-22,2026-08-19,7739.85,PIX,2026-08-19,0.0,7739.85,Pago
+CP000623,F021,Posto Rodovia Oeste Ltda.,Fatura frota 07/2026,Combustível,Montagem externa,Despesa recorrente,2026-08-01,2026-08-20,12944.24,Boleto,2026-08-20,0.0,12944.24,Pago
+CP000624,F031,FGTS Digital – Caixa,FGTS 07/2026,FGTS,Pessoal,Tributo,2026-07-31,2026-08-20,20652.0,Guia,2026-08-20,0.0,20652.0,Pago
+CP000625,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 07/2026,INSS,Pessoal,Tributo,2026-07-31,2026-08-20,71765.7,Guia,2026-08-20,0.0,71765.7,Pago
+CP000626,F002,Siderúrgica Vale do Pará Ltda.,NF 76273 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-22,2026-08-21,13930.03,Boleto,2026-08-21,0.0,13930.03,Pago
+CP000627,F001,Aços Centro-Oeste Ltda.,NF 6608 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-26,2026-08-21,43997.43,Boleto,2026-08-21,0.0,43997.43,Pago
+CP000628,F004,Motores Ômega Comércio Ltda.,NF 15944 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-30,2026-08-25,40783.59,Boleto,2026-08-25,0.0,40783.59,Pago
+CP000629,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 07/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-08-01,2026-08-25,11665.6,Boleto,2026-08-26,237.16,11902.76,Pago com atraso
+CP000630,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 07/2026,PIS/COFINS,Tributos,Tributo,2026-07-31,2026-08-25,28115.6,Guia,2026-08-25,0.0,28115.6,Pago
+CP000631,F001,Aços Centro-Oeste Ltda.,NF 6657 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-02,2026-08-27,27448.5,Boleto,2026-08-27,0.0,27448.5,Pago
+CP000632,F002,Siderúrgica Vale do Pará Ltda.,NF 76317 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-03,2026-09-01,18361.17,Boleto,2026-09-01,0.0,18361.17,Pago
+CP000633,F005,Eletromotores Minas Ltda.,NF 20194 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-04,2026-09-01,97865.13,Boleto,2026-09-01,0.0,97865.13,Pago
+CP000634,F002,Siderúrgica Vale do Pará Ltda.,NF 76339 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-06,2026-09-04,35752.67,Boleto,2026-09-04,0.0,35752.67,Pago
+CP000635,F013,Elétrica Contato Distribuidora Ltda.,NF 72756 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-07,2026-09-04,42850.46,Boleto,2026-09-04,0.0,42850.46,Pago
+CP000636,F002,Siderúrgica Vale do Pará Ltda.,NF 76350 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-07,2026-09-07,21779.59,Boleto,2026-09-07,0.0,21779.59,Pago
+CP000637,F001,Aços Centro-Oeste Ltda.,NF 6664 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-13,2026-09-07,71559.34,Boleto,2026-09-07,0.0,71559.34,Pago
+CP000638,F002,Siderúrgica Vale do Pará Ltda.,NF 76388 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-06,2026-09-07,9392.5,Boleto,2026-09-07,0.0,9392.5,Pago
+CP000639,F028,Funcionários – folha de pagamento,Folha 08/2026,Salários,Pessoal,Folha,2026-08-31,2026-09-07,234916.5,Transferência,2026-09-07,0.0,234916.5,Pago
+CP000640,F014,Automação Prisma Ltda.,NF 28177 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-10,2026-09-08,8594.31,Boleto,2026-09-08,0.0,8594.31,Pago
+CP000641,F002,Siderúrgica Vale do Pará Ltda.,NF 76431 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-11,2026-09-10,18463.33,Boleto,2026-09-10,0.0,18463.33,Pago
+CP000642,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 08/2026,Saúde ocupacional,RH,Despesa recorrente,2026-09-01,2026-09-10,2232.71,Boleto,2026-09-10,0.0,2232.71,Pago
+CP000643,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 08/2026,ICMS,Tributos,Tributo,2026-08-31,2026-09-10,62114.96,Guia,2026-09-10,0.0,62114.96,Pago
+CP000644,F017,Link Fibra Telecom Ltda.,Fatura 09/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-09-01,2026-09-10,649.9,Boleto,2026-09-10,0.0,649.9,Pago
+CP000645,F018,Contabilidade Exata Ltda.,Honorários 09/2026,Contabilidade,Administrativo,Despesa recorrente,2026-09-01,2026-09-10,5150.0,Boleto,2026-09-10,0.0,5150.0,Pago
+CP000646,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 18/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-09-10,75758.76,Débito em conta,2026-09-10,0.0,75758.76,Pago
+CP000647,F001,Aços Centro-Oeste Ltda.,NF 6682 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-14,2026-09-11,12580.83,Boleto,2026-09-11,0.0,12580.83,Pago
+CP000648,F002,Siderúrgica Vale do Pará Ltda.,NF 76470 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-14,2026-09-14,16296.02,Boleto,2026-09-14,0.0,16296.02,Pago
+CP000649,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 08/2026,Energia elétrica,Produção,Despesa recorrente,2026-09-01,2026-09-14,25201.62,PIX,2026-09-14,0.0,25201.62,Pago
+CP000650,F016,Companhia de Saneamento Regional (fictícia),Conta de água 08/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-09-01,2026-09-15,726.55,Boleto,2026-09-15,0.0,726.55,Pago
+CP000651,F020,Manutenção Industrial MG Ltda.,NFS-e 5904,Manutenção de máquinas,Produção,Despesa recorrente,2026-08-18,2026-09-15,8518.42,Boleto,2026-09-15,0.0,8518.42,Pago
+CP000652,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 08/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-09-01,2026-09-15,5909.92,Boleto,2026-09-21,129.9,6039.82,Pago com atraso
+CP000653,F023,Ambiental Recicla Ltda.,Coleta e destinação 08/2026,Destinação de resíduos,Produção,Despesa recorrente,2026-09-01,2026-09-15,2751.98,Boleto,2026-09-15,0.0,2751.98,Pago
+CP000654,F014,Automação Prisma Ltda.,NF 28194 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-20,2026-09-18,21410.47,Boleto,2026-09-18,0.0,21410.47,Pago
+CP000655,F013,Elétrica Contato Distribuidora Ltda.,NF 72789 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-21,2026-09-18,16658.14,Boleto,2026-09-18,0.0,16658.14,Pago
+CP000656,F001,Aços Centro-Oeste Ltda.,NF 6697 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-21,2026-09-18,79686.57,Boleto,2026-09-18,0.0,79686.57,Pago
+CP000657,F020,Manutenção Industrial MG Ltda.,NFS-e 7651,Manutenção de máquinas,Produção,Despesa recorrente,2026-08-21,2026-09-18,6916.44,Boleto,2026-09-18,0.0,6916.44,Pago
+CP000658,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 7/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-09-18,2540.0,Boleto,2026-09-18,0.0,2540.0,Pago
+CP000659,F002,Siderúrgica Vale do Pará Ltda.,NF 76273 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-06-22,2026-09-21,13930.02,Boleto,2026-09-21,0.0,13930.02,Pago
+CP000660,F021,Posto Rodovia Oeste Ltda.,Fatura frota 08/2026,Combustível,Montagem externa,Despesa recorrente,2026-09-01,2026-09-21,9704.17,Boleto,2026-09-21,0.0,9704.17,Pago
+CP000661,F031,FGTS Digital – Caixa,FGTS 08/2026,FGTS,Pessoal,Tributo,2026-08-31,2026-09-21,20652.0,Guia,2026-09-21,0.0,20652.0,Pago
+CP000662,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 08/2026,INSS,Pessoal,Tributo,2026-08-31,2026-09-21,71765.7,Guia,2026-09-21,0.0,71765.7,Pago
+CP000663,F014,Automação Prisma Ltda.,NF 28216 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-25,2026-09-24,21305.58,Boleto,2026-09-24,0.0,21305.58,Pago
+CP000664,F020,Manutenção Industrial MG Ltda.,NFS-e 9339,Manutenção de máquinas,Produção,Despesa recorrente,2026-08-27,2026-09-24,8667.49,Boleto,2026-09-24,0.0,8667.49,Pago
+CP000665,F010,Parafusos Itaúna Ltda.,NF 25835 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-28,2026-09-25,125755.2,Boleto,2026-09-25,0.0,125755.2,Pago
+CP000666,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 08/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-09-01,2026-09-25,14412.66,Boleto,2026-09-25,0.0,14412.66,Pago
+CP000667,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 08/2026,PIS/COFINS,Tributos,Tributo,2026-08-31,2026-09-25,52725.49,Guia,2026-09-25,0.0,52725.49,Pago
+CP000668,F002,Siderúrgica Vale do Pará Ltda.,NF 76317 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-03,2026-10-01,18361.16,Boleto,2026-10-01,0.0,18361.16,Pago
+CP000669,F013,Elétrica Contato Distribuidora Ltda.,NF 72756 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-07,2026-10-02,42850.45,Boleto,2026-10-02,0.0,42850.45,Pago
+CP000670,F008,Tintas Real Industrial Ltda.,NF 50305 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-10-02,6243.97,Boleto,2026-10-02,0.0,6243.97,Pago
+CP000671,F001,Aços Centro-Oeste Ltda.,NF 6755 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-10-02,72135.91,Boleto,2026-10-02,0.0,72135.91,Pago
+CP000672,F002,Siderúrgica Vale do Pará Ltda.,NF 76339 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-06,2026-10-05,35752.66,Boleto,2026-10-05,0.0,35752.66,Pago
+CP000673,F002,Siderúrgica Vale do Pará Ltda.,NF 76350 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-07,2026-10-05,21779.58,Boleto,2026-10-05,0.0,21779.58,Pago
+CP000674,F002,Siderúrgica Vale do Pará Ltda.,NF 76388 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-06,2026-10-05,9392.5,Boleto,2026-10-05,0.0,9392.5,Pago
+CP000675,F002,Siderúrgica Vale do Pará Ltda.,NF 76508 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-10-05,5332.33,Boleto,2026-10-05,0.0,5332.33,Pago
+CP000676,F020,Manutenção Industrial MG Ltda.,NFS-e 8309,Manutenção de máquinas,Produção,Despesa recorrente,2026-09-07,2026-10-05,8383.67,Boleto,2026-10-05,0.0,8383.67,Pago
+CP000677,F028,Funcionários – folha de pagamento,Folha 09/2026,Salários,Pessoal,Folha,2026-09-30,2026-10-07,234916.5,Transferência,2026-10-07,0.0,234916.5,Pago
+CP000678,F014,Automação Prisma Ltda.,NF 28177 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-10,2026-10-08,8594.32,Boleto,2026-10-08,0.0,8594.32,Pago
+CP000679,F020,Manutenção Industrial MG Ltda.,NFS-e 8352,Manutenção de máquinas,Produção,Despesa recorrente,2026-09-10,2026-10-08,7293.15,Boleto,2026-10-08,0.0,7293.15,Pago
+CP000680,F001,Aços Centro-Oeste Ltda.,NF 6682 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-14,2026-10-09,12580.82,Boleto,2026-10-09,0.0,12580.82,Pago
+CP000681,F012,Gases Industriais do Oeste Ltda.,NF 22933 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-11,2026-10-09,99350.85,Boleto,2026-10-09,0.0,99350.85,Pago
+CP000682,F020,Manutenção Industrial MG Ltda.,NFS-e 9148,Manutenção de máquinas,Produção,Despesa recorrente,2026-09-11,2026-10-09,4485.09,Boleto,2026-10-09,0.0,4485.09,Pago
+CP000683,F002,Siderúrgica Vale do Pará Ltda.,NF 76431 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-11,2026-10-12,18463.33,Boleto,2026-10-12,0.0,18463.33,Pago
+CP000684,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 09/2026,Energia elétrica,Produção,Despesa recorrente,2026-10-01,2026-10-12,30736.0,Boleto,2026-10-12,0.0,30736.0,Pago
+CP000685,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 09/2026,Saúde ocupacional,RH,Despesa recorrente,2026-10-01,2026-10-12,1070.35,Boleto,2026-10-12,0.0,1070.35,Pago
+CP000686,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 09/2026,ICMS,Tributos,Tributo,2026-09-30,2026-10-12,72023.52,Guia,2026-10-12,0.0,72023.52,Pago
+CP000687,F017,Link Fibra Telecom Ltda.,Fatura 10/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-10-01,2026-10-12,649.9,Boleto,2026-10-12,0.0,649.9,Pago
+CP000688,F018,Contabilidade Exata Ltda.,Honorários 10/2026,Contabilidade,Administrativo,Despesa recorrente,2026-10-01,2026-10-12,5150.0,Boleto,2026-10-12,0.0,5150.0,Pago
+CP000689,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 19/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-10-12,75758.76,Débito em conta,2026-10-12,0.0,75758.76,Pago
+CP000690,F002,Siderúrgica Vale do Pará Ltda.,NF 76470 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-14,2026-10-13,16296.02,Boleto,2026-10-13,0.0,16296.02,Pago
+CP000691,F001,Aços Centro-Oeste Ltda.,NF 6780 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-15,2026-10-13,24021.13,Boleto,2026-10-13,0.0,24021.13,Pago
+CP000692,F016,Companhia de Saneamento Regional (fictícia),Conta de água 09/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-10-01,2026-10-15,1066.22,Boleto,2026-10-15,0.0,1066.22,Pago
+CP000693,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 09/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-10-01,2026-10-15,8823.68,Boleto,2026-10-15,0.0,8823.68,Pago
+CP000694,F027,Sócios – distribuição de lucros,Lucros 3º tri 2026,Distribuição de lucros,Sócios,Tributo,2026-09-28,2026-10-15,260000.0,Transferência,2026-10-15,0.0,260000.0,Pago
+CP000695,F013,Elétrica Contato Distribuidora Ltda.,NF 72789 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-21,2026-10-16,16658.13,Boleto,2026-10-16,0.0,16658.13,Pago
+CP000696,F001,Aços Centro-Oeste Ltda.,NF 6697 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-21,2026-10-16,79686.56,Boleto,2026-10-16,0.0,79686.56,Pago
+CP000697,F014,Automação Prisma Ltda.,NF 28194 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-07-20,2026-10-19,21410.46,Boleto,2026-10-19,0.0,21410.46,Pago
+CP000698,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 8/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-10-19,2540.0,Boleto,2026-10-19,0.0,2540.0,Pago
+CP000699,F021,Posto Rodovia Oeste Ltda.,Fatura frota 09/2026,Combustível,Montagem externa,Despesa recorrente,2026-10-01,2026-10-20,12288.9,PIX,2026-10-20,0.0,12288.9,Pago
+CP000700,F031,FGTS Digital – Caixa,FGTS 09/2026,FGTS,Pessoal,Tributo,2026-09-30,2026-10-20,20652.0,Guia,2026-10-20,0.0,20652.0,Pago
+CP000701,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 09/2026,INSS,Pessoal,Tributo,2026-09-30,2026-10-20,71765.7,Guia,2026-10-20,0.0,71765.7,Pago
+CP000702,F003,Distribuidora Metal Forte Ltda.,NF 45122 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-25,2026-10-23,4278.6,Boleto,2026-10-23,0.0,4278.6,Pago
+CP000703,F014,Automação Prisma Ltda.,NF 28216 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-25,2026-10-26,21305.58,Boleto,2026-10-26,0.0,21305.58,Pago
+CP000704,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 09/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-10-01,2026-10-26,16148.44,Boleto,2026-11-05,376.26,16524.7,Pago com atraso
+CP000705,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 09/2026,PIS/COFINS,Tributos,Tributo,2026-09-30,2026-10-26,61136.24,Guia,2026-10-26,0.0,61136.24,Pago
+CP000706,F004,Motores Ômega Comércio Ltda.,NF 15982 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-29,2026-10-27,89196.64,Boleto,2026-10-27,0.0,89196.64,Pago
+CP000707,F002,Siderúrgica Vale do Pará Ltda.,NF 76520 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-29,2026-10-29,42562.17,Boleto,2026-10-29,0.0,42562.17,Pago
+CP000708,F001,Aços Centro-Oeste Ltda.,NF 6755 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-10-30,72135.91,Boleto,2026-10-30,0.0,72135.91,Pago
+CP000709,F029,Receita Federal do Brasil (DARF/DCTFWeb),IRPJ/CSLL 3º tri 2026,IRPJ/CSLL,Tributos,Tributo,2026-09-30,2026-10-30,101134.53,Guia,2026-10-30,0.0,101134.53,Pago
+CP000710,F020,Manutenção Industrial MG Ltda.,NFS-e 4627,Manutenção de máquinas,Produção,Despesa recorrente,2026-10-05,2026-11-02,1481.5,Boleto,2026-11-02,0.0,1481.5,Pago
+CP000711,F002,Siderúrgica Vale do Pará Ltda.,NF 76508 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-11-03,5332.33,Boleto,2026-11-03,0.0,5332.33,Pago
+CP000712,F002,Siderúrgica Vale do Pará Ltda.,NF 76388 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-06,2026-11-04,9392.5,Boleto,2026-11-04,0.0,9392.5,Pago
+CP000713,F028,Funcionários – folha de pagamento,Folha 10/2026,Salários,Pessoal,Folha,2026-10-31,2026-11-06,227227.0,Transferência,2026-11-06,0.0,227227.0,Pago
+CP000714,F002,Siderúrgica Vale do Pará Ltda.,NF 76431 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-11,2026-11-09,18463.34,Boleto,2026-11-09,0.0,18463.34,Pago
+CP000715,F001,Aços Centro-Oeste Ltda.,NF 6780 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-15,2026-11-10,24021.12,Boleto,2026-11-10,0.0,24021.12,Pago
+CP000716,F003,Distribuidora Metal Forte Ltda.,NF 45147 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-13,2026-11-10,265265.15,Boleto,2026-11-10,0.0,265265.15,Pago
+CP000717,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 10/2026,Saúde ocupacional,RH,Despesa recorrente,2026-11-01,2026-11-10,1639.63,PIX,2026-11-10,0.0,1639.63,Pago
+CP000718,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 10/2026,ICMS,Tributos,Tributo,2026-10-31,2026-11-10,44022.91,Guia,2026-11-10,0.0,44022.91,Pago
+CP000719,F017,Link Fibra Telecom Ltda.,Fatura 11/2026,Telefonia e internet,Administrativo,Despesa recorrente,2026-11-01,2026-11-10,649.9,Boleto,2026-11-10,0.0,649.9,Pago
+CP000720,F018,Contabilidade Exata Ltda.,Honorários 11/2026,Contabilidade,Administrativo,Despesa recorrente,2026-11-01,2026-11-10,5150.0,Boleto,2026-11-10,0.0,5150.0,Pago
+CP000721,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 20/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-11-10,75758.76,Débito em conta,2026-11-10,0.0,75758.76,Pago
+CP000722,F002,Siderúrgica Vale do Pará Ltda.,NF 76470 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-14,2026-11-12,16296.02,Boleto,2026-11-12,0.0,16296.02,Pago
+CP000723,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 10/2026,Energia elétrica,Produção,Despesa recorrente,2026-11-01,2026-11-12,28730.9,Boleto,2026-11-12,0.0,28730.9,Pago
+CP000724,F020,Manutenção Industrial MG Ltda.,NFS-e 1925,Manutenção de máquinas,Produção,Despesa recorrente,2026-10-15,2026-11-12,3716.04,PIX,2026-11-12,0.0,3716.04,Pago
+CP000725,F002,Siderúrgica Vale do Pará Ltda.,NF 76579 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-16,2026-11-16,42282.44,Boleto,2026-11-16,0.0,42282.44,Pago
+CP000726,F005,Eletromotores Minas Ltda.,NF 20239 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-19,2026-11-16,29420.46,Boleto,2026-11-16,0.0,29420.46,Pago
+CP000727,F016,Companhia de Saneamento Regional (fictícia),Conta de água 10/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-11-01,2026-11-16,822.01,Boleto,2026-11-16,0.0,822.01,Pago
+CP000728,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 10/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-11-01,2026-11-16,6104.33,Boleto,2026-11-16,0.0,6104.33,Pago
+CP000729,F023,Ambiental Recicla Ltda.,Coleta e destinação 10/2026,Destinação de resíduos,Produção,Despesa recorrente,2026-11-01,2026-11-16,2049.48,Boleto,2026-11-16,0.0,2049.48,Pago
+CP000730,F019,Seguradora Horizonte S.A.,Apólice patrimonial 2026 parc. 9/10,Seguros,Administrativo,Despesa recorrente,2026-03-01,2026-11-18,2540.0,Boleto,2026-11-18,0.0,2540.0,Pago
+CP000731,F021,Posto Rodovia Oeste Ltda.,Fatura frota 10/2026,Combustível,Montagem externa,Despesa recorrente,2026-11-01,2026-11-20,13309.44,Boleto,2026-11-20,0.0,13309.44,Pago
+CP000732,F031,FGTS Digital – Caixa,FGTS 10/2026,FGTS,Pessoal,Tributo,2026-10-31,2026-11-20,19976.0,Guia,2026-11-20,0.0,19976.0,Pago
+CP000733,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 10/2026,INSS,Pessoal,Tributo,2026-10-31,2026-11-20,69416.6,Guia,2026-11-20,0.0,69416.6,Pago
+CP000734,F014,Automação Prisma Ltda.,NF 28216 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-08-25,2026-11-23,21305.57,Boleto,2026-11-23,0.0,21305.57,Pago
+CP000735,F003,Distribuidora Metal Forte Ltda.,NF 45158 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-26,2026-11-23,239284.35,Boleto,2026-11-23,0.0,239284.35,Pago
+CP000736,F004,Motores Ômega Comércio Ltda.,NF 15982 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-29,2026-11-24,89196.64,Boleto,2026-11-24,0.0,89196.64,Pago
+CP000737,F003,Distribuidora Metal Forte Ltda.,NF 45175 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-28,2026-11-25,109305.9,Boleto,2026-11-25,0.0,109305.9,Pago
+CP000738,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 10/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-11-01,2026-11-25,25319.5,Boleto,,0.0,,Vencido
+CP000739,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 10/2026,PIS/COFINS,Tributos,Tributo,2026-10-31,2026-11-25,45816.38,Guia,2026-11-25,0.0,45816.38,Pago
+CP000740,F002,Siderúrgica Vale do Pará Ltda.,NF 76594 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-27,2026-11-26,24585.77,Boleto,2026-11-26,0.0,24585.77,Pago
+CP000741,F001,Aços Centro-Oeste Ltda.,NF 6792 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-30,2026-11-27,37798.46,Boleto,2026-11-27,0.0,37798.46,Pago
+CP000742,F005,Eletromotores Minas Ltda.,NF 20268 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-30,2026-11-27,7628.04,Boleto,2026-11-27,0.0,7628.04,Pago
+CP000743,F028,Funcionários – folha de pagamento,13º salário 2026 – 1ª parcela,Salários,Pessoal,Folha,2026-11-01,2026-11-27,122900.0,Transferência,2026-11-27,0.0,122900.0,Pago
+CP000744,F002,Siderúrgica Vale do Pará Ltda.,NF 76520 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-29,2026-11-30,42562.17,Boleto,2026-11-30,0.0,42562.17,Pago
+CP000745,F020,Manutenção Industrial MG Ltda.,NFS-e 8088,Manutenção de máquinas,Produção,Despesa recorrente,2026-11-02,2026-11-30,8577.15,Boleto,2026-11-30,0.0,8577.15,Pago
+CP000746,F002,Siderúrgica Vale do Pará Ltda.,NF 76508 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-04,2026-12-03,5332.34,Boleto,,0.0,,A pagar
+CP000747,F001,Aços Centro-Oeste Ltda.,NF 6833 parc. 1/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-06,2026-12-04,45337.5,Boleto,,0.0,,A pagar
+CP000748,F020,Manutenção Industrial MG Ltda.,NFS-e 2344,Manutenção de máquinas,Produção,Despesa recorrente,2026-11-09,2026-12-07,1934.58,Boleto,,0.0,,A pagar
+CP000749,F028,Funcionários – folha de pagamento,Folha 11/2026,Salários,Pessoal,Folha,2026-11-30,2026-12-07,223678.0,Transferência,,0.0,,A pagar
+CP000750,F024,Clínica Ocupacional Saúde Total Ltda.,Exames ocupacionais 11/2026,Saúde ocupacional,RH,Despesa recorrente,2026-12-01,2026-12-10,2448.77,Boleto,,0.0,,A pagar
+CP000751,F030,Secretaria de Estado de Fazenda de MG (DAE),ICMS 11/2026,ICMS,Tributos,Tributo,2026-11-30,2026-12-10,15909.54,Guia,,0.0,,A pagar
+CP000752,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 21/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2026-12-10,75758.76,Débito em conta,,0.0,,A pagar
+CP000753,F006,Rolamentos Central Ltda.,NF 44907 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-13,2026-12-11,3753.41,Boleto,,0.0,,A pagar
+CP000754,F011,Solda Fácil Comércio Ltda.,NF 58329 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-16,2026-12-14,71548.64,Boleto,,0.0,,A pagar
+CP000755,F015,Companhia Energética Regional S.A. (fictícia),Fatura energia 11/2026,Energia elétrica,Produção,Despesa recorrente,2026-12-01,2026-12-14,25418.2,Boleto,,0.0,,A pagar
+CP000756,F002,Siderúrgica Vale do Pará Ltda.,NF 76579 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-16,2026-12-15,42282.44,Boleto,,0.0,,A pagar
+CP000757,F016,Companhia de Saneamento Regional (fictícia),Conta de água 11/2026,Água e esgoto,Administrativo,Despesa recorrente,2026-12-01,2026-12-15,956.9,Boleto,,0.0,,A pagar
+CP000758,F025,Hotelaria e Refeições Estrada Ltda.,Hospedagem equipe 11/2026,Viagens de montagem,Montagem externa,Despesa recorrente,2026-12-01,2026-12-15,5150.8,PIX,,0.0,,A pagar
+CP000759,F006,Rolamentos Central Ltda.,NF 44920 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-20,2026-12-18,21.15,Boleto,,0.0,,A pagar
+CP000760,F002,Siderúrgica Vale do Pará Ltda.,NF 76642 parc. 1/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-20,2026-12-21,20013.17,Boleto,,0.0,,A pagar
+CP000761,F021,Posto Rodovia Oeste Ltda.,Fatura frota 11/2026,Combustível,Montagem externa,Despesa recorrente,2026-12-01,2026-12-21,7896.27,Boleto,,0.0,,A pagar
+CP000762,F031,FGTS Digital – Caixa,FGTS 11/2026,FGTS,Pessoal,Tributo,2026-11-30,2026-12-21,19664.0,Guia,,0.0,,A pagar
+CP000763,F029,Receita Federal do Brasil (DARF/DCTFWeb),DCTFWeb (INSS) 11/2026,INSS,Pessoal,Tributo,2026-11-30,2026-12-21,68332.4,Guia,,0.0,,A pagar
+CP000764,F005,Eletromotores Minas Ltda.,NF 20305 parc. 1/1,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-24,2026-12-22,63518.55,Boleto,,0.0,,A pagar
+CP000765,F001,Aços Centro-Oeste Ltda.,NF 6792 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-30,2026-12-25,37798.45,Boleto,,0.0,,A pagar
+CP000766,F022,Transportadora Rota Mineira Ltda.,Fatura CT-e 11/2026,Fretes sobre vendas,Comercial,Despesa recorrente,2026-12-01,2026-12-25,12192.18,PIX,,0.0,,A pagar
+CP000767,F029,Receita Federal do Brasil (DARF/DCTFWeb),PIS/COFINS 11/2026,PIS/COFINS,Tributos,Tributo,2026-11-30,2026-12-25,19744.04,Guia,,0.0,,A pagar
+CP000768,F002,Siderúrgica Vale do Pará Ltda.,NF 76520 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-09-29,2026-12-28,42562.16,Boleto,,0.0,,A pagar
+CP000769,F002,Siderúrgica Vale do Pará Ltda.,NF 76594 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-27,2026-12-28,24585.77,Boleto,,0.0,,A pagar
+CP000770,F001,Aços Centro-Oeste Ltda.,NF 6833 parc. 2/2,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-06,2027-01-01,45337.5,Boleto,,0.0,,A pagar
+CP000771,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 22/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2027-01-11,75758.76,Débito em conta,,0.0,,A pagar
+CP000772,F002,Siderúrgica Vale do Pará Ltda.,NF 76579 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-16,2027-01-14,42282.44,Boleto,,0.0,,A pagar
+CP000773,F002,Siderúrgica Vale do Pará Ltda.,NF 76642 parc. 2/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-20,2027-01-19,20013.17,Boleto,,0.0,,A pagar
+CP000774,F002,Siderúrgica Vale do Pará Ltda.,NF 76594 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-10-27,2027-01-25,24585.77,Boleto,,0.0,,A pagar
+CP000775,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 23/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2027-02-10,75758.76,Débito em conta,,0.0,,A pagar
+CP000776,F002,Siderúrgica Vale do Pará Ltda.,NF 76642 parc. 3/3,Matéria-prima e insumos,Produção,NF-e de entrada,2026-11-20,2027-02-18,20013.16,Boleto,,0.0,,A pagar
+CP000777,F026,Banco Fictício S.A. – capital de giro,Capital de giro parc. 24/24,Empréstimos e financiamentos,Financeiro,Tributo,2025-03-10,2027-03-10,75758.76,Débito em conta,,0.0,,A pagar

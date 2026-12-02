@@ -1,0 +1,32 @@
+﻿fornecedor_id,razao_social,cnpj,cidade,uf,categoria,tipo,prazo_entrega_dias,condicao_pagamento
+F001,Aços Centro-Oeste Ltda.,19.955.939/0001-38,Divinópolis,MG,Aço,Materiais,7,28/56 dias
+F002,Siderúrgica Vale do Pará Ltda.,29.817.036/0001-44,Pará de Minas,MG,Aço,Materiais,10,30/60/90 dias
+F003,Distribuidora Metal Forte Ltda.,13.873.037/0001-76,Guarulhos,SP,Aço,Materiais,14,28 dias
+F004,Motores Ômega Comércio Ltda.,52.680.578/0001-30,Joinville,SC,Motores,Materiais,15,28/56 dias
+F005,Eletromotores Minas Ltda.,60.518.376/0001-14,Contagem,MG,Motores,Materiais,8,28 dias
+F006,Rolamentos Central Ltda.,12.539.825/0001-68,Belo Horizonte,MG,Transmissão,Materiais,5,28 dias
+F007,Transmissão & Cia Ltda.,75.370.730/0001-83,Campinas,SP,Transmissão,Materiais,12,28/56 dias
+F008,Tintas Real Industrial Ltda.,80.908.627/0001-84,Betim,MG,Tintas,Materiais,6,28 dias
+F009,Colorpaint Distribuidora Ltda.,73.264.452/0001-54,Itaúna,MG,Tintas,Materiais,4,À vista
+F010,Parafusos Itaúna Ltda.,74.368.043/0001-60,Itaúna,MG,Fixação,Materiais,4,28 dias
+F011,Solda Fácil Comércio Ltda.,10.417.261/0001-65,Divinópolis,MG,Consumíveis,Materiais,5,28 dias
+F012,Gases Industriais do Oeste Ltda.,42.251.521/0001-61,Divinópolis,MG,Consumíveis,Materiais,3,28 dias
+F013,Elétrica Contato Distribuidora Ltda.,65.767.526/0001-47,Belo Horizonte,MG,Elétrica,Materiais,6,28/56 dias
+F014,Automação Prisma Ltda.,05.818.858/0001-81,São Paulo,SP,Elétrica,Materiais,15,30/60/90 dias
+F015,Companhia Energética Regional S.A. (fictícia),93.832.990/0001-05,Belo Horizonte,MG,Energia elétrica,Serviços,,Boleto mensal
+F016,Companhia de Saneamento Regional (fictícia),77.091.317/0001-05,Pará de Minas,MG,Água e esgoto,Serviços,,Boleto mensal
+F017,Link Fibra Telecom Ltda.,57.060.169/0001-54,Pará de Minas,MG,Telefonia e internet,Serviços,,Boleto mensal
+F018,Contabilidade Exata Ltda.,67.644.797/0001-30,Pará de Minas,MG,Contabilidade,Serviços,,Boleto mensal
+F019,Seguradora Horizonte S.A.,83.768.917/0001-68,São Paulo,SP,Seguros,Serviços,,Boleto mensal
+F020,Manutenção Industrial MG Ltda.,76.034.236/0001-00,Divinópolis,MG,Manutenção de máquinas,Serviços,,Boleto mensal
+F021,Posto Rodovia Oeste Ltda.,59.660.268/0001-00,Pará de Minas,MG,Combustível,Serviços,,Boleto mensal
+F022,Transportadora Rota Mineira Ltda.,37.547.415/0001-90,Contagem,MG,Fretes sobre vendas,Serviços,,Boleto mensal
+F023,Ambiental Recicla Ltda.,47.733.374/0001-80,Betim,MG,Destinação de resíduos,Serviços,,Boleto mensal
+F024,Clínica Ocupacional Saúde Total Ltda.,36.630.446/0001-47,Pará de Minas,MG,Saúde ocupacional,Serviços,,Boleto mensal
+F025,Hotelaria e Refeições Estrada Ltda.,18.118.331/0001-96,Rio Verde,GO,Viagens de montagem,Serviços,,Boleto mensal
+F026,Banco Fictício S.A. – capital de giro,78.205.404/0001-09,São Paulo,SP,Empréstimos e financiamentos,Serviços,,Boleto mensal
+F027,Sócios – distribuição de lucros,91.532.168/0001-01,Pará de Minas,MG,Distribuição de lucros,Serviços,,Boleto mensal
+F028,Funcionários – folha de pagamento,,,,Salários e encargos,Folha e tributos,,Guia
+F029,Receita Federal do Brasil (DARF/DCTFWeb),,,,Tributos federais,Folha e tributos,,Guia
+F030,Secretaria de Estado de Fazenda de MG (DAE),,,,Tributos estaduais,Folha e tributos,,Guia
+F031,FGTS Digital – Caixa,,,,FGTS,Folha e tributos,,Guia

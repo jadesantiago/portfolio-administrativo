@@ -1,0 +1,373 @@
+{
+  "clientes": {
+    "descricao": "Cadastro de clientes no Brasil, Paraguai e Bolívia.",
+    "linhas": 85,
+    "colunas": [
+      "cliente_id",
+      "razao_social",
+      "tipo_documento",
+      "documento",
+      "segmento",
+      "porte",
+      "cidade",
+      "uf",
+      "pais",
+      "vendedor_id",
+      "limite_credito",
+      "data_cadastro",
+      "email_financeiro"
+    ]
+  },
+  "fornecedores": {
+    "descricao": "Fornecedores de materiais, prestadores de serviço, folha e órgãos de arrecadação.",
+    "linhas": 31,
+    "colunas": [
+      "fornecedor_id",
+      "razao_social",
+      "cnpj",
+      "cidade",
+      "uf",
+      "categoria",
+      "tipo",
+      "prazo_entrega_dias",
+      "condicao_pagamento"
+    ]
+  },
+  "vendedores": {
+    "descricao": "Equipe comercial, região e percentual de comissão.",
+    "linhas": 4,
+    "colunas": [
+      "vendedor_id",
+      "matricula",
+      "nome",
+      "regiao",
+      "comissao_pct"
+    ]
+  },
+  "funcionarios": {
+    "descricao": "Quadro de pessoal com salários, ASO e treinamentos de NR-10, NR-12 e NR-35.",
+    "linhas": 60,
+    "colunas": [
+      "matricula",
+      "nome",
+      "cpf",
+      "email",
+      "setor",
+      "cargo",
+      "data_admissao",
+      "data_desligamento",
+      "situacao",
+      "salario_base",
+      "nrs_exigidas",
+      "ultimo_aso",
+      "vencimento_aso",
+      "nr10_treinamento",
+      "nr10_validade",
+      "nr12_treinamento",
+      "nr12_validade",
+      "nr35_treinamento",
+      "nr35_validade"
+    ]
+  },
+  "produtos": {
+    "descricao": "Catálogo: fábricas completas, equipamentos e peças de reposição, com custo padrão.",
+    "linhas": 33,
+    "colunas": [
+      "codigo",
+      "descricao",
+      "tipo",
+      "ncm",
+      "unidade",
+      "preco_tabela",
+      "custo_padrao",
+      "margem_bruta_pct",
+      "peso_kg",
+      "potencia_motor_cv",
+      "prazo_fabricacao_dias"
+    ]
+  },
+  "materiais_estoque": {
+    "descricao": "Materiais comprados, custo médio atual, estoque mínimo e saldo em 30/11/2026.",
+    "linhas": 32,
+    "colunas": [
+      "material_codigo",
+      "descricao",
+      "unidade",
+      "categoria",
+      "custo_medio",
+      "estoque_minimo",
+      "estoque_atual",
+      "consumo_medio_mensal"
+    ]
+  },
+  "lista_materiais": {
+    "descricao": "Estrutura de produto: materiais de cada equipamento e peça, equipamentos de cada fábrica.",
+    "linhas": 284,
+    "colunas": [
+      "produto_codigo",
+      "componente_codigo",
+      "componente_descricao",
+      "componente_tipo",
+      "quantidade",
+      "unidade"
+    ]
+  },
+  "pedidos_venda": {
+    "descricao": "Pedidos de venda com condição de pagamento, prazos e status.",
+    "linhas": 359,
+    "colunas": [
+      "numero_pedido",
+      "data_pedido",
+      "cliente_id",
+      "vendedor_id",
+      "tipo_pedido",
+      "condicao_pagamento",
+      "valor_bruto",
+      "desconto_pct",
+      "valor_desconto",
+      "valor_total",
+      "data_entrega_prevista",
+      "data_faturamento",
+      "numero_nf",
+      "status"
+    ]
+  },
+  "itens_pedido_venda": {
+    "descricao": "Itens de cada pedido de venda.",
+    "linhas": 796,
+    "colunas": [
+      "numero_pedido",
+      "item",
+      "produto_codigo",
+      "descricao",
+      "quantidade",
+      "preco_unitario",
+      "desconto_pct",
+      "valor_total"
+    ]
+  },
+  "nf_saida": {
+    "descricao": "Notas fiscais de venda emitidas.",
+    "linhas": 330,
+    "colunas": [
+      "numero_nf",
+      "serie",
+      "data_emissao",
+      "pedido_venda",
+      "cliente_id",
+      "cfop",
+      "valor_produtos",
+      "aliquota_icms_efetiva_pct",
+      "valor_icms",
+      "valor_ipi",
+      "valor_total_nf"
+    ]
+  },
+  "contas_receber": {
+    "descricao": "Títulos a receber, com recebimentos, atrasos e inadimplência.",
+    "linhas": 538,
+    "colunas": [
+      "titulo_id",
+      "numero_pedido",
+      "numero_nf",
+      "cliente_id",
+      "pagador",
+      "parcela",
+      "data_emissao",
+      "data_vencimento",
+      "valor",
+      "forma_recebimento",
+      "nosso_numero",
+      "data_pagamento",
+      "valor_juros_multa",
+      "valor_recebido",
+      "status"
+    ]
+  },
+  "cotacoes": {
+    "descricao": "Cotações feitas com 2 ou 3 fornecedores antes de alguns pedidos de compra.",
+    "linhas": 244,
+    "colunas": [
+      "cotacao_id",
+      "numero_pedido_compra",
+      "data_cotacao",
+      "fornecedor_id",
+      "valor_total_cotado",
+      "prazo_entrega_dias",
+      "condicao_pagamento",
+      "escolhida",
+      "motivo_escolha"
+    ]
+  },
+  "pedidos_compra": {
+    "descricao": "Pedidos de compra de materiais.",
+    "linhas": 210,
+    "colunas": [
+      "numero_pedido",
+      "data_pedido",
+      "fornecedor_id",
+      "comprador_matricula",
+      "condicao_pagamento",
+      "data_entrega_prevista",
+      "valor_total",
+      "status",
+      "chave_nfe"
+    ]
+  },
+  "itens_pedido_compra": {
+    "descricao": "Itens de cada pedido de compra.",
+    "linhas": 512,
+    "colunas": [
+      "numero_pedido",
+      "item",
+      "material_codigo",
+      "descricao",
+      "unidade",
+      "quantidade",
+      "preco_unitario",
+      "valor_total"
+    ]
+  },
+  "nf_entrada": {
+    "descricao": "Cabeçalho das NF-e recebidas dos fornecedores (há um XML para cada uma).",
+    "linhas": 207,
+    "colunas": [
+      "chave_acesso",
+      "numero_nf",
+      "serie",
+      "fornecedor_id",
+      "cnpj_emitente",
+      "data_emissao",
+      "data_entrada",
+      "numero_pedido_compra",
+      "cfop",
+      "valor_produtos",
+      "valor_ipi",
+      "valor_frete",
+      "valor_icms",
+      "valor_total_nf",
+      "arquivo_xml"
+    ]
+  },
+  "nf_entrada_itens": {
+    "descricao": "Itens das NF-e recebidas, com o código e a descrição do fornecedor.",
+    "linhas": 507,
+    "colunas": [
+      "chave_acesso",
+      "item",
+      "codigo_produto_fornecedor",
+      "descricao",
+      "ncm",
+      "cfop",
+      "unidade",
+      "quantidade",
+      "valor_unitario",
+      "valor_total"
+    ]
+  },
+  "de_para_fornecedor_material": {
+    "descricao": "Tradução do código do produto do fornecedor para o código interno do material.",
+    "linhas": 73,
+    "colunas": [
+      "fornecedor_id",
+      "codigo_produto_fornecedor",
+      "material_codigo"
+    ]
+  },
+  "contas_pagar": {
+    "descricao": "Títulos a pagar: NF-e de entrada, despesas recorrentes, folha e tributos.",
+    "linhas": 777,
+    "colunas": [
+      "titulo_id",
+      "fornecedor_id",
+      "fornecedor",
+      "documento",
+      "categoria",
+      "centro_custo",
+      "origem",
+      "data_emissao",
+      "data_vencimento",
+      "valor",
+      "forma_pagamento",
+      "data_pagamento",
+      "valor_juros_multa",
+      "valor_pago",
+      "status"
+    ]
+  },
+  "extrato_bancario": {
+    "descricao": "Extrato da conta corrente, com saldo dia a dia.",
+    "linhas": 1267,
+    "colunas": [
+      "data",
+      "historico",
+      "documento",
+      "valor",
+      "saldo"
+    ]
+  },
+  "leads_crm": {
+    "descricao": "Oportunidades comerciais do funil de vendas.",
+    "linhas": 320,
+    "colunas": [
+      "lead_id",
+      "data_entrada",
+      "empresa",
+      "contato",
+      "cidade",
+      "uf",
+      "origem",
+      "interesse",
+      "capacidade_desejada_t_h",
+      "valor_estimado",
+      "etapa",
+      "vendedor_id",
+      "data_ultimo_contato",
+      "motivo_perda",
+      "cliente_id"
+    ]
+  },
+  "licencas_certidoes": {
+    "descricao": "Licenças, alvarás e certidões da empresa com validade.",
+    "linhas": 12,
+    "colunas": [
+      "licenca_id",
+      "documento",
+      "numero",
+      "orgao",
+      "data_emissao",
+      "data_validade",
+      "situacao_em_02_12_2026"
+    ]
+  },
+  "condicionantes": {
+    "descricao": "Condicionantes ambientais das licenças e seus prazos.",
+    "linhas": 9,
+    "colunas": [
+      "condicionante_id",
+      "licenca_id",
+      "descricao",
+      "periodicidade",
+      "ultimo_cumprimento",
+      "proximo_prazo",
+      "responsavel_cargo",
+      "situacao_em_02_12_2026"
+    ]
+  },
+  "residuos_mtr": {
+    "descricao": "Manifestos de transporte de resíduos (MTR) emitidos.",
+    "linhas": 113,
+    "colunas": [
+      "numero_mtr",
+      "data_emissao",
+      "residuo",
+      "classe",
+      "quantidade",
+      "unidade",
+      "transportador",
+      "destinador",
+      "destinacao",
+      "cdf_recebido"
+    ]
+  }
+}

@@ -1,0 +1,455 @@
+<title>MRP Metalúrgica Modelo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: números do plano; o equipamento em 3D ao lado da estrutura do produto; depois o plano de compras por semana, o estoque projetado do material escolhido e a fabricação da carteira. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0; --grid: #e9eeea;
+  --brand: #1f5130; --accent: #2a8550; --pick: #e0f0e5;
+  --s1: #257de0;
+  --atraso: #b3261e; --atraso-bg: #f8dfdb; --semana: #a86a00; --semana-bg: #fbefcc; --prog: #2b7a4b; --prog-bg: #e0f0e5;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1320px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 18px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: flex; justify-content: space-between; align-items: end; gap: 16px 24px; flex-wrap: wrap; border-bottom: 3px solid var(--brand); padding-bottom: 16px; }
+.topo .esq { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.logo { height: 42px; width: auto; display: block; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -.01em; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpi { padding: 14px 16px; background: var(--soft); border-radius: 10px; min-width: 0; display: grid; gap: 2px; align-content: start; }
+.kpi .rotulo { font-size: 12px; color: var(--muted); }
+.kpi .valor { font-family: var(--mono); font-size: clamp(19px, 2vw, 26px); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--c, var(--ink)); }
+.kpi .sub { font-size: 12px; color: var(--muted); }
+.kpi.destaque { background: var(--brand); } .kpi.destaque * { color: #fff !important; } .kpi.destaque .rotulo, .kpi.destaque .sub { opacity: .8; }
+
+.grade { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; }
+.quadro { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.quadro.largo { grid-column: 1 / -1; }
+.quadro h2 { font-size: 15px; font-weight: 600; }
+.desc { margin: 0; color: var(--muted); font-size: 13px; }
+.barra-ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.barra-ctl select { padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font-size: 14px; max-width: 100%; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: var(--bg); padding: 6px 12px; font-size: 13px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--brand); color: #fff; }
+
+.palco { position: relative; height: 520px; border-radius: 8px; overflow: hidden; background: linear-gradient(#f7faf8, #e9efeb); }
+.palco canvas { display: block; width: 100% !important; height: 100% !important; cursor: grab; }
+.palco .ajuda { position: absolute; left: 12px; bottom: 10px; font-size: 12px; color: var(--muted); background: rgba(255,255,255,.8); padding: 3px 8px; border-radius: 4px; }
+.palco .ficha { position: absolute; right: 12px; top: 12px; background: rgba(255,255,255,.92); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 12px; max-width: 260px; display: grid; gap: 2px; }
+.palco .ficha b { font-size: 14px; }
+.palco .erro { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); padding: 20px; text-align: center; }
+.legenda { display: flex; gap: 6px 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+.bom { list-style: none; margin: 0; padding: 0; display: grid; max-height: 520px; overflow: auto; }
+.bom li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 8px 6px; border-bottom: 1px solid var(--line); font-size: 13px; cursor: default; border-radius: 4px; }
+.bom li:hover, .bom li.ativo { background: var(--soft); }
+.bom .q { font-family: var(--mono); text-align: right; white-space: nowrap; }
+.bom .sub { grid-column: 1 / 3; color: var(--muted); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.selo { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; background: var(--cbg); color: var(--c); }
+.s-atraso { --c: var(--atraso); --cbg: var(--atraso-bg); } .s-semana { --c: var(--semana); --cbg: var(--semana-bg); } .s-prog { --c: var(--prog); --cbg: var(--prog-bg); }
+.s-ok { --c: var(--muted); --cbg: var(--soft); }
+.info { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 12px; color: var(--muted); }
+.info b { display: block; color: var(--ink); font-size: 14px; font-family: var(--mono); font-weight: 500; }
+
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: var(--sans); fill: var(--muted); font-size: 11px; }
+svg .num { font-family: var(--mono); }
+svg .grid { stroke: var(--grid); }
+svg .eixo { stroke: var(--muted); }
+svg .hit { fill: transparent; }
+.rolagem { overflow-x: auto; }
+
+.tabela { overflow: auto; max-height: 420px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); white-space: nowrap; }
+td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); }
+tbody tr.clicavel { cursor: pointer; } tbody tr.clicavel:hover { background: var(--soft); } tbody tr.sel { background: var(--pick); }
+.filtros { display: flex; gap: 6px; flex-wrap: wrap; }
+.filtro { border: 1px solid var(--line); background: transparent; border-radius: 6px; padding: 5px 10px; font-size: 13px; cursor: pointer; }
+.filtro[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+.registro th, .registro td { text-align: right; font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.registro th:first-child, .registro td:first-child { text-align: left; font-family: var(--sans); position: sticky; left: 0; background: var(--bg); }
+.registro td.neg { color: var(--atraso); }
+.registro tr.plan td { color: var(--accent); font-weight: 600; }
+
+#dica { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.45; padding: 7px 10px; border-radius: 6px; max-width: 300px; }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 1080px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grade { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .palco { height: 380px; } .meta { text-align: left; } }
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div class="esq"><!--__LOGO__--><div><div class="eyebrow">PCP e compras · MRP</div><h1>Previsão de compras pela estrutura do produto</h1></div></div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grade">
+    <div class="quadro">
+      <div class="barra-ctl">
+        <select id="produto" aria-label="Produto"></select>
+        <div class="seg" role="group" aria-label="Cores do modelo">
+          <button id="modo-real" aria-pressed="true">Cores reais</button>
+          <button id="modo-mrp" aria-pressed="false">Situação do material</button>
+        </div>
+      </div>
+      <div class="palco" id="palco">
+        <div class="ficha" id="ficha"></div>
+        <span class="ajuda">Arraste para girar · role para aproximar · passe o mouse nas peças</span>
+      </div>
+      <div class="legenda" id="legenda"></div>
+    </div>
+    <div class="quadro">
+      <h2 id="bom-titulo">Estrutura do produto</h2>
+      <div class="info" id="info"></div>
+      <p class="desc" id="bom-desc"></p>
+      <ul class="bom" id="bom"></ul>
+    </div>
+
+    <div class="quadro largo">
+      <h2>Quanto comprar por semana</h2>
+      <p class="desc">Valor estimado das compras planejadas, pela semana em que precisam ser pedidas. A primeira barra junta tudo o que já devia ter sido pedido.</p>
+      <div class="legenda"><span><i style="background:var(--atraso)"></i>pedir hoje, já atrasado</span><span><i style="background:var(--semana)"></i>pedir esta semana</span><span><i style="background:var(--prog)"></i>programado</span></div>
+      <div class="rolagem" id="g-semanas"></div>
+    </div>
+
+    <div class="quadro">
+      <div class="barra-ctl"><h2>Plano de compras</h2><div class="filtros" id="filtros"></div></div>
+      <p class="desc">Clique numa linha para ver o estoque projetado do material.</p>
+      <div class="tabela"><table id="plano"></table></div>
+    </div>
+    <div class="quadro">
+      <h2 id="proj-titulo">Estoque projetado</h2>
+      <p class="desc">Barras: quanto a carteira consome por semana. Linha: estoque projetado já com as compras planejadas. Tracejado: estoque mínimo.</p>
+      <div class="rolagem" id="g-proj"></div>
+      <div class="legenda"><span><i style="background:var(--muted);opacity:.45"></i>necessidade</span><span><i style="background:var(--s1)"></i>estoque projetado</span><span><i style="background:var(--accent)"></i>chegada de compra</span></div>
+    </div>
+    <div class="quadro largo">
+      <h2>Registro MRP</h2>
+      <div class="tabela"><table class="registro" id="registro"></table></div>
+    </div>
+
+    <div class="quadro largo">
+      <h2>Fabricação da carteira</h2>
+      <p class="desc" id="gantt-desc"></p>
+      <div class="rolagem" id="g-gantt"></div>
+    </div>
+  </div>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">mrp.py</span> · 3D com Three.js</p>
+</div>
+<div id="dica" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+if (window.THREE) {
+/*__MODELOS3D__*/
+}
+</script>
+<script>
+const DADOS = /*__DADOS__*/null;
+const brl0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const num = (v, c = 0) => (+v).toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const dt = s => s ? s.slice(0, 10).split("-").reverse().join("/") : "—";
+const dm = s => s.slice(8, 10) + "/" + s.slice(5, 7);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const P = DADOS.produtos, MAT = DADOS.materiais;
+const SIT = { "Pedir hoje (atrasado)": ["s-atraso", "var(--atraso)", 0xb3261e], "Pedir esta semana": ["s-semana", "var(--semana)", 0xe0a020], "Programado": ["s-prog", "var(--prog)", 0x2b7a4b] };
+const ORDEM_SIT = Object.keys(SIT);
+// pior situação de cada material no plano
+const situacao = cod => { const f = DADOS.falta[cod]; if (!f) return null; return f.map(x => x.sit).sort((a, b) => ORDEM_SIT.indexOf(a) - ORDEM_SIT.indexOf(b))[0]; };
+const proxima = cod => (DADOS.falta[cod] || []).slice().sort((a, b) => a.pedir.localeCompare(b.pedir))[0];
+const selo = cod => { const s = situacao(cod); return s ? `<span class="selo ${SIT[s][0]}">${s === "Programado" ? "compra programada" : s.toLowerCase()}</span>` : `<span class="selo s-ok">estoque atende</span>`; };
+
+const dica = $("dica");
+function mostrarDica(html, x, y) {
+  if (!html) { dica.hidden = true; return; }
+  dica.innerHTML = html; dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.min(x + 14, innerWidth - r.width - 8) + "px";
+  dica.style.top = (y + 16 + r.height > innerHeight ? y - r.height - 10 : y + 16) + "px";
+}
+document.addEventListener("pointermove", e => {
+  if (e.target.closest("canvas")) return;
+  const a = e.target.closest("[data-dica]");
+  mostrarDica(a && a.dataset.dica, e.clientX, e.clientY);
+});
+
+// ---------------------------------------------------------------- cabeçalho
+function cabecalho() {
+  const k = DADOS.k;
+  $("meta").innerHTML = `Referência ${dt(DADOS.hoje)} · ${DADOS.semanas.length} semanas de horizonte<br>gerado em ${esc(DADOS.gerado_em)}`;
+  $("kpis").innerHTML = `
+    <div class="kpi destaque"><span class="rotulo">Compras planejadas</span><span class="valor">${brl0.format(k.valor)}</span><span class="sub">${k.compras} compras de ${k.materiais_comprar} materiais</span></div>
+    <div class="kpi"><span class="rotulo">Carteira</span><span class="valor">${k.pedidos} pedidos</span><span class="sub">${k.equipamentos} equipamentos a fabricar</span></div>
+    <div class="kpi" style="--c:var(--atraso)"><span class="rotulo">Pedir hoje, já atrasado</span><span class="valor">${k.atrasadas}</span><span class="sub">o prazo do fornecedor já não cabe</span></div>
+    <div class="kpi" style="--c:var(--semana)"><span class="rotulo">Pedir esta semana</span><span class="valor">${k.esta_semana}</span><span class="sub">compras com data de pedido em 7 dias</span></div>
+    <div class="kpi"><span class="rotulo">A pedir em 30 dias</span><span class="valor">${brl0.format(k.valor_30)}</span><span class="sub">vai para o mapa de cotações</span></div>`;
+}
+
+// ---------------------------------------------------------------- 3D
+let cena, camera, render, controles, modelo, modo = "real", destaque = null, raio, mouse;
+const palco = $("palco");
+
+function iniciar3D() {
+  if (!window.THREE || !window.Modelos3D) {
+    palco.insertAdjacentHTML("beforeend", `<div class="erro">O desenho 3D precisa da biblioteca Three.js, que é baixada da internet. Abra a página conectado para ver os modelos.</div>`);
+    return false;
+  }
+  cena = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(38, 1, 0.1, 500);
+  render = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  render.setPixelRatio(Math.min(devicePixelRatio, 2));
+  render.shadowMap.enabled = true;
+  render.outputEncoding = THREE.sRGBEncoding;
+  palco.prepend(render.domElement);
+  cena.add(new THREE.HemisphereLight(0xffffff, 0xb8c4bc, 0.75));
+  const sol = new THREE.DirectionalLight(0xffffff, 0.85);
+  sol.position.set(12, 22, 14); sol.castShadow = true;
+  sol.shadow.mapSize.set(2048, 2048);
+  Object.assign(sol.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, far: 80 });
+  cena.add(sol);
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.ShadowMaterial({ opacity: 0.12 }));
+  chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.add(chao);
+  const grade = new THREE.GridHelper(80, 80, 0xc9d3cc, 0xdfe6e0); grade.position.y = 0.001; cena.add(grade);
+  controles = new THREE.OrbitControls(camera, render.domElement);
+  controles.enableDamping = true; controles.maxPolarAngle = Math.PI / 2 - 0.02;
+  raio = new THREE.Raycaster(); mouse = new THREE.Vector2();
+  render.domElement.addEventListener("pointermove", passarMouse);
+  render.domElement.addEventListener("pointerleave", () => { $("dica").hidden = true; realcar(null); });
+  new ResizeObserver(ajustar).observe(palco);
+  ajustar();
+  (function laco() { requestAnimationFrame(laco); controles.update(); render.render(cena, camera); })();
+  return true;
+}
+function ajustar() {
+  const w = palco.clientWidth, h = palco.clientHeight;
+  render.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+function enquadrar(obj) {
+  const caixa = new THREE.Box3().setFromObject(obj), tam = caixa.getSize(new THREE.Vector3()), centro = caixa.getCenter(new THREE.Vector3());
+  const vf = THREE.MathUtils.degToRad(camera.fov / 2), hf = Math.atan(Math.tan(vf) * camera.aspect);
+  let d, dir;
+  if (tam.x > tam.z * 1.8) {
+    // linha comprida (fábrica): vista mais de frente, para o comprimento ocupar a largura do palco
+    dir = new THREE.Vector3(0.28, 0.5, 0.82).normalize();
+    d = Math.max(tam.x * 0.5 / Math.tan(hf), Math.max(tam.y, tam.z) * 0.6 / Math.tan(vf)) * 1.05 + tam.z * 0.5;
+  } else {
+    const r = Math.max(tam.x, tam.y, tam.z) * 0.5 + 0.2;
+    dir = new THREE.Vector3(0.62, 0.45, 0.66).normalize();
+    d = r / Math.sin(vf) * 0.95;
+  }
+  camera.position.copy(centro).addScaledVector(dir, d);
+  camera.near = d / 100; camera.far = d * 10; camera.updateProjectionMatrix();
+  controles.target.copy(centro); controles.update();
+}
+function corDaPeca(m) {
+  if (modo === "real") return m.userData.corBase;
+  const sits = m.userData.tags.map(situacao).filter(Boolean);
+  if (!sits.length) return 0xd5dbd7;
+  return SIT[sits.sort((a, b) => ORDEM_SIT.indexOf(a) - ORDEM_SIT.indexOf(b))[0]][2];
+}
+function pintar() {
+  if (!modelo) return;
+  modelo.traverse(o => { if (!o.isMesh) return;
+    o.material.color.setHex(corDaPeca(o));
+    const alvo = destaque && (destaque.tag ? o.userData.tags.includes(destaque.tag) : o.userData.eq === destaque.eq);
+    o.material.emissive.setHex(alvo ? 0x2a8550 : 0x000000);
+    o.material.emissiveIntensity = alvo ? 0.55 : 0;
+    o.material.transparent = !!destaque && !alvo || o.material.opacity < 1 && !destaque;
+    o.material.opacity = destaque && !alvo ? 0.18 : (o.userData.corBase === Modelos3D.COR.peneira ? 0.75 : 1);
+  });
+  $("legenda").innerHTML = modo === "real"
+    ? `<span><i style="background:#2f7d4a"></i>chapa pintada (tinta verde)</span><span><i style="background:#34433a"></i>perfis e cantoneiras</span><span><i style="background:#c5ccc8"></i>chapa lisa</span><span><i style="background:#4a6d8c"></i>motores e redutores</span><span><i style="background:#e07b39"></i>canecas</span>`
+    : `<span><i style="background:var(--atraso)"></i>material com compra atrasada</span><span><i style="background:var(--semana)"></i>pedir esta semana</span><span><i style="background:var(--prog)"></i>compra programada</span><span><i style="background:#d5dbd7"></i>estoque atende</span>`;
+}
+function realcar(d) { destaque = d; pintar(); }
+function passarMouse(e) {
+  const r = render.domElement.getBoundingClientRect();
+  mouse.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  raio.setFromCamera(mouse, camera);
+  const hit = modelo && raio.intersectObject(modelo, true)[0];
+  if (!hit) { mostrarDica(null); return; }
+  const u = hit.object.userData;
+  const mats = u.tags.filter(t => MAT[t]).map(t => `${t} ${esc(MAT[t].d)} · ${situacao(t) ? esc(situacao(t).toLowerCase()) : "estoque atende"}`);
+  const eq = P[u.eq] && u.eq !== $("produto").value ? `<br>${esc(u.eq)} ${esc(P[u.eq].d)}` : "";
+  mostrarDica(`<b>${esc(u.nome)}</b>${eq}${mats.length ? "<br>" + mats.join("<br>") : ""}`, e.clientX, e.clientY);
+}
+
+// ---------------------------------------------------------------- produto
+function opcoesProduto() {
+  const ps = Object.values(P), grupo = (rot, f) => `<optgroup label="${rot}">${ps.filter(f).map(p => `<option value="${p.c}">${p.c} · ${esc(p.d)}</option>`).join("")}</optgroup>`;
+  $("produto").innerHTML = grupo("Na carteira", p => p.carteira) + grupo("Fábricas completas", p => !p.carteira && p.t === "Fábrica completa")
+    + grupo("Equipamentos", p => !p.carteira && p.t === "Equipamento") + grupo("Peças de reposição", p => !p.carteira && p.t === "Peça de reposição");
+  $("produto").value = "FAB-004";
+}
+function materiaisDe(cod, mult = 1, acc = {}) {
+  (P[cod]?.bom || []).forEach(b => b.t === "Material" ? acc[b.c] = (acc[b.c] || 0) + b.q * mult : materiaisDe(b.c, b.q * mult, acc));
+  return acc;
+}
+function mostrarProduto(cod) {
+  const p = P[cod];
+  if (cena) {
+    if (modelo) cena.remove(modelo);
+    modelo = Modelos3D.construir(cod, p);
+    cena.add(modelo); enquadrar(modelo); destaque = null; pintar();
+  }
+  const pedidos = [...new Set(DADOS.carteira.filter(c => c.produto === cod).map(c => c.pedido))];
+  const dentro = [...new Set(DADOS.equipamentos.filter(e => e.eq === cod && e.vendido !== cod).map(e => e.pedido))];
+  $("ficha").innerHTML = `<b>${esc(p.d)}</b><span>${esc(cod)} · ${esc(p.t)}</span>
+    <span>${p.peso ? num(p.peso) + " kg" : ""}${p.cv ? " · " + num(p.cv) + " cv" : ""} · fabricação ${p.prazo} dias</span>
+    ${pedidos.length || dentro.length ? `<span>Na carteira: ${[...pedidos, ...dentro.map(x => x + " (na fábrica)")].map(esc).join(", ")}</span>` : ""}`;
+  $("bom-titulo").textContent = p.t === "Fábrica completa" ? "Equipamentos da fábrica" : "Materiais por unidade";
+  const mats = materiaisDe(cod);
+  const custo = Object.entries(mats).reduce((s, [c, q]) => s + q * (MAT[c]?.custo || 0), 0);
+  $("info").innerHTML = `<div>Itens na estrutura<b>${p.bom.length}</b></div><div>Materiais diferentes<b>${Object.keys(mats).length}</b></div><div>Custo de material<b>${brl0.format(custo)}</b></div>`;
+  $("bom-desc").textContent = p.t === "Fábrica completa"
+    ? "Passe o mouse num equipamento para achá-lo no desenho. Os materiais de cada um entram no MRP com a data de início da fabricação."
+    : "Passe o mouse num material para ver onde ele está no equipamento. A situação vem do plano de compras.";
+  $("bom").innerHTML = p.bom.map(b => b.t === "Material"
+    ? `<li data-tag="${b.c}"><span>${esc(MAT[b.c].d)}</span><span class="q">${num(b.q, b.q % 1 ? 2 : 0)} ${esc(b.u)}</span>
+        <span class="sub">${esc(b.c)} · estoque ${num(MAT[b.c].est)} ${esc(MAT[b.c].u)} ${selo(b.c)}${proxima(b.c) ? ` pedir até ${dt(proxima(b.c).pedir)}` : ""}</span></li>`
+    : `<li data-eq="${b.c}"><span>${esc(P[b.c].d)}</span><span class="q">${num(b.q)} ${esc(b.u)}</span>
+        <span class="sub">${esc(b.c)} · fabricação ${P[b.c].prazo} dias · ${Object.keys(materiaisDe(b.c)).filter(situacao).length} materiais com compra planejada</span></li>`).join("");
+}
+$("bom").addEventListener("pointerover", e => { const li = e.target.closest("li"); if (!li) return;
+  document.querySelectorAll(".bom li.ativo").forEach(x => x.classList.remove("ativo")); li.classList.add("ativo");
+  realcar(li.dataset.tag ? { tag: li.dataset.tag } : { eq: li.dataset.eq }); });
+$("bom").addEventListener("pointerleave", () => { document.querySelectorAll(".bom li.ativo").forEach(x => x.classList.remove("ativo")); realcar(null); });
+$("produto").addEventListener("change", e => mostrarProduto(e.target.value));
+[["modo-real", "real"], ["modo-mrp", "mrp"]].forEach(([id, m]) => $(id).addEventListener("click", () => {
+  modo = m; $("modo-real").setAttribute("aria-pressed", m === "real"); $("modo-mrp").setAttribute("aria-pressed", m === "mrp"); pintar(); }));
+
+// ---------------------------------------------------------------- compras por semana
+function graficoSemanas() {
+  const sem = DADOS.semanas, hoje = DADOS.hoje;
+  const idx = d => { let i = sem.findIndex((s, k) => d >= s && (k === sem.length - 1 || d < sem[k + 1])); return d < sem[0] ? 0 : i; };
+  const v = sem.map(() => Object.fromEntries(ORDEM_SIT.map(s => [s, 0])));
+  DADOS.plano.forEach(p => v[p.situacao === "Pedir hoje (atrasado)" ? 0 : Math.max(0, idx(p.pedir))][p.situacao] += p.valor);
+  const ate = v.reduce((u, x, i) => Object.values(x).some(Boolean) ? i : u, 0) + 1;
+  const W = 1100, E = 70, D = 10, T = 14, B = 30, H = 230, n = ate;
+  const max = Math.max(...v.slice(0, n).map(x => Object.values(x).reduce((a, b) => a + b, 0)));
+  const passo = max > 200000 ? 100000 : 50000, topo = Math.ceil(max / passo) * passo;
+  const y = val => H - B - val / topo * (H - B - T), bw = (W - E - D) / n;
+  let s = "";
+  for (let t = 0; t <= topo; t += passo) s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y(t)}" y2="${y(t)}"/><text x="${E - 8}" y="${y(t) + 4}" text-anchor="end" class="num">${t ? num(t / 1000) + " mil" : "0"}</text>`;
+  for (let i = 0; i < n; i++) {
+    let base = 0; const x0 = E + i * bw + 4, w = bw - 8, tot = Object.values(v[i]).reduce((a, b) => a + b, 0);
+    ORDEM_SIT.forEach(st => { const val = v[i][st]; if (!val) return;
+      const y1 = y(base + val), y0 = y(base);
+      s += `<rect x="${x0}" y="${y1}" width="${w}" height="${Math.max(1, y0 - y1 - (base ? 2 : 0))}" rx="2" fill="${SIT[st][1]}"/>`; base += val; });
+    if (tot) s += `<text x="${x0 + w / 2}" y="${y(tot) - 5}" text-anchor="middle" class="num">${num(tot / 1000)}</text>`;
+    s += `<text x="${x0 + w / 2}" y="${H - B + 16}" text-anchor="middle" class="num">${i === 0 ? "até hoje" : dm(sem[i])}</text>`;
+    s += `<rect class="hit" x="${x0 - 4}" y="${T}" width="${bw}" height="${H - B - T}" data-dica="<b>${i === 0 ? "Semana atual e atrasadas" : "Semana de " + dt(sem[i])}</b><br>${ORDEM_SIT.filter(st => v[i][st]).map(st => `${st}: ${brl0.format(v[i][st])}`).join("<br>") || "nada a pedir"}"/>`;
+  }
+  $("g-semanas").innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="min-width:720px" role="img" aria-label="Valor a pedir por semana">${s}</svg>`;
+}
+
+// ---------------------------------------------------------------- plano
+let filtro = "", matSel = null;
+function plano() {
+  const fs = [["", "Todas"], ...ORDEM_SIT.map(s => [s, s === "Pedir hoje (atrasado)" ? "Atrasadas" : s === "Pedir esta semana" ? "Esta semana" : "Programadas"])];
+  $("filtros").innerHTML = fs.map(([f, l]) => `<button class="filtro" data-f="${f}" aria-pressed="${f === filtro}">${l} <span class="mono">${f ? DADOS.plano.filter(p => p.situacao === f).length : DADOS.plano.length}</span></button>`).join("");
+  const ps = DADOS.plano.filter(p => !filtro || p.situacao === filtro);
+  $("plano").innerHTML = `<thead><tr><th>Pedir até</th><th>Material</th><th class="n">Quantidade</th><th>Fornecedor</th><th class="n">Valor</th></tr></thead><tbody>${ps.map(p => `
+    <tr class="clicavel ${p.material === matSel ? "sel" : ""}" data-m="${p.material}"><td class="mono">${dt(p.pedir)}<span class="sub"><span class="selo ${SIT[p.situacao][0]}">${p.situacao === "Pedir hoje (atrasado)" ? p.atraso + " dias de atraso" : p.situacao === "Pedir esta semana" ? "esta semana" : "programado"}</span></span></td>
+    <td>${esc(p.descricao)}<span class="sub">${esc(p.material)} · precisa em ${dt(p.precisa)} · ${esc(p.motivo)}</span></td>
+    <td class="n">${num(p.quantidade)} ${esc(p.unidade)}</td><td>${esc(p.fornecedor_nome)}<span class="sub">prazo ${p.prazo} dias</span></td><td class="n">${brl0.format(p.valor)}</td></tr>`).join("")}</tbody>`;
+}
+$("filtros").addEventListener("click", e => { const b = e.target.closest(".filtro"); if (b) { filtro = b.dataset.f; plano(); } });
+$("plano").addEventListener("click", e => { const tr = e.target.closest("tr[data-m]"); if (tr) { matSel = tr.dataset.m; plano(); projecao(); } });
+
+// ---------------------------------------------------------------- estoque projetado + registro
+function projecao() {
+  const r = DADOS.registros[matSel], m = MAT[matSel], sem = DADOS.semanas;
+  $("proj-titulo").textContent = `Estoque projetado · ${matSel} ${m.d}`;
+  const W = 640, E = 64, D = 10, T = 16, B = 30, H = 260, n = sem.length;
+  const chegadas = sem.map((_, i) => r.receber[i] + r.planejado[i]);
+  const antes = sem.map((_, i) => (i ? r.projetado[i - 1] : r.inicial) + chegadas[i]);
+  const vals = [...r.projetado, ...r.bruto, ...antes, r.minimo, r.inicial, 0];
+  const lo = Math.min(0, ...vals), hi = Math.max(...vals) * 1.08 || 1;
+  const y = v => H - B - (v - lo) / (hi - lo) * (H - B - T), bw = (W - E - D) / n, cx = i => E + i * bw + bw / 2;
+  const passo = (() => { const bruto = (hi - lo) / 4, p = 10 ** Math.floor(Math.log10(bruto)); return [1, 2, 2.5, 5, 10].map(k => k * p).find(k => k >= bruto); })();
+  let s = "";
+  for (let t = Math.ceil(lo / passo) * passo; t <= hi; t += passo) s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y(t)}" y2="${y(t)}"/><text x="${E - 6}" y="${y(t) + 4}" text-anchor="end" class="num">${num(t)}</text>`;
+  r.bruto.forEach((b, i) => { if (b) s += `<rect x="${cx(i) - bw * 0.3}" y="${y(b)}" width="${bw * 0.6}" height="${y(0) - y(b)}" rx="2" fill="var(--muted)" opacity=".35"/>`; });
+  s += `<line x1="${E}" x2="${W - D}" y1="${y(r.minimo)}" y2="${y(r.minimo)}" stroke="var(--atraso)" stroke-dasharray="5 4" stroke-width="1.5"/>
+        <text x="${W - D}" y="${y(r.minimo) - 5}" text-anchor="end" fill="var(--atraso)">mínimo ${num(r.minimo)} ${esc(m.u)}</text>`;
+  let d = `M${E},${y(r.inicial)}`;
+  r.projetado.forEach((v, i) => { d += ` H${cx(i)} V${y(v)}`; });
+  d += ` H${W - D}`;
+  s += `<path d="${d}" fill="none" stroke="var(--s1)" stroke-width="2"/>`;
+  chegadas.forEach((c, i) => { if (c) s += `<circle cx="${cx(i)}" cy="${y(r.projetado[i])}" r="5" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/>`; });
+  sem.forEach((w, i) => {
+    if (i % 2 === 0) s += `<text x="${cx(i)}" y="${H - B + 16}" text-anchor="middle" class="num">${dm(w)}</text>`;
+    s += `<rect class="hit" x="${cx(i) - bw / 2}" y="${T}" width="${bw}" height="${H - B - T}" data-dica="<b>Semana de ${dt(w)}</b><br>Necessidade ${num(r.bruto[i])} ${esc(m.u)}<br>A receber ${num(r.receber[i])}<br>Compra planejada ${num(r.planejado[i])}<br>Estoque projetado ${num(r.projetado[i])}"/>`;
+  });
+  $("g-proj").innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="min-width:520px" role="img" aria-label="Estoque projetado do material">${s}</svg>`;
+  const linha = (rot, arr, cls = "") => `<tr class="${cls}"><td>${rot}</td>${arr.map(v => `<td class="${v < 0 ? "neg" : ""}">${v ? num(v, v % 1 ? 1 : 0) : "·"}</td>`).join("")}</tr>`;
+  $("registro").innerHTML = `<thead><tr><th>${esc(matSel)} · ${esc(m.u)} · prazo ${r.prazo} dias</th>${sem.map((w, i) => `<th>${i ? dm(w) : "atual"}</th>`).join("")}</tr></thead><tbody>
+    ${linha("Necessidade bruta", r.bruto)}${linha("Compras a receber", r.receber)}${linha("Compra planejada (chegada)", r.planejado, "plan")}${linha("Estoque projetado", r.projetado)}</tbody>`;
+}
+
+// ---------------------------------------------------------------- gantt da carteira
+function gantt() {
+  const peds = [...new Map(DADOS.carteira.map(c => [c.pedido, c])).values()];
+  const eqs = DADOS.equipamentos;
+  const dia = s => new Date(s + "T12:00:00").getTime();
+  const ini = Math.min(...eqs.map(e => dia(e.inicio))), fim = Math.max(...peds.map(p => dia(p.entrega)));
+  const hoje = dia(DADOS.hoje), W = 1100, E = 250, D = 20, LH = 26, T = 26, H = T + peds.length * LH + 24;
+  const x = t => E + (t - ini) / (fim - ini) * (W - E - D);
+  let s = "";
+  for (let t = new Date(ini); t.getTime() <= fim; t.setMonth(t.getMonth() + 1, 1)) {
+    const tt = new Date(t.getFullYear(), t.getMonth(), 1, 12).getTime(); if (tt < ini) continue;
+    s += `<line class="grid" x1="${x(tt)}" x2="${x(tt)}" y1="${T - 6}" y2="${H - 20}"/><text x="${x(tt) + 3}" y="${T - 10}" class="num">${["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"][t.getMonth()]}/${String(t.getFullYear()).slice(2)}</text>`;
+  }
+  peds.forEach((p, k) => {
+    const y = T + k * LH + LH / 2, meus = eqs.filter(e => e.pedido === p.pedido);
+    const a = Math.min(...meus.map(e => dia(e.inicio))), b = dia(p.entrega), atrasado = b < hoje;
+    const prods = [...new Set(DADOS.carteira.filter(c => c.pedido === p.pedido).map(c => c.produto))];
+    s += `<text x="0" y="${y + 4}" style="fill:var(--ink)">${esc(p.pedido)}</text><text x="78" y="${y + 4}">${esc(p.cliente.replace(/ (Ltda|S\.A|EIRELI)\.?.*$/i, "").slice(0, 24))}</text>
+      <g data-dica="<b>${esc(p.pedido)}</b> · ${esc(p.cliente)}<br>${prods.map(c => esc(P[c].d)).join("<br>")}<br>Fabricação a partir de ${dt(new Date(a).toISOString())}<br>Entrega ${dt(p.entrega)} · ${esc(p.status)}">
+      <rect x="${x(a)}" y="${y - 6}" width="${Math.max(3, x(b) - x(a))}" height="12" rx="3" fill="${p.status === "Em produção" ? "var(--accent)" : "var(--semana)"}" opacity="${atrasado ? .45 : 1}"/>
+      <rect class="hit" x="${x(a)}" y="${y - 12}" width="${Math.max(10, x(b) - x(a))}" height="24"/></g>
+      <text x="${x(b) + 6}" y="${y + 4}" class="num" ${atrasado ? 'style="fill:var(--atraso)"' : ""}>${dm(p.entrega)}${atrasado ? " · entrega vencida" : ""}</text>`;
+  });
+  s += `<line x1="${x(hoje)}" x2="${x(hoje)}" y1="${T - 6}" y2="${H - 20}" stroke="var(--ink)" stroke-width="1.5"/><text x="${x(hoje)}" y="${H - 6}" text-anchor="middle" style="fill:var(--ink)">hoje</text>`;
+  $("gantt-desc").innerHTML = `Cada barra vai do início da fabricação do primeiro equipamento até a entrega do pedido. Verde: em produção. Amarelo: aguardando aprovação de crédito. Os equipamentos de uma fábrica ficam prontos ${DADOS.montagem} dias antes da entrega, para a montagem.`;
+  $("g-gantt").innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="min-width:760px" role="img" aria-label="Fabricação dos pedidos em carteira">${s}</svg>`;
+}
+
+cabecalho();
+opcoesProduto();
+iniciar3D();
+mostrarProduto($("produto").value);
+graficoSemanas();
+matSel = DADOS.plano[0].material;
+plano(); projecao(); gantt();
+</script>

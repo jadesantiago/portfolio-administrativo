@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Metalúrgica Modelo">
+  <title>Metalúrgica Modelo</title>
+  <!-- símbolo: dois silos dosadores sobre a base, em verde da marca -->
+  <g transform="translate(4 4)">
+    <rect width="56" height="56" rx="12" fill="#1f5130"/>
+    <path d="M12 17a7 4.5 0 0 1 14 0v15l-7 8-7-8z" fill="#ffffff"/>
+    <path d="M30 23a7 4.5 0 0 1 14 0v9l-7 8-7-8z" fill="#8fd1a6"/>
+    <rect x="10" y="44" width="36" height="3" rx="1.5" fill="#ffffff"/>
+  </g>
+  <text x="74" y="31" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="700"
+        letter-spacing="1.5" fill="#1f5130">METALÚRGICA</text>
+  <text x="74" y="53" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="17" font-weight="500"
+        letter-spacing="7.2" fill="#2a8550">MODELO</text>
+</svg>

@@ -1,0 +1,448 @@
+<title>Mapa de Cotações</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: dashboard da cotação aberta. Linha de números, depois quatro quadros (preço por item, cenários, entrega x necessidade, condição de pagamento) e o mapa detalhado. Histórico e fornecedores nas outras abas. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0; --grid: #e9eeea;
+  --brand: #1f5130; --accent: #2a8550; --pick: #e0f0e5;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894;      /* fornecedores, na ordem do código */
+  --ok: #2b7a4b; --warn: #8f6300; --bad: #b3261e; --bad-bg: #f8dfdb; --na: #9aa59d;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1280px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: flex; justify-content: space-between; align-items: end; gap: 16px 24px; flex-wrap: wrap;
+  border-bottom: 3px solid var(--brand); padding-bottom: 16px; }
+.topo .esq { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.logo { height: 42px; width: auto; display: block; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -.01em; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+.meta b { color: var(--ink); font-weight: 600; }
+
+.abas { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.aba { border: 0; background: transparent; padding: 10px 14px; cursor: pointer; font-weight: 500; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.aba[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--brand); }
+
+.secao { display: grid; gap: 16px; min-width: 0; }
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpi { padding: 14px 16px; background: var(--soft); border-radius: 10px; min-width: 0; display: grid; gap: 2px; align-content: start; }
+.kpi .rotulo { font-size: 12px; color: var(--muted); }
+.kpi .valor { font-family: var(--mono); font-size: clamp(19px, 2vw, 26px); font-weight: 500; font-variant-numeric: tabular-nums;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--c, var(--ink)); }
+.kpi .sub { font-size: 12px; color: var(--muted); }
+.kpi.destaque { background: var(--brand); color: #fff; }
+.kpi.destaque .rotulo, .kpi.destaque .sub { color: #cfe5d6; }
+.kpi.destaque .valor { color: #fff; }
+
+.grade { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; }
+.quadro { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.quadro.largo { grid-column: 1 / -1; }
+.quadro h2 { font-size: 15px; font-weight: 600; }
+.quadro .desc { margin: 0; color: var(--muted); font-size: 13px; }
+.legenda { display: flex; gap: 6px 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.legenda i.q { border-radius: 2px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+#g-itens, #g-prazo, #g-mensal { overflow-x: auto; }
+#g-itens svg, #g-prazo svg { min-width: 520px; }
+#g-mensal svg { min-width: 680px; }
+svg text { font-family: var(--sans); fill: var(--muted); font-size: 11px; }
+svg .rot { fill: var(--ink); font-size: 12px; }
+svg .num { font-family: var(--mono); }
+svg .grid { stroke: var(--grid); stroke-width: 1; }
+svg .zero { stroke: var(--muted); stroke-width: 1; }
+svg .alvo { stroke: var(--bad); stroke-width: 1.5; stroke-dasharray: 4 3; }
+svg .alerta { fill: var(--bad); font-weight: 600; }
+svg .hit { fill: transparent; cursor: default; }
+
+.recomenda { border-left: 4px solid var(--accent); background: var(--soft); padding: 14px 18px; border-radius: 0 10px 10px 0; }
+.recomenda p { margin: 4px 0 0; max-width: 100ch; }
+
+.cens { display: grid; gap: 9px; }
+.cen { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 2px 10px; align-items: center; font-size: 13px; }
+.cen .nome { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.cen .ch { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.cen .trilho { grid-column: 1 / 3; height: 10px; background: var(--soft); border-radius: 0 5px 5px 0; }
+.cen .b { display: block; height: 100%; border-radius: 0 5px 5px 0; background: var(--na); min-width: 3px; }
+.cen.rec .b { background: var(--accent); }
+.cen.atrasa .b { background: repeating-linear-gradient(135deg, var(--bad) 0 2px, var(--bad-bg) 2px 6px); }
+.cen .v { font-family: var(--mono); text-align: right; white-space: nowrap; }
+.cen .info { grid-column: 1 / 3; font-size: 12px; color: var(--muted); }
+.cen.rec .info { color: var(--accent); font-weight: 600; }
+.cen.atrasa .info { color: var(--bad); }
+
+.conds { display: grid; gap: 12px; }
+.cond { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; align-items: baseline; font-size: 13px; }
+.cond .ch { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.cond .v { font-family: var(--mono); }
+.cond .sub { grid-column: 2 / 4; color: var(--muted); font-size: 12px; }
+
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); font-family: var(--sans); }
+.mapa td:first-child { min-width: 220px; }
+.mapa th.f { text-align: right; min-width: 150px; }
+.mapa th.f .ch { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.mapa td.esc { background: var(--pick); color: var(--brand); font-weight: 600; }
+.mapa td.esc::before { content: "✓ "; }
+.mapa td.nao { color: var(--na); font-style: italic; text-align: right; }
+.mapa .tarde { display: block; font-size: 11px; color: var(--bad); font-family: var(--sans); font-weight: 500; }
+.mapa tfoot td { background: var(--soft); }
+.mapa tfoot .rot { font-weight: 600; color: var(--muted); font-size: 12px; }
+.mapa tfoot .forte td { font-weight: 600; }
+.alerta { color: var(--bad); }
+.barra { display: flex; align-items: center; gap: 8px; }
+.barra .t { flex: 1; height: 8px; background: var(--soft); border-radius: 4px; min-width: 60px; overflow: hidden; }
+.barra .t i { display: block; height: 100%; background: var(--c, var(--accent)); }
+
+#dica { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.45;
+  padding: 7px 10px; border-radius: 6px; max-width: 280px; box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+#dica b { font-weight: 600; }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 1080px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .grade { grid-template-columns: minmax(0, 1fr); }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .meta { text-align: left; }
+}
+@media (prefers-reduced-motion: no-preference) { .cen .b, .barra .t i { transition: width .3s; } }
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div class="esq"><!--__LOGO__--><div><div class="eyebrow">Compras · mapa comparativo</div><h1 id="titulo">Cotação</h1></div></div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <button class="aba" role="tab" id="aba-mapa" aria-controls="sec-mapa">Cotação aberta</button>
+    <button class="aba" role="tab" id="aba-hist" aria-controls="sec-hist">Histórico de compras</button>
+    <button class="aba" role="tab" id="aba-forn" aria-controls="sec-forn">Fornecedores</button>
+  </nav>
+
+  <section class="secao" id="sec-mapa" role="tabpanel" aria-labelledby="aba-mapa">
+    <div class="kpis" id="kpis"></div>
+    <div class="recomenda"><div class="eyebrow">Recomendação</div><p id="texto"></p></div>
+    <div class="grade">
+      <div class="quadro">
+        <h2>Preço de cada fornecedor, item a item</h2>
+        <p class="desc">Diferença sobre o último preço pago pelo mesmo material. O anel marca de quem comprar no cenário recomendado.</p>
+        <div class="legenda" id="leg-forn"></div>
+        <div id="g-itens"></div>
+      </div>
+      <div class="quadro">
+        <h2>Quanto cada alternativa custa a mais</h2>
+        <p class="desc">Todas as formas de dividir a compra, pelo custo efetivo, contra a recomendada.</p>
+        <div class="cens" id="cenarios"></div>
+      </div>
+      <div class="quadro">
+        <h2>Entrega prevista x quando a fábrica precisa</h2>
+        <p class="desc">Cada linha vai de hoje até a entrega prometida. A linha tracejada é a data em que os itens precisam estar na fábrica.</p>
+        <div id="g-prazo"></div>
+      </div>
+      <div class="quadro">
+        <h2>Condição de pagamento</h2>
+        <p class="desc" id="desc-vp"></p>
+        <div class="conds" id="conds"></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Mapa detalhado</h2>
+        <div class="tabela"><table class="mapa" id="mapa"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-hist" role="tabpanel" aria-labelledby="aba-hist" hidden>
+    <div class="kpis" id="kpis-hist"></div>
+    <div class="grade">
+      <div class="quadro largo">
+        <h2>Compras de materiais por mês, com e sem cotação</h2>
+        <div class="legenda"><span><i class="q" style="background:var(--s1)"></i>com cotação</span><span><i class="q" style="background:var(--s2)"></i>sem cotação</span></div>
+        <div id="g-mensal"></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Compras sem cotação acima do preço da época</h2>
+        <p class="desc" id="txt-sem"></p>
+        <div class="tabela"><table id="sem"></table></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Cotações em que a escolha não foi a mais barata</h2>
+        <p class="desc">Escolhas pelo prazo (quanto se pagou a mais e quantos dias se ganhou) e escolhas pelo menor preço que mudariam com a condição de pagamento na conta.</p>
+        <div class="tabela"><table id="dec"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-forn" role="tabpanel" aria-labelledby="aba-forn" hidden>
+    <div class="quadro">
+      <h2>Fornecedores de materiais</h2>
+      <p class="desc">Pontualidade: entregas em que a nota entrou até a data prevista no pedido. Vitória: cotações vencidas sobre as cotações em que o fornecedor participou.</p>
+      <div class="tabela"><table id="forn"></table></div>
+    </div>
+  </section>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">mapa_cotacoes.py</span></p>
+</div>
+<div id="dica" hidden></div>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+const M = DADOS.mapa, H = DADOS.hist;
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const brl0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const num = (v, c = 0) => v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const sinal = (v, c = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + num(Math.abs(v), c) + "%";
+const dt = s => s ? s.slice(0, 10).split("-").reverse().join("/") : "—";
+const dm = s => s.slice(8, 10) + "/" + s.slice(5, 7);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const nomeMes = m => `${MESES[+m.slice(5, 7) - 1]}/${m.slice(2, 4)}`;
+const dia = s => new Date(s + "T12:00:00");
+const DIA = 864e5;
+
+// cor segue o fornecedor (ordem do código), nunca a posição no ranking
+const FS = M.fornecedores, F = Object.fromEntries(FS.map(f => [f.id, f]));
+const ORDEM = [...FS].map(f => f.id).sort();
+const COR = Object.fromEntries(ORDEM.map((id, i) => [id, `var(--s${i + 1})`]));
+const curto = id => F[id] ? F[id].nome.replace(/ (Ltda|S\.A)\..*$/, "") : id;
+const chip = id => `<span class="ch" style="--c:${COR[id]}">${esc(id)}</span>`;
+const REC = M.cenarios.find(c => c.rec);
+
+// dica ao passar o mouse
+const dica = $("dica");
+document.addEventListener("pointermove", e => {
+  const alvo = e.target.closest("[data-dica]");
+  if (!alvo) { dica.hidden = true; return; }
+  dica.innerHTML = alvo.dataset.dica; dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.min(e.clientX + 14, innerWidth - r.width - 8) + "px";
+  dica.style.top = (e.clientY + 16 + r.height > innerHeight ? e.clientY - r.height - 10 : e.clientY + 16) + "px";
+});
+
+function topo() {
+  $("titulo").textContent = `Cotação ${M.numero}`;
+  $("meta").innerHTML = `Solicitação de <b>${dt(M.data)}</b> · ${esc(M.solicitante)}<br>${M.itens.length} itens · ${FS.length} propostas · gerado em ${esc(DADOS.gerado_em)}`;
+}
+
+function kpis() {
+  const unicos = M.cenarios.filter(c => c.f.length === 1 && !c.atrasos.length).sort((a, b) => a.efetivo - b.efetivo);
+  const papel = M.cenarios.filter(c => c.f.length === 1).sort((a, b) => a.total - b.total)[0];
+  const u = unicos[0];
+  $("kpis").innerHTML = `
+    <div class="kpi destaque"><span class="rotulo">Compra recomendada</span><span class="valor">${brl0.format(REC.total)}</span>
+      <span class="sub">${REC.f.map(curto).join(" + ")}</span></div>
+    <div class="kpi"><span class="rotulo">Custo efetivo</span><span class="valor">${brl0.format(REC.efetivo)}</span>
+      <span class="sub">a valor presente, ${num(DADOS.taxa * 100, 1)}% a.m.</span></div>
+    <div class="kpi" style="--c:var(--ok)"><span class="rotulo">Economia contra um fornecedor só</span>
+      <span class="valor">${u && u !== REC ? brl0.format(u.efetivo - REC.efetivo) : "—"}</span>
+      <span class="sub">${u && u !== REC ? "contra " + esc(curto(u.f[0])) : "recomendado já é um pedido só"}</span></div>
+    <div class="kpi" style="--c:${M.vs_ultimo > 0 ? "var(--warn)" : "var(--ok)"}"><span class="rotulo">Contra o último preço pago</span>
+      <span class="valor">${M.vs_ultimo == null ? "—" : sinal(M.vs_ultimo)}</span><span class="sub">mesmos materiais e quantidades</span></div>
+    <div class="kpi"><span class="rotulo">Aprovação</span><span class="valor">${esc(M.alcada)}</span>
+      <span class="sub">${papel && !papel.rec && papel.atrasos.length ? "menor preço do papel atrasa" : "pela alçada de valor"}</span></div>`;
+  $("texto").textContent = M.texto;
+}
+
+function graficoItens() {
+  $("leg-forn").innerHTML = ORDEM.map(id => `<span><i style="background:${COR[id]}"></i>${esc(curto(id))}</span>`).join("") +
+    `<span><i style="background:transparent;border:2px solid var(--ink)"></i>escolhido</span>`;
+  const linhas = M.itens.map(i => ({ i, pts: ORDEM.filter(id => F[id].linhas[i.c]).map(id => {
+    const l = F[id].linhas[i.c];
+    return { id, p: l.unitario, v: i.ult ? (l.unitario / i.ult.p - 1) * 100 : 0, tarde: F[id].atrasa.includes(i.c) };
+  }) }));
+  const vals = linhas.flatMap(r => r.pts.map(p => p.v)).concat(0);
+  let lo = Math.floor(Math.min(...vals) - 1), hi = Math.ceil(Math.max(...vals) + 1);
+  const W = 620, E = 190, D = 24, LH = 46, T = 24, Hh = T + linhas.length * LH + 8;
+  const x = v => E + (v - lo) / (hi - lo) * (W - E - D);
+  const passo = (hi - lo) > 12 ? 4 : 2;
+  let s = "";
+  for (let t = Math.ceil(lo / passo) * passo; t <= hi; t += passo) {
+    s += `<line class="${t === 0 ? "zero" : "grid"}" x1="${x(t)}" x2="${x(t)}" y1="${T - 6}" y2="${Hh - 6}"/>
+      <text x="${x(t)}" y="${T - 10}" text-anchor="middle" class="num">${t === 0 ? "último" : sinal(t, 0)}</text>`;
+  }
+  linhas.forEach((r, k) => {
+    const y = T + k * LH + LH / 2;
+    s += `<text class="rot" x="0" y="${y - 3}">${esc(r.i.d.length > 28 ? r.i.d.slice(0, 27) + "…" : r.i.d)}</text>
+      <text x="0" y="${y + 12}">${esc(r.i.c)} · ${num(r.i.q)} ${esc(r.i.u)}</text>`;
+    s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y}" y2="${y}"/>`;
+    const falta = ORDEM.filter(id => !F[id].linhas[r.i.c]);
+    r.pts.sort((a, b) => a.v - b.v).forEach((p, j) => {
+      const escolhido = REC.esc[r.i.c] === p.id;
+      const cx = x(p.v), dy = (j - (r.pts.length - 1) / 2) * 0; // mesma linha; o anel e a dica separam
+      s += `<g data-dica="<b>${esc(curto(p.id))}</b><br>${esc(r.i.d)}<br>${brl.format(p.p)} por ${esc(r.i.u)} · ${sinal(p.v)} sobre o último (${r.i.ult ? brl.format(r.i.ult.p) : "—"})${p.tarde ? "<br>chega depois do necessário" : ""}${escolhido ? "<br><b>escolhido</b>" : ""}">
+        ${escolhido ? `<circle cx="${cx}" cy="${y + dy}" r="10" fill="none" stroke="var(--ink)" stroke-width="2"/>` : ""}
+        <circle cx="${cx}" cy="${y + dy}" r="6" fill="${COR[p.id]}" stroke="var(--bg)" stroke-width="2" ${p.tarde ? 'opacity=".45"' : ""}/>
+        <circle class="hit" cx="${cx}" cy="${y + dy}" r="13"/></g>`;
+    });
+    if (falta.length) s += `<text x="${W - D}" y="${y + 18}" text-anchor="end">${falta.map(esc).join(", ")} não cotou</text>`;
+  });
+  $("g-itens").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Preço de cada fornecedor por item, em relação ao último preço pago">${s}</svg>
+    <p class="desc">Bolinha clara: fornecedor que entrega esse item depois da data necessária.</p>`;
+}
+
+function cenarios() {
+  const cs = [...M.cenarios].sort((a, b) => a.atrasos.length - b.atrasos.length || a.efetivo - b.efetivo);
+  const max = Math.max(...cs.map(c => Math.abs(c.efetivo - REC.efetivo)), 1);
+  $("cenarios").innerHTML = cs.map(c => {
+    const d = c.efetivo - REC.efetivo;
+    const info = c.rec ? "recomendado · entrega tudo no prazo" : c.atrasos.length ? `atrasa ${c.atrasos.join(", ")}` : `${brl0.format(c.total)} no total`;
+    return `<div class="cen ${c.rec ? "rec" : ""} ${c.atrasos.length ? "atrasa" : ""}"
+        data-dica="<b>${c.f.map(curto).map(esc).join(" + ")}</b><br>Total ${brl.format(c.total)}<br>Custo efetivo ${brl.format(c.efetivo)}${c.atrasos.length ? "<br>Atrasa " + c.atrasos.join(", ") : ""}">
+      <span class="nome">${c.f.map(chip).join("<span>+</span>")}</span>
+      <span class="v">${c.rec ? "base" : (d < 0 ? "−" : "+") + brl0.format(Math.abs(d))}</span>
+      <span class="trilho"><span class="b" style="width:${c.rec ? 0 : (Math.abs(d) / max * 100).toFixed(1)}%"></span></span>
+      <span class="info">${info}${d < 0 && !c.rec ? ", por isso fica fora mesmo sendo mais barato" : ""}</span></div>`;
+  }).join("");
+}
+
+function graficoPrazo() {
+  const hoje = dia(DADOS.hoje);
+  const necs = [...new Set(M.itens.map(i => i.nec))].sort();
+  const fim = Math.max(...FS.map(f => dia(f.entrega)), ...necs.map(dia)) + 3 * DIA;
+  const W = 560, E = 150, D = 30, LH = 40, T = 34, B = 26, Hh = T + ORDEM.length * LH + B;
+  const x = d => E + (d - hoje) / (fim - hoje) * (W - E - D);
+  let s = "";
+  for (let d = +hoje; d <= fim; d += 7 * DIA) {
+    s += `<line class="grid" x1="${x(d)}" x2="${x(d)}" y1="${T - 8}" y2="${Hh - B}"/>
+      ${d > +hoje ? `<text x="${x(d)}" y="${Hh - B + 16}" text-anchor="middle" class="num">${dm(new Date(d).toISOString())}</text>` : ""}`;
+  }
+  necs.forEach((n, k) => {
+    const its = M.itens.filter(i => i.nec === n).map(i => i.c);
+    const xn = x(dia(n));
+    s += `<line class="alvo" x1="${xn}" x2="${xn}" y1="${T - 8}" y2="${Hh - B}"/>
+      <text x="${xn + 4}" y="${T - 14 - k * 13}" class="alerta">${dm(n)} · ${its.length === M.itens.length ? "todos os itens" : its.join(", ")}</text>`;
+  });
+  ORDEM.forEach((id, k) => {
+    const f = F[id], y = T + k * LH + LH / 2, xe = x(dia(f.entrega));
+    s += `<text class="rot" x="0" y="${y + 4}">${esc(curto(id))}</text>
+      <g data-dica="<b>${esc(curto(id))}</b><br>Entrega em ${f.prazo} dias: ${dt(f.entrega)}${f.atrasa.length ? "<br>Chega depois do necessário: " + f.atrasa.join(", ") : "<br>Entrega tudo a tempo"}">
+      <rect x="${x(hoje)}" y="${y - 5}" width="${xe - x(hoje)}" height="10" rx="5" fill="${COR[id]}"/>
+      <circle cx="${xe}" cy="${y}" r="6" fill="${COR[id]}" stroke="var(--bg)" stroke-width="2"/>
+      <rect class="hit" x="${x(hoje)}" y="${y - 14}" width="${xe - x(hoje) + 14}" height="28"/></g>
+      <text x="${necs.map(n => x(dia(n))).filter(xn => xn > xe && xn - xe < 70).reduce((p, xn) => Math.max(p, xn + 6), xe + 10)}" y="${y + 4}" class="num ${f.atrasa.length ? "alerta" : ""}">${f.prazo} dias${f.atrasa.length ? " · atrasa " + f.atrasa.length : ""}</text>`;
+  });
+  s += `<text x="${x(hoje)}" y="${Hh - B + 16}" text-anchor="middle" class="rot">hoje</text>`;
+  $("g-prazo").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Prazo de entrega de cada fornecedor e data necessária">${s}</svg>`;
+}
+
+function condicoes() {
+  $("desc-vp").textContent = `Cada parcela trazida para hoje com ${num(DADOS.taxa * 100, 1)}% ao mês, o custo do capital de giro da empresa. Quanto mais tarde se paga, menos a proposta custa de verdade.`;
+  $("conds").innerHTML = ORDEM.map(id => {
+    const f = F[id];
+    return `<div class="cond" data-dica="<b>${esc(curto(id))}</b><br>Total ${brl.format(f.total)} em ${esc(f.condicao)}<br>Custo efetivo ${brl.format(f.efetivo)}">
+      ${chip(id)}<span>${esc(f.condicao)}</span><span class="v">${brl.format(100 * f.fator)}</span>
+      <span class="sub">R$ 100 nessa condição valem ${brl.format(100 * f.fator)} hoje · total ${brl0.format(f.total)} vira ${brl0.format(f.efetivo)}${f.frete ? " · frete " + brl0.format(f.frete) : " · frete incluso"}</span></div>`;
+  }).join("");
+}
+
+function mapa() {
+  const th = ORDEM.map(id => `<th class="f"><span class="ch" style="--c:${COR[id]}">${esc(id)}</span><br>${esc(curto(id))}</th>`).join("");
+  const corpo = M.itens.map(i => `<tr>
+      <td>${esc(i.d)}<span class="sub">${esc(i.c)} · precisa em ${dt(i.nec)}${i.est ? ` · estoque ${num(i.est.estoque_atual)} ${esc(i.u)}, mínimo ${num(i.est.estoque_minimo)}` : ""}</span></td>
+      <td class="n">${num(i.q)} ${esc(i.u)}</td>
+      <td class="n">${i.ult ? brl.format(i.ult.p) + `<span class="sub">${dt(i.ult.d)} · ${esc(i.ult.f)}</span>` : "—"}</td>
+      ${ORDEM.map(id => {
+        const f = F[id], l = f.linhas[i.c];
+        if (!l) return `<td class="nao">não cotou</td>`;
+        return `<td class="n ${REC.esc[i.c] === id ? "esc" : ""}">${brl.format(l.unitario)}
+          <span class="sub">${brl0.format(l.total)} no item</span>${f.atrasa.includes(i.c) ? `<span class="tarde">chega ${dt(f.entrega)}</span>` : ""}</td>`;
+      }).join("")}</tr>`).join("");
+  const linha = (rot, fn, cls = "") => `<tr class="${cls}"><td class="rot" colspan="3">${rot}</td>${ORDEM.map(id => `<td class="n">${fn(F[id])}</td>`).join("")}</tr>`;
+  $("mapa").innerHTML = `<thead><tr><th>Material</th><th class="n">Quantidade</th><th class="n">Último preço</th>${th}</tr></thead>
+    <tbody>${corpo}</tbody><tfoot>
+    ${linha("Subtotal dos itens cotados", f => brl.format(f.subtotal))}
+    ${linha("Frete", f => f.frete ? brl.format(f.frete) : "incluso (CIF)")}
+    ${linha("Total da proposta", f => brl.format(f.total), "forte")}
+    ${linha("Custo efetivo (valor presente)", f => brl.format(f.efetivo), "forte")}
+    ${linha("Pendências", f => [f.faltam.length ? `<span class="alerta">não cotou ${f.faltam.join(", ")}</span>` : "",
+      f.atrasa.length ? `<span class="alerta">atrasa ${f.atrasa.join(", ")}</span>` : ""].filter(Boolean).join("<br>") || "nenhuma")}
+    </tfoot>`;
+}
+
+function historico() {
+  const k = H.k;
+  $("kpis-hist").innerHTML = `
+    <div class="kpi"><span class="rotulo">Pedidos com cotação</span><span class="valor">${num(k.pct_cotados, 1)}%</span><span class="sub">${k.processos} de ${k.pedidos} pedidos</span></div>
+    <div class="kpi"><span class="rotulo">Comprado sem cotar</span><span class="valor">${brl0.format(k.valor_sem_cotacao)}</span><span class="sub">${k.pedidos_sem_cotacao} pedidos</span></div>
+    <div class="kpi" style="--c:var(--bad)"><span class="rotulo">Sem cotação, acima do preço da época</span><span class="valor">${brl0.format(k.excesso_sem_cot)}</span><span class="sub">${k.alertas_sem_cot} itens</span></div>
+    <div class="kpi"><span class="rotulo">Pago a mais por prazo</span><span class="valor">${brl0.format(k.premio_prazo)}</span><span class="sub">${k.por_prazo} cotações</span></div>
+    <div class="kpi"><span class="rotulo">Decisões que mudariam</span><span class="valor">${k.mudaria}</span><span class="sub">${brl0.format(k.perda_efetiva)} a valor presente</span></div>`;
+
+  const ms = H.mensal, W = 1000, E = 64, D = 8, T = 10, B = 28, Hh = 230;
+  const max = Math.max(...ms.map(m => m.com + m.sem));
+  const passo = max > 1.2e6 ? 500000 : 250000, topoY = Math.ceil(max / passo) * passo;
+  const y = v => Hh - B - v / topoY * (Hh - B - T), bw = (W - E - D) / ms.length;
+  let s = "";
+  for (let v = 0; v <= topoY; v += passo) s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y(v)}" y2="${y(v)}"/>
+    <text x="${E - 8}" y="${y(v) + 4}" text-anchor="end" class="num">${v ? num(v / 1e6, 1) + " mi" : "0"}</text>`;
+  ms.forEach((m, i) => {
+    const x0 = E + i * bw + 3, w = bw - 6, pc = m.com + m.sem ? m.com / (m.com + m.sem) * 100 : 0;
+    const yc = y(m.com), ys = y(m.com + m.sem);
+    s += `<g data-dica="<b>${nomeMes(m.mes)}</b><br>Com cotação ${brl0.format(m.com)}<br>Sem cotação ${brl0.format(m.sem)}<br>${num(pc, 0)}% cotado">
+      <rect x="${x0}" y="${yc}" width="${w}" height="${Hh - B - yc}" fill="var(--s1)"/>
+      <rect x="${x0}" y="${ys}" width="${w}" height="${Math.max(0, yc - ys - 2)}" rx="3" fill="var(--s2)"/>
+      <rect class="hit" x="${x0 - 3}" y="${T}" width="${bw}" height="${Hh - B - T}"/></g>`;
+    if (i % 2 === 0 || ms.length < 13) s += `<text x="${x0 + w / 2}" y="${Hh - B + 16}" text-anchor="middle" class="num">${nomeMes(m.mes)}</text>`;
+  });
+  $("g-mensal").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Valor comprado por mês com e sem cotação">${s}</svg>`;
+
+  $("txt-sem").textContent = `Itens comprados sem cotação por um preço mais de ${num(DADOS.tolerancia * 100)}% acima da mediana paga pelo mesmo material em ${DADOS.janela} dias para trás ou para frente. Os ${H.sem_cotacao.length} maiores valores.`;
+  $("sem").innerHTML = `<thead><tr><th>Pedido</th><th>Material</th><th>Fornecedor</th><th class="n">Pago</th><th class="n">Mediana da época</th><th class="n">Acima</th><th class="n">Pago a mais</th></tr></thead>
+    <tbody>${H.sem_cotacao.map(x => `<tr><td class="mono">${esc(x.pedido)}<span class="sub">${dt(x.data)}</span></td>
+      <td>${esc(x.descricao)}<span class="sub">${num(x.quantidade)} ${esc(x.unidade)}</span></td><td>${esc(x.fornecedor_nome)}</td>
+      <td class="n">${brl.format(x.preco)}</td><td class="n">${brl.format(x.referencia)}<span class="sub">${esc(x.ref_pedido)}</span></td>
+      <td class="n alerta">+${num(x.acima_pct, 1)}%</td><td class="n">${brl.format(x.excesso)}</td></tr>`).join("")}</tbody>`;
+  const ds = [...H.decisoes].sort((a, b) => (b.premio_prazo + b.perda_efetiva) - (a.premio_prazo + a.perda_efetiva));
+  $("dec").innerHTML = `<thead><tr><th>Pedido</th><th>Escolhido</th><th>Motivo</th><th class="n">Valor</th><th class="n">Pago a mais por prazo</th><th>Seria melhor a valor presente</th></tr></thead>
+    <tbody>${ds.map(d => `<tr><td class="mono">${esc(d.pedido)}<span class="sub">${dt(d.data)}</span></td>
+      <td>${esc(d.escolhido_nome)}</td><td>${esc(d.motivo)}</td><td class="n">${brl.format(d.valor)}</td>
+      <td class="n">${d.premio_prazo ? brl.format(d.premio_prazo) + `<span class="sub">${d.dias_ganhos} ${d.dias_ganhos === 1 ? "dia" : "dias"} a menos</span>` : "—"}</td>
+      <td>${d.perda_efetiva ? `${esc(d.melhor_efetivo_nome)}<span class="sub">${brl.format(d.perda_efetiva)} a menos a valor presente</span>` : "—"}</td></tr>`).join("")}</tbody>`;
+}
+
+function fornecedores() {
+  let cat = "";
+  $("forn").innerHTML = `<thead><tr><th>Fornecedor</th><th>Condição</th><th class="n">Pedidos</th><th class="n">Comprado</th><th>Pontualidade</th><th class="n">Atraso médio</th><th class="n">Vitória em cotações</th></tr></thead>
+    <tbody>${H.fornecedores.map(s => {
+      const g = s.categoria !== cat ? `<tr><td colspan="7" style="background:var(--soft);font-weight:600;font-size:12px;color:var(--muted)">${esc(s.categoria)}</td></tr>` : "";
+      cat = s.categoria;
+      const p = s.pontualidade, c = p == null ? "var(--na)" : p < 80 ? "var(--bad)" : p < 90 ? "var(--warn)" : "var(--accent)";
+      return g + `<tr><td>${esc(s.nome)}<span class="sub">${esc(s.id)} · ${esc(s.cidade)}</span></td><td>${esc(s.condicao)}</td>
+        <td class="n">${s.pedidos}</td><td class="n">${brl0.format(s.valor)}</td>
+        <td><span class="barra" style="--c:${c}"><span class="t"><i style="width:${p ?? 0}%"></i></span><span class="mono">${p == null ? "—" : num(p, 0) + "%"}</span></span>
+          <span class="sub">${s.atrasos} de ${s.entregas} entregas atrasadas</span></td>
+        <td class="n">${s.atrasos ? num(s.atraso_medio, 1) + " dias" : "—"}</td>
+        <td class="n">${s.cotou ? `${s.venceu} de ${s.cotou}<span class="sub">${num(s.taxa_vitoria, 0)}%</span>` : "não cotou"}</td></tr>`;
+    }).join("")}</tbody>`;
+}
+
+const ABAS = ["mapa", "hist", "forn"];
+function abrir(nome) {
+  ABAS.forEach(a => { $("aba-" + a).setAttribute("aria-selected", String(a === nome)); $("sec-" + a).hidden = a !== nome; });
+}
+document.querySelector(".abas").addEventListener("click", e => { const b = e.target.closest(".aba"); if (b) abrir(b.id.slice(4)); });
+topo(); kpis(); graficoItens(); cenarios(); graficoPrazo(); condicoes(); mapa(); historico(); fornecedores(); abrir("mapa");
+</script>

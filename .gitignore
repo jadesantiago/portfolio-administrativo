@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.impressao.html
+_teste/
+.claude/
+.vscode/
+.DS_Store
+~$*

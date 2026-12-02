@@ -1,0 +1,462 @@
+<title>Mapa de Cotações</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: dashboard da cotação aberta. Linha de números, depois quatro quadros (preço por item, cenários, entrega x necessidade, condição de pagamento) e o mapa detalhado. Histórico e fornecedores nas outras abas. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0; --grid: #e9eeea;
+  --brand: #1f5130; --accent: #2a8550; --pick: #e0f0e5;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894;      /* fornecedores, na ordem do código */
+  --ok: #2b7a4b; --warn: #8f6300; --bad: #b3261e; --bad-bg: #f8dfdb; --na: #9aa59d;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+.pagina { max-width: 1280px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.topo { display: flex; justify-content: space-between; align-items: end; gap: 16px 24px; flex-wrap: wrap;
+  border-bottom: 3px solid var(--brand); padding-bottom: 16px; }
+.topo .esq { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.logo { height: 42px; width: auto; display: block; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -.01em; }
+.meta { color: var(--muted); font-size: 13px; text-align: right; }
+.meta b { color: var(--ink); font-weight: 600; }
+
+.abas { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.aba { border: 0; background: transparent; padding: 10px 14px; cursor: pointer; font-weight: 500; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.aba[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--brand); }
+
+.secao { display: grid; gap: 16px; min-width: 0; }
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpi { padding: 14px 16px; background: var(--soft); border-radius: 10px; min-width: 0; display: grid; gap: 2px; align-content: start; }
+.kpi .rotulo { font-size: 12px; color: var(--muted); }
+.kpi .valor { font-family: var(--mono); font-size: clamp(19px, 2vw, 26px); font-weight: 500; font-variant-numeric: tabular-nums;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--c, var(--ink)); }
+.kpi .sub { font-size: 12px; color: var(--muted); }
+.kpi.destaque { background: var(--brand); color: #fff; }
+.kpi.destaque .rotulo, .kpi.destaque .sub { color: #cfe5d6; }
+.kpi.destaque .valor { color: #fff; }
+
+.grade { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; }
+.quadro { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.quadro.largo { grid-column: 1 / -1; }
+.quadro h2 { font-size: 15px; font-weight: 600; }
+.quadro .desc { margin: 0; color: var(--muted); font-size: 13px; }
+.legenda { display: flex; gap: 6px 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.legenda i.q { border-radius: 2px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+#g-itens, #g-prazo, #g-mensal { overflow-x: auto; }
+#g-itens svg, #g-prazo svg { min-width: 520px; }
+#g-mensal svg { min-width: 680px; }
+svg text { font-family: var(--sans); fill: var(--muted); font-size: 11px; }
+svg .rot { fill: var(--ink); font-size: 12px; }
+svg .num { font-family: var(--mono); }
+svg .grid { stroke: var(--grid); stroke-width: 1; }
+svg .zero { stroke: var(--muted); stroke-width: 1; }
+svg .alvo { stroke: var(--bad); stroke-width: 1.5; stroke-dasharray: 4 3; }
+svg .alerta { fill: var(--bad); font-weight: 600; }
+svg .hit { fill: transparent; cursor: default; }
+
+.recomenda { border-left: 4px solid var(--accent); background: var(--soft); padding: 14px 18px; border-radius: 0 10px 10px 0; }
+.recomenda p { margin: 4px 0 0; max-width: 100ch; }
+
+.cens { display: grid; gap: 9px; }
+.cen { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 2px 10px; align-items: center; font-size: 13px; }
+.cen .nome { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.cen .ch { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.cen .trilho { grid-column: 1 / 3; height: 10px; background: var(--soft); border-radius: 0 5px 5px 0; }
+.cen .b { display: block; height: 100%; border-radius: 0 5px 5px 0; background: var(--na); min-width: 3px; }
+.cen.rec .b { background: var(--accent); }
+.cen.atrasa .b { background: repeating-linear-gradient(135deg, var(--bad) 0 2px, var(--bad-bg) 2px 6px); }
+.cen .v { font-family: var(--mono); text-align: right; white-space: nowrap; }
+.cen .info { grid-column: 1 / 3; font-size: 12px; color: var(--muted); }
+.cen.rec .info { color: var(--accent); font-weight: 600; }
+.cen.atrasa .info { color: var(--bad); }
+
+.conds { display: grid; gap: 12px; }
+.cond { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; align-items: baseline; font-size: 13px; }
+.cond .ch { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.cond .v { font-family: var(--mono); }
+.cond .sub { grid-column: 2 / 4; color: var(--muted); font-size: 12px; }
+
+.tabela { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); font-family: var(--sans); }
+.mapa td:first-child { min-width: 220px; }
+.mapa th.f { text-align: right; min-width: 150px; }
+.mapa th.f .ch { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; color: #fff; background: var(--c); }
+.mapa td.esc { background: var(--pick); color: var(--brand); font-weight: 600; }
+.mapa td.esc::before { content: "✓ "; }
+.mapa td.nao { color: var(--na); font-style: italic; text-align: right; }
+.mapa .tarde { display: block; font-size: 11px; color: var(--bad); font-family: var(--sans); font-weight: 500; }
+.mapa tfoot td { background: var(--soft); }
+.mapa tfoot .rot { font-weight: 600; color: var(--muted); font-size: 12px; }
+.mapa tfoot .forte td { font-weight: 600; }
+.alerta { color: var(--bad); }
+.barra { display: flex; align-items: center; gap: 8px; }
+.barra .t { flex: 1; height: 8px; background: var(--soft); border-radius: 4px; min-width: 60px; overflow: hidden; }
+.barra .t i { display: block; height: 100%; background: var(--c, var(--accent)); }
+
+#dica { position: fixed; pointer-events: none; z-index: 20; background: var(--ink); color: #fff; font-size: 12px; line-height: 1.45;
+  padding: 7px 10px; border-radius: 6px; max-width: 280px; box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+#dica b { font-weight: 600; }
+.rodape { color: var(--muted); font-size: 12px; text-align: center; }
+
+@media (max-width: 1080px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .grade { grid-template-columns: minmax(0, 1fr); }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .meta { text-align: left; }
+}
+@media (prefers-reduced-motion: no-preference) { .cen .b, .barra .t i { transition: width .3s; } }
+</style>
+
+<div class="pagina">
+  <header class="topo">
+    <div class="esq"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Metalúrgica Modelo">
+  <title>Metalúrgica Modelo</title>
+  <!-- símbolo: dois silos dosadores sobre a base, em verde da marca -->
+  <g transform="translate(4 4)">
+    <rect width="56" height="56" rx="12" fill="#1f5130"/>
+    <path d="M12 17a7 4.5 0 0 1 14 0v15l-7 8-7-8z" fill="#ffffff"/>
+    <path d="M30 23a7 4.5 0 0 1 14 0v9l-7 8-7-8z" fill="#8fd1a6"/>
+    <rect x="10" y="44" width="36" height="3" rx="1.5" fill="#ffffff"/>
+  </g>
+  <text x="74" y="31" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="22" font-weight="700"
+        letter-spacing="1.5" fill="#1f5130">METALÚRGICA</text>
+  <text x="74" y="53" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="17" font-weight="500"
+        letter-spacing="7.2" fill="#2a8550">MODELO</text>
+</svg>
+<div><div class="eyebrow">Compras · mapa comparativo</div><h1 id="titulo">Cotação</h1></div></div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <button class="aba" role="tab" id="aba-mapa" aria-controls="sec-mapa">Cotação aberta</button>
+    <button class="aba" role="tab" id="aba-hist" aria-controls="sec-hist">Histórico de compras</button>
+    <button class="aba" role="tab" id="aba-forn" aria-controls="sec-forn">Fornecedores</button>
+  </nav>
+
+  <section class="secao" id="sec-mapa" role="tabpanel" aria-labelledby="aba-mapa">
+    <div class="kpis" id="kpis"></div>
+    <div class="recomenda"><div class="eyebrow">Recomendação</div><p id="texto"></p></div>
+    <div class="grade">
+      <div class="quadro">
+        <h2>Preço de cada fornecedor, item a item</h2>
+        <p class="desc">Diferença sobre o último preço pago pelo mesmo material. O anel marca de quem comprar no cenário recomendado.</p>
+        <div class="legenda" id="leg-forn"></div>
+        <div id="g-itens"></div>
+      </div>
+      <div class="quadro">
+        <h2>Quanto cada alternativa custa a mais</h2>
+        <p class="desc">Todas as formas de dividir a compra, pelo custo efetivo, contra a recomendada.</p>
+        <div class="cens" id="cenarios"></div>
+      </div>
+      <div class="quadro">
+        <h2>Entrega prevista x quando a fábrica precisa</h2>
+        <p class="desc">Cada linha vai de hoje até a entrega prometida. A linha tracejada é a data em que os itens precisam estar na fábrica.</p>
+        <div id="g-prazo"></div>
+      </div>
+      <div class="quadro">
+        <h2>Condição de pagamento</h2>
+        <p class="desc" id="desc-vp"></p>
+        <div class="conds" id="conds"></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Mapa detalhado</h2>
+        <div class="tabela"><table class="mapa" id="mapa"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-hist" role="tabpanel" aria-labelledby="aba-hist" hidden>
+    <div class="kpis" id="kpis-hist"></div>
+    <div class="grade">
+      <div class="quadro largo">
+        <h2>Compras de materiais por mês, com e sem cotação</h2>
+        <div class="legenda"><span><i class="q" style="background:var(--s1)"></i>com cotação</span><span><i class="q" style="background:var(--s2)"></i>sem cotação</span></div>
+        <div id="g-mensal"></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Compras sem cotação acima do preço da época</h2>
+        <p class="desc" id="txt-sem"></p>
+        <div class="tabela"><table id="sem"></table></div>
+      </div>
+      <div class="quadro largo">
+        <h2>Cotações em que a escolha não foi a mais barata</h2>
+        <p class="desc">Escolhas pelo prazo (quanto se pagou a mais e quantos dias se ganhou) e escolhas pelo menor preço que mudariam com a condição de pagamento na conta.</p>
+        <div class="tabela"><table id="dec"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sec-forn" role="tabpanel" aria-labelledby="aba-forn" hidden>
+    <div class="quadro">
+      <h2>Fornecedores de materiais</h2>
+      <p class="desc">Pontualidade: entregas em que a nota entrou até a data prevista no pedido. Vitória: cotações vencidas sobre as cotações em que o fornecedor participou.</p>
+      <div class="tabela"><table id="forn"></table></div>
+    </div>
+  </section>
+
+  <p class="rodape">Dados fictícios da Metalúrgica Modelo Ltda. · página gerada por <span class="mono">mapa_cotacoes.py</span></p>
+</div>
+<div id="dica" hidden></div>
+
+<script>
+const DADOS = {"gerado_em": "02/12/2026 15:07", "hoje": "2026-12-02", "taxa": 0.016, "tolerancia": 0.03, "janela": 45, "mapa": {"numero": "SC-2026-0047", "data": "2026-12-02", "solicitante": "PCP · Analista de PCP", "alcada": "Diretoria", "vs_ultimo": 1.1984964295500333, "texto": "Dividir a compra: Aços Centro-Oeste Ltda. (M005, M006, M007) e Siderúrgica Vale do Pará Ltda. (M002, M031), por R$ 167.119,45. A proposta de menor preço no papel (Distribuidora Metal Forte Ltda., R$ 165.050,67) não entrega 4 itens a tempo. Em relação ao último preço pago pelos mesmos materiais, a variação é de +1,2%. Pela alçada, a aprovação é de: Diretoria.", "itens": [{"c": "M002", "d": "Chapa aço carbono 4,75 mm", "u": "kg", "q": 2550.0, "nec": "2026-12-27", "ult": {"p": 8.52, "d": "2026-10-09", "f": "F003"}, "est": {"estoque_atual": 3420.8, "estoque_minimo": 2636.5, "consumo_medio_mensal": 3295.7}}, {"c": "M005", "d": "Perfil U enrijecido 100 mm", "u": "kg", "q": 5100.0, "nec": "2026-12-14", "ult": {"p": 9.67, "d": "2026-09-29", "f": "F003"}, "est": {"estoque_atual": 807.0, "estoque_minimo": 2624.3, "consumo_medio_mensal": 3280.4}}, {"c": "M006", "d": "Cantoneira 2\" x 3/16\"", "u": "kg", "q": 4300.0, "nec": "2026-12-14", "ult": {"p": 9.3, "d": "2026-11-03", "f": "F001"}, "est": {"estoque_atual": 2825.0, "estoque_minimo": 3158.3, "consumo_medio_mensal": 3947.8}}, {"c": "M007", "d": "Tubo aço carbono 6\"", "u": "m", "q": 217.0, "nec": "2026-12-14", "ult": {"p": 186.05, "d": "2026-11-30", "f": "F001"}, "est": {"estoque_atual": 26.6, "estoque_minimo": 108.0, "consumo_medio_mensal": 135.0}}, {"c": "M031", "d": "Chapa perfurada para peneira 3 mm", "u": "m²", "q": 58.0, "nec": "2026-12-14", "ult": {"p": 236.8, "d": "2026-11-30", "f": "F001"}, "est": {"estoque_atual": 12.3, "estoque_minimo": 31.2, "consumo_medio_mensal": 39.0}}], "fornecedores": [{"id": "F001", "nome": "Aços Centro-Oeste Ltda.", "cidade": "Divinópolis/MG", "frete": 0.0, "prazo": 7, "entrega": "2026-12-09", "condicao": "28/56 dias", "fator": 0.978, "subtotal": 153043.53, "total": 153043.53, "efetivo": 149684.11, "atrasa": [], "faltam": ["M031"], "linhas": {"M002": {"unitario": 9.08, "ipi_pct": 0.0, "total": 23154.0}, "M005": {"unitario": 9.65, "ipi_pct": 0.0, "total": 49215.0}, "M006": {"unitario": 9.32, "ipi_pct": 0.0, "total": 40076.0}, "M007": {"unitario": 187.09, "ipi_pct": 0.0, "total": 40598.53}}}, {"id": "F003", "nome": "Distribuidora Metal Forte Ltda.", "cidade": "Guarulhos/SP", "frete": 1850.0, "prazo": 14, "entrega": "2026-12-16", "condicao": "28 dias", "fator": 0.9853, "subtotal": 163200.67, "total": 165050.67, "efetivo": 162623.45, "atrasa": ["M005", "M006", "M007", "M031"], "faltam": [], "linhas": {"M002": {"unitario": 8.95, "ipi_pct": 0.0, "total": 22822.5}, "M005": {"unitario": 9.5, "ipi_pct": 0.0, "total": 48450.0}, "M006": {"unitario": 9.23, "ipi_pct": 0.0, "total": 39689.0}, "M007": {"unitario": 177.73, "ipi_pct": 0.0, "total": 38567.41}, "M031": {"unitario": 235.72, "ipi_pct": 0.0, "total": 13671.76}}}, {"id": "F002", "nome": "Siderúrgica Vale do Pará Ltda.", "cidade": "Pará de Minas/MG", "frete": 0.0, "prazo": 10, "entrega": "2026-12-12", "condicao": "30/60/90 dias", "fator": 0.9688, "subtotal": 169301.03, "total": 169301.03, "efetivo": 164024.48, "atrasa": [], "faltam": [], "linhas": {"M002": {"unitario": 9.13, "ipi_pct": 0.0, "total": 23281.5}, "M005": {"unitario": 9.75, "ipi_pct": 0.0, "total": 49725.0}, "M006": {"unitario": 9.52, "ipi_pct": 0.0, "total": 40936.0}, "M007": {"unitario": 190.83, "ipi_pct": 0.0, "total": 41410.11}, "M031": {"unitario": 240.49, "ipi_pct": 0.0, "total": 13948.42}}}], "cenarios": [{"f": ["F001", "F002"], "esc": {"M002": "F002", "M005": "F001", "M006": "F001", "M007": "F001", "M031": "F002"}, "total": 167119.45, "efetivo": 163107.94, "atrasos": [], "rec": true}, {"f": ["F002"], "esc": {"M002": "F002", "M005": "F002", "M006": "F002", "M007": "F002", "M031": "F002"}, "total": 169301.03, "efetivo": 164024.48, "atrasos": [], "rec": false}, {"f": ["F001", "F002", "F003"], "esc": {"M002": "F003", "M005": "F001", "M006": "F001", "M007": "F001", "M031": "F002"}, "total": 168510.45, "efetivo": 164861.72, "atrasos": [], "rec": false}, {"f": ["F002", "F003"], "esc": {"M002": "F003", "M005": "F002", "M006": "F002", "M007": "F002", "M031": "F002"}, "total": 170692.03, "efetivo": 165778.25, "atrasos": [], "rec": false}, {"f": ["F003"], "esc": {"M002": "F003", "M005": "F003", "M006": "F003", "M007": "F003", "M031": "F003"}, "total": 165050.67, "efetivo": 162623.45, "atrasos": ["M005", "M006", "M007", "M031"], "rec": false}, {"f": ["F001", "F003"], "esc": {"M002": "F003", "M005": "F001", "M006": "F001", "M007": "F001", "M031": "F003"}, "total": 168233.79, "efetivo": 164818.73, "atrasos": ["M031"], "rec": false}], "menor_nominal": ["F003"]}, "hist": {"k": {"processos": 97, "pedidos": 210, "pct_cotados": 46.2, "pedidos_sem_cotacao": 113, "valor_sem_cotacao": 6854974.67, "por_prazo": 9, "premio_prazo": 17577.81, "mudaria": 5, "perda_efetiva": 2946.56, "alertas_sem_cot": 65, "excesso_sem_cot": 95807.29}, "decisoes": [{"pedido": "PC-25-0010", "data": "2025-01-27", "escolhido": "F001", "escolhido_nome": "Aços Centro-Oeste Ltda.", "motivo": "Menor prazo de entrega", "valor": 27918.2, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F003", "premio_prazo": 1678.19, "dias_ganhos": 8, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Distribuidora Metal Forte Ltda.", "condicoes": "F001: R$ 27.918,20 em 28/56 dias, 11 dias | F002: R$ 27.146,26 em 30/60/90 dias, 13 dias | F003: R$ 26.240,01 em 28 dias, 19 dias"}, {"pedido": "PC-25-0015", "data": "2025-02-10", "escolhido": "F002", "escolhido_nome": "Siderúrgica Vale do Pará Ltda.", "motivo": "Menor prazo de entrega", "valor": 35511.29, "cotacoes": 3, "menor_nominal": "F001", "menor_efetivo": "F001", "premio_prazo": 1994.77, "dias_ganhos": 1, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Aços Centro-Oeste Ltda.", "condicoes": "F001: R$ 33.516,52 em 28/56 dias, 12 dias | F002: R$ 35.511,29 em 30/60/90 dias, 11 dias | F003: R$ 37.171,56 em 28 dias, 14 dias"}, {"pedido": "PC-25-0033", "data": "2025-03-31", "escolhido": "F001", "escolhido_nome": "Aços Centro-Oeste Ltda.", "motivo": "Menor prazo de entrega", "valor": 73014.96, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F003", "premio_prazo": 937.82, "dias_ganhos": 8, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Distribuidora Metal Forte Ltda.", "condicoes": "F001: R$ 73.014,96 em 28/56 dias, 8 dias | F002: R$ 79.355,38 em 30/60/90 dias, 15 dias | F003: R$ 72.077,14 em 28 dias, 16 dias"}, {"pedido": "PC-25-0063", "data": "2025-07-09", "escolhido": "F003", "escolhido_nome": "Distribuidora Metal Forte Ltda.", "motivo": "Menor preço", "valor": 315376.03, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F002", "premio_prazo": 0.0, "dias_ganhos": 0, "perda_efetiva": 1899.95, "melhor_efetivo_nome": "Siderúrgica Vale do Pará Ltda.", "condicoes": "F001: R$ 324.412,34 em 28/56 dias, 11 dias | F002: R$ 318.773,30 em 30/60/90 dias, 9 dias | F003: R$ 315.376,03 em 28 dias, 16 dias"}, {"pedido": "PC-25-0066", "data": "2025-07-31", "escolhido": "F005", "escolhido_nome": "Eletromotores Minas Ltda.", "motivo": "Menor prazo de entrega", "valor": 4695.36, "cotacoes": 2, "menor_nominal": "F004", "menor_efetivo": "F004", "premio_prazo": 218.35, "dias_ganhos": 6, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Motores Ômega Comércio Ltda.", "condicoes": "F004: R$ 4.477,01 em 28/56 dias, 14 dias | F005: R$ 4.695,36 em 28 dias, 8 dias"}, {"pedido": "PC-25-0084", "data": "2025-09-29", "escolhido": "F003", "escolhido_nome": "Distribuidora Metal Forte Ltda.", "motivo": "Menor preço", "valor": 54091.82, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F001", "premio_prazo": 0.0, "dias_ganhos": 0, "perda_efetiva": 202.15, "melhor_efetivo_nome": "Aços Centro-Oeste Ltda.", "condicoes": "F001: R$ 54.285,81 em 28/56 dias, 9 dias | F002: R$ 61.629,35 em 30/60/90 dias, 10 dias | F003: R$ 54.091,82 em 28 dias, 18 dias"}, {"pedido": "PC-25-0096", "data": "2025-11-24", "escolhido": "F008", "escolhido_nome": "Tintas Real Industrial Ltda.", "motivo": "Menor prazo de entrega", "valor": 5533.57, "cotacoes": 2, "menor_nominal": "F009", "menor_efetivo": "F009", "premio_prazo": 569.71, "dias_ganhos": 4, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Colorpaint Distribuidora Ltda.", "condicoes": "F008: R$ 5.533,57 em 28 dias, 5 dias | F009: R$ 4.963,86 em À vista, 9 dias"}, {"pedido": "PC-25-0098", "data": "2025-11-28", "escolhido": "F003", "escolhido_nome": "Distribuidora Metal Forte Ltda.", "motivo": "Menor preço", "valor": 185112.43, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F002", "premio_prazo": 0.0, "dias_ganhos": 0, "perda_efetiva": 614.1, "melhor_efetivo_nome": "Siderúrgica Vale do Pará Ltda.", "condicoes": "F001: R$ 187.039,04 em 28/56 dias, 9 dias | F002: R$ 187.623,69 em 30/60/90 dias, 14 dias | F003: R$ 185.112,43 em 28 dias, 17 dias"}, {"pedido": "PC-25-0104", "data": "2025-12-08", "escolhido": "F003", "escolhido_nome": "Distribuidora Metal Forte Ltda.", "motivo": "Menor preço", "valor": 27322.48, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F002", "premio_prazo": 0.0, "dias_ganhos": 0, "perda_efetiva": 153.29, "melhor_efetivo_nome": "Siderúrgica Vale do Pará Ltda.", "condicoes": "F001: R$ 28.339,46 em 28/56 dias, 6 dias | F002: R$ 27.628,48 em 30/60/90 dias, 11 dias | F003: R$ 27.322,48 em 28 dias, 18 dias"}, {"pedido": "PC-26-0028", "data": "2026-04-08", "escolhido": "F001", "escolhido_nome": "Aços Centro-Oeste Ltda.", "motivo": "Menor prazo de entrega", "valor": 96975.1, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F003", "premio_prazo": 9796.72, "dias_ganhos": 5, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Distribuidora Metal Forte Ltda.", "condicoes": "F001: R$ 96.975,10 em 28/56 dias, 10 dias | F002: R$ 91.303,06 em 30/60/90 dias, 13 dias | F003: R$ 87.178,38 em 28 dias, 15 dias"}, {"pedido": "PC-26-0034", "data": "2026-04-23", "escolhido": "F013", "escolhido_nome": "Elétrica Contato Distribuidora Ltda.", "motivo": "Menor prazo de entrega", "valor": 41836.94, "cotacoes": 2, "menor_nominal": "F014", "menor_efetivo": "F014", "premio_prazo": 748.92, "dias_ganhos": 12, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Automação Prisma Ltda.", "condicoes": "F013: R$ 41.836,94 em 28/56 dias, 8 dias | F014: R$ 41.088,02 em 30/60/90 dias, 20 dias"}, {"pedido": "PC-26-0047", "data": "2026-05-21", "escolhido": "F003", "escolhido_nome": "Distribuidora Metal Forte Ltda.", "motivo": "Menor preço", "valor": 20746.92, "cotacoes": 3, "menor_nominal": "F003", "menor_efetivo": "F002", "premio_prazo": 0.0, "dias_ganhos": 0, "perda_efetiva": 77.07, "melhor_efetivo_nome": "Siderúrgica Vale do Pará Ltda.", "condicoes": "F001: R$ 21.175,99 em 28/56 dias, 9 dias | F002: R$ 21.019,87 em 30/60/90 dias, 9 dias | F003: R$ 20.746,92 em 28 dias, 14 dias"}, {"pedido": "PC-26-0065", "data": "2026-07-22", "escolhido": "F005", "escolhido_nome": "Eletromotores Minas Ltda.", "motivo": "Menor prazo de entrega", "valor": 97865.15, "cotacoes": 2, "menor_nominal": "F004", "menor_efetivo": "F004", "premio_prazo": 397.63, "dias_ganhos": 11, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Motores Ômega Comércio Ltda.", "condicoes": "F004: R$ 97.467,52 em 28/56 dias, 19 dias | F005: R$ 97.865,15 em 28 dias, 8 dias"}, {"pedido": "PC-26-0091", "data": "2026-11-03", "escolhido": "F001", "escolhido_nome": "Aços Centro-Oeste Ltda.", "motivo": "Menor prazo de entrega", "valor": 90695.84, "cotacoes": 3, "menor_nominal": "F002", "menor_efetivo": "F002", "premio_prazo": 1235.7, "dias_ganhos": 3, "perda_efetiva": 0.0, "melhor_efetivo_nome": "Siderúrgica Vale do Pará Ltda.", "condicoes": "F001: R$ 90.695,84 em 28/56 dias, 12 dias | F002: R$ 89.460,14 em 30/60/90 dias, 15 dias | F003: R$ 93.230,74 em 28 dias, 16 dias"}], "sem_cotacao": [{"pedido": "PC-25-0049", "data": "2025-05-19", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M004", "descricao": "Chapa aço inox 304 2 mm", "unidade": "kg", "quantidade": 3000, "preco": 33.99, "referencia": 31.17, "ref_pedido": "PC-25-0050", "ref_data": "2025-05-27", "ref_fornecedor": "F003", "acima_pct": 9.0, "excesso": 8460.0}, {"pedido": "PC-25-0035", "data": "2025-04-01", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 4400, "preco": 12.04, "referencia": 11.0, "ref_pedido": "PC-25-0045", "ref_data": "2025-04-25", "ref_fornecedor": "F001", "acima_pct": 9.5, "excesso": 4576.0}, {"pedido": "PC-25-0108", "data": "2025-12-17", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M002", "descricao": "Chapa aço carbono 4,75 mm", "unidade": "kg", "quantidade": 5750, "preco": 8.92, "referencia": 8.19, "ref_pedido": "PC-25-0104", "ref_data": "2025-12-08", "ref_fornecedor": "F003", "acima_pct": 8.9, "excesso": 4197.5}, {"pedido": "PC-26-0052", "data": "2026-06-19", "fornecedor": "F004", "fornecedor_nome": "Motores Ômega Comércio Ltda.", "material": "M011", "descricao": "Motor elétrico trifásico 15 cv", "unidade": "un", "quantidade": 9, "preco": 6090.35, "referencia": 5668.34, "ref_pedido": "PC-26-0042", "ref_data": "2026-05-06", "ref_fornecedor": "F005", "acima_pct": 7.4, "excesso": 3798.09}, {"pedido": "PC-25-0110", "data": "2025-12-30", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M004", "descricao": "Chapa aço inox 304 2 mm", "unidade": "kg", "quantidade": 2800, "preco": 35.45, "referencia": 34.12, "ref_pedido": "PC-25-0101", "ref_data": "2025-12-01", "ref_fornecedor": "F001", "acima_pct": 3.9, "excesso": 3724.0}, {"pedido": "PC-25-0082", "data": "2025-09-17", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 5950, "preco": 9.09, "referencia": 8.48, "ref_pedido": "PC-25-0069", "ref_data": "2025-08-06", "ref_fornecedor": "F001", "acima_pct": 7.2, "excesso": 3629.5}, {"pedido": "PC-26-0056", "data": "2026-06-25", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M002", "descricao": "Chapa aço carbono 4,75 mm", "unidade": "kg", "quantidade": 5200, "preco": 9.17, "referencia": 8.49, "ref_pedido": "PC-26-0053", "ref_data": "2026-06-22", "ref_fornecedor": "F001", "acima_pct": 8.0, "excesso": 3536.0}, {"pedido": "PC-25-0090", "data": "2025-10-30", "fornecedor": "F005", "fornecedor_nome": "Eletromotores Minas Ltda.", "material": "M011", "descricao": "Motor elétrico trifásico 15 cv", "unidade": "un", "quantidade": 9, "preco": 5962.05, "referencia": 5575.25, "ref_pedido": "PC-25-0105", "ref_data": "2025-12-08", "ref_fornecedor": "F004", "acima_pct": 6.9, "excesso": 3481.2}, {"pedido": "PC-26-0018", "data": "2026-02-23", "fornecedor": "F012", "fornecedor_nome": "Gases Industriais do Oeste Ltda.", "material": "M023", "descricao": "Arame de solda MIG ER70S-6 1,0 mm", "unidade": "kg", "quantidade": 5950, "preco": 15.11, "referencia": 14.57, "ref_pedido": "PC-26-0023", "ref_data": "2026-03-16", "ref_fornecedor": "F012", "acima_pct": 3.7, "excesso": 3213.0}, {"pedido": "PC-25-0054", "data": "2025-06-09", "fornecedor": "F010", "fornecedor_nome": "Parafusos Itaúna Ltda.", "material": "M022", "descricao": "Parafuso sextavado zincado (sortido)", "unidade": "kg", "quantidade": 1350, "preco": 25.8, "referencia": 23.62, "ref_pedido": "PC-25-0064", "ref_data": "2025-07-10", "ref_fornecedor": "F010", "acima_pct": 9.2, "excesso": 2943.0}, {"pedido": "PC-25-0068", "data": "2025-08-05", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 4800, "preco": 9.07, "referencia": 8.48, "ref_pedido": "PC-25-0069", "ref_data": "2025-08-06", "ref_fornecedor": "F001", "acima_pct": 7.0, "excesso": 2832.0}, {"pedido": "PC-25-0070", "data": "2025-08-07", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M006", "descricao": "Cantoneira 2\" x 3/16\"", "unidade": "kg", "quantidade": 5850, "preco": 8.94, "referencia": 8.49, "ref_pedido": "PC-25-0063", "ref_data": "2025-07-09", "ref_fornecedor": "F003", "acima_pct": 5.3, "excesso": 2632.5}, {"pedido": "PC-25-0108", "data": "2025-12-17", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 4200, "preco": 9.14, "referencia": 8.55, "ref_pedido": "PC-25-0091", "ref_data": "2025-11-03", "ref_fornecedor": "F003", "acima_pct": 6.9, "excesso": 2478.0}, {"pedido": "PC-26-0054", "data": "2026-06-22", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M005", "descricao": "Perfil U enrijecido 100 mm", "unidade": "kg", "quantidade": 4250, "preco": 9.95, "referencia": 9.37, "ref_pedido": "PC-26-0061", "ref_data": "2026-07-01", "ref_fornecedor": "F003", "acima_pct": 6.2, "excesso": 2465.0}, {"pedido": "PC-25-0072", "data": "2025-08-11", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 3150, "preco": 12.16, "referencia": 11.43, "ref_pedido": "PC-25-0078", "ref_data": "2025-09-10", "ref_fornecedor": "F001", "acima_pct": 6.4, "excesso": 2299.5}, {"pedido": "PC-26-0092", "data": "2026-11-06", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M001", "descricao": "Chapa aço carbono 3 mm", "unidade": "kg", "quantidade": 4450, "preco": 8.81, "referencia": 8.31, "ref_pedido": "PC-26-0086", "ref_data": "2026-10-09", "ref_fornecedor": "F003", "acima_pct": 6.0, "excesso": 2225.0}, {"pedido": "PC-26-0089", "data": "2026-10-19", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M006", "descricao": "Cantoneira 2\" x 3/16\"", "unidade": "kg", "quantidade": 3800, "preco": 9.67, "referencia": 9.1, "ref_pedido": "PC-26-0084", "ref_data": "2026-10-05", "ref_fornecedor": "F002", "acima_pct": 6.3, "excesso": 2166.0}, {"pedido": "PC-25-0057", "data": "2025-06-09", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M004", "descricao": "Chapa aço inox 304 2 mm", "unidade": "kg", "quantidade": 2250, "preco": 32.13, "referencia": 31.17, "ref_pedido": "PC-25-0050", "ref_data": "2025-05-27", "ref_fornecedor": "F003", "acima_pct": 3.1, "excesso": 2160.0}, {"pedido": "PC-26-0038", "data": "2026-04-29", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M001", "descricao": "Chapa aço carbono 3 mm", "unidade": "kg", "quantidade": 3850, "preco": 8.83, "referencia": 8.3, "ref_pedido": "PC-26-0047", "ref_data": "2026-05-21", "ref_fornecedor": "F003", "acima_pct": 6.4, "excesso": 2040.5}, {"pedido": "PC-26-0052", "data": "2026-06-19", "fornecedor": "F004", "fornecedor_nome": "Motores Ômega Comércio Ltda.", "material": "M010", "descricao": "Motor elétrico trifásico 5 cv", "unidade": "un", "quantidade": 8, "preco": 2555.77, "referencia": 2319.17, "ref_pedido": "PC-26-0045", "ref_data": "2026-05-18", "ref_fornecedor": "F004", "acima_pct": 10.2, "excesso": 1892.8}, {"pedido": "PC-25-0035", "data": "2025-04-01", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M006", "descricao": "Cantoneira 2\" x 3/16\"", "unidade": "kg", "quantidade": 4400, "preco": 9.03, "referencia": 8.6, "ref_pedido": "PC-25-0041", "ref_data": "2025-04-21", "ref_fornecedor": "F001", "acima_pct": 5.0, "excesso": 1892.0}, {"pedido": "PC-25-0070", "data": "2025-08-07", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M001", "descricao": "Chapa aço carbono 3 mm", "unidade": "kg", "quantidade": 4200, "preco": 8.41, "referencia": 7.98, "ref_pedido": "PC-25-0063", "ref_data": "2025-07-09", "ref_fornecedor": "F003", "acima_pct": 5.4, "excesso": 1806.0}, {"pedido": "PC-25-0068", "data": "2025-08-05", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 2150, "preco": 12.24, "referencia": 11.43, "ref_pedido": "PC-25-0078", "ref_data": "2025-09-10", "ref_fornecedor": "F001", "acima_pct": 7.1, "excesso": 1741.5}, {"pedido": "PC-25-0049", "data": "2025-05-19", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M002", "descricao": "Chapa aço carbono 4,75 mm", "unidade": "kg", "quantidade": 1800, "preco": 8.6, "referencia": 7.7, "ref_pedido": "PC-25-0044", "ref_data": "2025-04-25", "ref_fornecedor": "F002", "acima_pct": 11.7, "excesso": 1620.0}, {"pedido": "PC-26-0056", "data": "2026-06-25", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M006", "descricao": "Cantoneira 2\" x 3/16\"", "unidade": "kg", "quantidade": 4300, "preco": 9.51, "referencia": 9.15, "ref_pedido": "PC-26-0061", "ref_data": "2026-07-01", "ref_fornecedor": "F003", "acima_pct": 3.9, "excesso": 1548.0}, {"pedido": "PC-25-0013", "data": "2025-02-03", "fornecedor": "F005", "fornecedor_nome": "Eletromotores Minas Ltda.", "material": "M010", "descricao": "Motor elétrico trifásico 5 cv", "unidade": "un", "quantidade": 12, "preco": 2486.6, "referencia": 2364.91, "ref_pedido": "PC-25-0023", "ref_data": "2025-03-03", "ref_fornecedor": "F005", "acima_pct": 5.1, "excesso": 1460.28}, {"pedido": "PC-26-0056", "data": "2026-06-25", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M007", "descricao": "Tubo aço carbono 6\"", "unidade": "m", "quantidade": 100, "preco": 186.81, "referencia": 172.89, "ref_pedido": "PC-26-0053", "ref_data": "2026-06-22", "ref_fornecedor": "F001", "acima_pct": 8.1, "excesso": 1392.0}, {"pedido": "PC-26-0031", "data": "2026-04-16", "fornecedor": "F014", "fornecedor_nome": "Automação Prisma Ltda.", "material": "M028", "descricao": "CLP compacto", "unidade": "un", "quantidade": 6, "preco": 4144.98, "referencia": 3919.39, "ref_pedido": "PC-26-0034", "ref_data": "2026-04-23", "ref_fornecedor": "F013", "acima_pct": 5.8, "excesso": 1353.54}, {"pedido": "PC-26-0089", "data": "2026-10-19", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M001", "descricao": "Chapa aço carbono 3 mm", "unidade": "kg", "quantidade": 1700, "preco": 9.09, "referencia": 8.31, "ref_pedido": "PC-26-0086", "ref_data": "2026-10-09", "ref_fornecedor": "F003", "acima_pct": 9.4, "excesso": 1326.0}, {"pedido": "PC-26-0050", "data": "2026-06-16", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 2100, "preco": 9.35, "referencia": 8.73, "ref_pedido": "PC-26-0040", "ref_data": "2026-05-04", "ref_fornecedor": "F001", "acima_pct": 7.1, "excesso": 1302.0}, {"pedido": "PC-25-0090", "data": "2025-10-30", "fornecedor": "F005", "fornecedor_nome": "Eletromotores Minas Ltda.", "material": "M010", "descricao": "Motor elétrico trifásico 5 cv", "unidade": "un", "quantidade": 8, "preco": 2501.93, "referencia": 2339.61, "ref_pedido": "PC-25-0105", "ref_data": "2025-12-08", "ref_fornecedor": "F004", "acima_pct": 6.9, "excesso": 1298.56}, {"pedido": "PC-26-0054", "data": "2026-06-22", "fornecedor": "F002", "fornecedor_nome": "Siderúrgica Vale do Pará Ltda.", "material": "M001", "descricao": "Chapa aço carbono 3 mm", "unidade": "kg", "quantidade": 1400, "preco": 9.14, "referencia": 8.3, "ref_pedido": "PC-26-0047", "ref_data": "2026-05-21", "ref_fornecedor": "F003", "acima_pct": 10.1, "excesso": 1176.0}, {"pedido": "PC-26-0099", "data": "2026-11-30", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 1550, "preco": 12.63, "referencia": 12.04, "ref_pedido": "PC-26-0088", "ref_data": "2026-10-19", "ref_fornecedor": "F002", "acima_pct": 4.9, "excesso": 914.5}, {"pedido": "PC-26-0089", "data": "2026-10-19", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 3100, "preco": 9.55, "referencia": 9.26, "ref_pedido": "PC-26-0092", "ref_data": "2026-11-06", "ref_fornecedor": "F002", "acima_pct": 3.1, "excesso": 899.0}, {"pedido": "PC-26-0078", "data": "2026-09-07", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M007", "descricao": "Tubo aço carbono 6\"", "unidade": "m", "quantidade": 130, "preco": 185.01, "referencia": 178.83, "ref_pedido": "PC-26-0084", "ref_data": "2026-10-05", "ref_fornecedor": "F002", "acima_pct": 3.5, "excesso": 803.4}, {"pedido": "PC-25-0041", "data": "2025-04-21", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M007", "descricao": "Tubo aço carbono 6\"", "unidade": "m", "quantidade": 155, "preco": 168.84, "referencia": 163.9, "ref_pedido": "PC-25-0033", "ref_data": "2025-03-31", "ref_fornecedor": "F001", "acima_pct": 3.0, "excesso": 765.7}, {"pedido": "PC-25-0014", "data": "2025-02-03", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 1400, "preco": 8.54, "referencia": 8.0, "ref_pedido": "PC-25-0002", "ref_data": "2025-01-09", "ref_fornecedor": "F002", "acima_pct": 6.7, "excesso": 756.0}, {"pedido": "PC-25-0072", "data": "2025-08-11", "fornecedor": "F001", "fornecedor_nome": "Aços Centro-Oeste Ltda.", "material": "M003", "descricao": "Chapa aço carbono 6,3 mm", "unidade": "kg", "quantidade": 1400, "preco": 9.01, "referencia": 8.48, "ref_pedido": "PC-25-0069", "ref_data": "2025-08-06", "ref_fornecedor": "F001", "acima_pct": 6.2, "excesso": 742.0}, {"pedido": "PC-26-0061", "data": "2026-07-01", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 1050, "preco": 12.2, "referencia": 11.6, "ref_pedido": "PC-26-0069", "ref_data": "2026-08-04", "ref_fornecedor": "F002", "acima_pct": 5.2, "excesso": 630.0}, {"pedido": "PC-25-0014", "data": "2025-02-03", "fornecedor": "F003", "fornecedor_nome": "Distribuidora Metal Forte Ltda.", "material": "M008", "descricao": "Barra redonda SAE 1045 2\"", "unidade": "kg", "quantidade": 1200, "preco": 11.53, "referencia": 11.02, "ref_pedido": "PC-25-0021", "ref_data": "2025-02-27", "ref_fornecedor": "F002", "acima_pct": 4.6, "excesso": 612.0}], "fornecedores": [{"id": "F001", "nome": "Aços Centro-Oeste Ltda.", "categoria": "Aço", "cidade": "Divinópolis/MG", "condicao": "28/56 dias", "pedidos": 29, "valor": 3143384.36, "entregas": 28, "atrasos": 4, "pontualidade": 85.7, "atraso_medio": 2.2, "cotou": 50, "venceu": 18, "taxa_vitoria": 36.0}, {"id": "F003", "nome": "Distribuidora Metal Forte Ltda.", "categoria": "Aço", "cidade": "Guarulhos/SP", "condicao": "28 dias", "pedidos": 30, "valor": 2847222.64, "entregas": 30, "atrasos": 9, "pontualidade": 70.0, "atraso_medio": 1.2, "cotou": 50, "venceu": 17, "taxa_vitoria": 34.0}, {"id": "F002", "nome": "Siderúrgica Vale do Pará Ltda.", "categoria": "Aço", "cidade": "Pará de Minas/MG", "condicao": "30/60/90 dias", "pedidos": 37, "valor": 2603335.22, "entregas": 37, "atrasos": 4, "pontualidade": 89.2, "atraso_medio": 2.0, "cotou": 50, "venceu": 15, "taxa_vitoria": 30.0}, {"id": "F012", "nome": "Gases Industriais do Oeste Ltda.", "categoria": "Consumíveis", "cidade": "Divinópolis/MG", "condicao": "28 dias", "pedidos": 7, "valor": 385444.26, "entregas": 7, "atrasos": 2, "pontualidade": 71.4, "atraso_medio": 1.0, "cotou": 8, "venceu": 3, "taxa_vitoria": 37.5}, {"id": "F011", "nome": "Solda Fácil Comércio Ltda.", "categoria": "Consumíveis", "cidade": "Divinópolis/MG", "condicao": "28 dias", "pedidos": 9, "valor": 268066.43, "entregas": 9, "atrasos": 0, "pontualidade": 100.0, "atraso_medio": 0, "cotou": 8, "venceu": 5, "taxa_vitoria": 62.5}, {"id": "F013", "nome": "Elétrica Contato Distribuidora Ltda.", "categoria": "Elétrica", "cidade": "Belo Horizonte/MG", "condicao": "28/56 dias", "pedidos": 15, "valor": 474207.97, "entregas": 15, "atrasos": 3, "pontualidade": 80.0, "atraso_medio": 2.3, "cotou": 8, "venceu": 5, "taxa_vitoria": 62.5}, {"id": "F014", "nome": "Automação Prisma Ltda.", "categoria": "Elétrica", "cidade": "São Paulo/SP", "condicao": "30/60/90 dias", "pedidos": 10, "valor": 446929.89, "entregas": 10, "atrasos": 3, "pontualidade": 70.0, "atraso_medio": 2.0, "cotou": 8, "venceu": 3, "taxa_vitoria": 37.5}, {"id": "F010", "nome": "Parafusos Itaúna Ltda.", "categoria": "Fixação", "cidade": "Itaúna/MG", "condicao": "28 dias", "pedidos": 12, "valor": 1102625.5, "entregas": 12, "atrasos": 1, "pontualidade": 91.7, "atraso_medio": 1.0, "cotou": 0, "venceu": 0, "taxa_vitoria": null}, {"id": "F005", "nome": "Eletromotores Minas Ltda.", "categoria": "Motores", "cidade": "Contagem/MG", "condicao": "28 dias", "pedidos": 20, "valor": 1029550.73, "entregas": 20, "atrasos": 4, "pontualidade": 80.0, "atraso_medio": 1.0, "cotou": 14, "venceu": 9, "taxa_vitoria": 64.3}, {"id": "F004", "nome": "Motores Ômega Comércio Ltda.", "categoria": "Motores", "cidade": "Joinville/SC", "condicao": "28/56 dias", "pedidos": 9, "valor": 863918.69, "entregas": 9, "atrasos": 3, "pontualidade": 66.7, "atraso_medio": 1.3, "cotou": 14, "venceu": 5, "taxa_vitoria": 35.7}, {"id": "F009", "nome": "Colorpaint Distribuidora Ltda.", "categoria": "Tintas", "cidade": "Itaúna/MG", "condicao": "À vista", "pedidos": 6, "valor": 36024.84, "entregas": 6, "atrasos": 0, "pontualidade": 100.0, "atraso_medio": 0, "cotou": 9, "venceu": 5, "taxa_vitoria": 55.6}, {"id": "F008", "nome": "Tintas Real Industrial Ltda.", "categoria": "Tintas", "cidade": "Betim/MG", "condicao": "28 dias", "pedidos": 6, "valor": 31790.34, "entregas": 6, "atrasos": 1, "pontualidade": 83.3, "atraso_medio": 1.0, "cotou": 9, "venceu": 4, "taxa_vitoria": 44.4}, {"id": "F006", "nome": "Rolamentos Central Ltda.", "categoria": "Transmissão", "cidade": "Belo Horizonte/MG", "condicao": "28 dias", "pedidos": 11, "valor": 110669.98, "entregas": 11, "atrasos": 1, "pontualidade": 90.9, "atraso_medio": 3.0, "cotou": 8, "venceu": 5, "taxa_vitoria": 62.5}, {"id": "F007", "nome": "Transmissão & Cia Ltda.", "categoria": "Transmissão", "cidade": "Campinas/SP", "condicao": "28/56 dias", "pedidos": 9, "valor": 109676.48, "entregas": 7, "atrasos": 0, "pontualidade": 100.0, "atraso_medio": 0, "cotou": 8, "venceu": 3, "taxa_vitoria": 37.5}], "mensal": [{"mes": "2025-01", "com": 169338.58, "sem": 268296.64}, {"mes": "2025-02", "com": 111015.67, "sem": 260787.42}, {"mes": "2025-03", "com": 154714.53, "sem": 389287.04}, {"mes": "2025-04", "com": 254979.45, "sem": 360131.03}, {"mes": "2025-05", "com": 71218.67, "sem": 280587.66}, {"mes": "2025-06", "com": 85922.22, "sem": 495433.05}, {"mes": "2025-07", "com": 320067.86, "sem": 91799.84}, {"mes": "2025-08", "com": 265528.64, "sem": 381156.72}, {"mes": "2025-09", "com": 384952.64, "sem": 60899.42}, {"mes": "2025-10", "com": 225902.51, "sem": 389478.46}, {"mes": "2025-11", "com": 574180.09, "sem": 80835.3}, {"mes": "2025-12", "com": 332141.06, "sem": 493836.41}, {"mes": "2026-01", "com": 145882.36, "sem": 161884.92}, {"mes": "2026-02", "com": 495214.84, "sem": 409470.49}, {"mes": "2026-03", "com": 280441.75, "sem": 181775.0}, {"mes": "2026-04", "com": 839247.57, "sem": 222250.78}, {"mes": "2026-05", "com": 279274.42, "sem": 155335.26}, {"mes": "2026-06", "com": 258904.92, "sem": 370518.87}, {"mes": "2026-07", "com": 405796.52, "sem": 216569.3}, {"mes": "2026-08", "com": 214138.91, "sem": 452028.72}, {"mes": "2026-09", "com": 178393.28, "sem": 535325.71}, {"mes": "2026-10", "com": 441863.06, "sem": 210184.21}, {"mes": "2026-11", "com": 108753.11, "sem": 387102.42}]}};
+const M = DADOS.mapa, H = DADOS.hist;
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const brl0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+const num = (v, c = 0) => v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const sinal = (v, c = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + num(Math.abs(v), c) + "%";
+const dt = s => s ? s.slice(0, 10).split("-").reverse().join("/") : "—";
+const dm = s => s.slice(8, 10) + "/" + s.slice(5, 7);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = id => document.getElementById(id);
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const nomeMes = m => `${MESES[+m.slice(5, 7) - 1]}/${m.slice(2, 4)}`;
+const dia = s => new Date(s + "T12:00:00");
+const DIA = 864e5;
+
+// cor segue o fornecedor (ordem do código), nunca a posição no ranking
+const FS = M.fornecedores, F = Object.fromEntries(FS.map(f => [f.id, f]));
+const ORDEM = [...FS].map(f => f.id).sort();
+const COR = Object.fromEntries(ORDEM.map((id, i) => [id, `var(--s${i + 1})`]));
+const curto = id => F[id] ? F[id].nome.replace(/ (Ltda|S\.A)\..*$/, "") : id;
+const chip = id => `<span class="ch" style="--c:${COR[id]}">${esc(id)}</span>`;
+const REC = M.cenarios.find(c => c.rec);
+
+// dica ao passar o mouse
+const dica = $("dica");
+document.addEventListener("pointermove", e => {
+  const alvo = e.target.closest("[data-dica]");
+  if (!alvo) { dica.hidden = true; return; }
+  dica.innerHTML = alvo.dataset.dica; dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.min(e.clientX + 14, innerWidth - r.width - 8) + "px";
+  dica.style.top = (e.clientY + 16 + r.height > innerHeight ? e.clientY - r.height - 10 : e.clientY + 16) + "px";
+});
+
+function topo() {
+  $("titulo").textContent = `Cotação ${M.numero}`;
+  $("meta").innerHTML = `Solicitação de <b>${dt(M.data)}</b> · ${esc(M.solicitante)}<br>${M.itens.length} itens · ${FS.length} propostas · gerado em ${esc(DADOS.gerado_em)}`;
+}
+
+function kpis() {
+  const unicos = M.cenarios.filter(c => c.f.length === 1 && !c.atrasos.length).sort((a, b) => a.efetivo - b.efetivo);
+  const papel = M.cenarios.filter(c => c.f.length === 1).sort((a, b) => a.total - b.total)[0];
+  const u = unicos[0];
+  $("kpis").innerHTML = `
+    <div class="kpi destaque"><span class="rotulo">Compra recomendada</span><span class="valor">${brl0.format(REC.total)}</span>
+      <span class="sub">${REC.f.map(curto).join(" + ")}</span></div>
+    <div class="kpi"><span class="rotulo">Custo efetivo</span><span class="valor">${brl0.format(REC.efetivo)}</span>
+      <span class="sub">a valor presente, ${num(DADOS.taxa * 100, 1)}% a.m.</span></div>
+    <div class="kpi" style="--c:var(--ok)"><span class="rotulo">Economia contra um fornecedor só</span>
+      <span class="valor">${u && u !== REC ? brl0.format(u.efetivo - REC.efetivo) : "—"}</span>
+      <span class="sub">${u && u !== REC ? "contra " + esc(curto(u.f[0])) : "recomendado já é um pedido só"}</span></div>
+    <div class="kpi" style="--c:${M.vs_ultimo > 0 ? "var(--warn)" : "var(--ok)"}"><span class="rotulo">Contra o último preço pago</span>
+      <span class="valor">${M.vs_ultimo == null ? "—" : sinal(M.vs_ultimo)}</span><span class="sub">mesmos materiais e quantidades</span></div>
+    <div class="kpi"><span class="rotulo">Aprovação</span><span class="valor">${esc(M.alcada)}</span>
+      <span class="sub">${papel && !papel.rec && papel.atrasos.length ? "menor preço do papel atrasa" : "pela alçada de valor"}</span></div>`;
+  $("texto").textContent = M.texto;
+}
+
+function graficoItens() {
+  $("leg-forn").innerHTML = ORDEM.map(id => `<span><i style="background:${COR[id]}"></i>${esc(curto(id))}</span>`).join("") +
+    `<span><i style="background:transparent;border:2px solid var(--ink)"></i>escolhido</span>`;
+  const linhas = M.itens.map(i => ({ i, pts: ORDEM.filter(id => F[id].linhas[i.c]).map(id => {
+    const l = F[id].linhas[i.c];
+    return { id, p: l.unitario, v: i.ult ? (l.unitario / i.ult.p - 1) * 100 : 0, tarde: F[id].atrasa.includes(i.c) };
+  }) }));
+  const vals = linhas.flatMap(r => r.pts.map(p => p.v)).concat(0);
+  let lo = Math.floor(Math.min(...vals) - 1), hi = Math.ceil(Math.max(...vals) + 1);
+  const W = 620, E = 190, D = 24, LH = 46, T = 24, Hh = T + linhas.length * LH + 8;
+  const x = v => E + (v - lo) / (hi - lo) * (W - E - D);
+  const passo = (hi - lo) > 12 ? 4 : 2;
+  let s = "";
+  for (let t = Math.ceil(lo / passo) * passo; t <= hi; t += passo) {
+    s += `<line class="${t === 0 ? "zero" : "grid"}" x1="${x(t)}" x2="${x(t)}" y1="${T - 6}" y2="${Hh - 6}"/>
+      <text x="${x(t)}" y="${T - 10}" text-anchor="middle" class="num">${t === 0 ? "último" : sinal(t, 0)}</text>`;
+  }
+  linhas.forEach((r, k) => {
+    const y = T + k * LH + LH / 2;
+    s += `<text class="rot" x="0" y="${y - 3}">${esc(r.i.d.length > 28 ? r.i.d.slice(0, 27) + "…" : r.i.d)}</text>
+      <text x="0" y="${y + 12}">${esc(r.i.c)} · ${num(r.i.q)} ${esc(r.i.u)}</text>`;
+    s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y}" y2="${y}"/>`;
+    const falta = ORDEM.filter(id => !F[id].linhas[r.i.c]);
+    r.pts.sort((a, b) => a.v - b.v).forEach((p, j) => {
+      const escolhido = REC.esc[r.i.c] === p.id;
+      const cx = x(p.v), dy = (j - (r.pts.length - 1) / 2) * 0; // mesma linha; o anel e a dica separam
+      s += `<g data-dica="<b>${esc(curto(p.id))}</b><br>${esc(r.i.d)}<br>${brl.format(p.p)} por ${esc(r.i.u)} · ${sinal(p.v)} sobre o último (${r.i.ult ? brl.format(r.i.ult.p) : "—"})${p.tarde ? "<br>chega depois do necessário" : ""}${escolhido ? "<br><b>escolhido</b>" : ""}">
+        ${escolhido ? `<circle cx="${cx}" cy="${y + dy}" r="10" fill="none" stroke="var(--ink)" stroke-width="2"/>` : ""}
+        <circle cx="${cx}" cy="${y + dy}" r="6" fill="${COR[p.id]}" stroke="var(--bg)" stroke-width="2" ${p.tarde ? 'opacity=".45"' : ""}/>
+        <circle class="hit" cx="${cx}" cy="${y + dy}" r="13"/></g>`;
+    });
+    if (falta.length) s += `<text x="${W - D}" y="${y + 18}" text-anchor="end">${falta.map(esc).join(", ")} não cotou</text>`;
+  });
+  $("g-itens").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Preço de cada fornecedor por item, em relação ao último preço pago">${s}</svg>
+    <p class="desc">Bolinha clara: fornecedor que entrega esse item depois da data necessária.</p>`;
+}
+
+function cenarios() {
+  const cs = [...M.cenarios].sort((a, b) => a.atrasos.length - b.atrasos.length || a.efetivo - b.efetivo);
+  const max = Math.max(...cs.map(c => Math.abs(c.efetivo - REC.efetivo)), 1);
+  $("cenarios").innerHTML = cs.map(c => {
+    const d = c.efetivo - REC.efetivo;
+    const info = c.rec ? "recomendado · entrega tudo no prazo" : c.atrasos.length ? `atrasa ${c.atrasos.join(", ")}` : `${brl0.format(c.total)} no total`;
+    return `<div class="cen ${c.rec ? "rec" : ""} ${c.atrasos.length ? "atrasa" : ""}"
+        data-dica="<b>${c.f.map(curto).map(esc).join(" + ")}</b><br>Total ${brl.format(c.total)}<br>Custo efetivo ${brl.format(c.efetivo)}${c.atrasos.length ? "<br>Atrasa " + c.atrasos.join(", ") : ""}">
+      <span class="nome">${c.f.map(chip).join("<span>+</span>")}</span>
+      <span class="v">${c.rec ? "base" : (d < 0 ? "−" : "+") + brl0.format(Math.abs(d))}</span>
+      <span class="trilho"><span class="b" style="width:${c.rec ? 0 : (Math.abs(d) / max * 100).toFixed(1)}%"></span></span>
+      <span class="info">${info}${d < 0 && !c.rec ? ", por isso fica fora mesmo sendo mais barato" : ""}</span></div>`;
+  }).join("");
+}
+
+function graficoPrazo() {
+  const hoje = dia(DADOS.hoje);
+  const necs = [...new Set(M.itens.map(i => i.nec))].sort();
+  const fim = Math.max(...FS.map(f => dia(f.entrega)), ...necs.map(dia)) + 3 * DIA;
+  const W = 560, E = 150, D = 30, LH = 40, T = 34, B = 26, Hh = T + ORDEM.length * LH + B;
+  const x = d => E + (d - hoje) / (fim - hoje) * (W - E - D);
+  let s = "";
+  for (let d = +hoje; d <= fim; d += 7 * DIA) {
+    s += `<line class="grid" x1="${x(d)}" x2="${x(d)}" y1="${T - 8}" y2="${Hh - B}"/>
+      ${d > +hoje ? `<text x="${x(d)}" y="${Hh - B + 16}" text-anchor="middle" class="num">${dm(new Date(d).toISOString())}</text>` : ""}`;
+  }
+  necs.forEach((n, k) => {
+    const its = M.itens.filter(i => i.nec === n).map(i => i.c);
+    const xn = x(dia(n));
+    s += `<line class="alvo" x1="${xn}" x2="${xn}" y1="${T - 8}" y2="${Hh - B}"/>
+      <text x="${xn + 4}" y="${T - 14 - k * 13}" class="alerta">${dm(n)} · ${its.length === M.itens.length ? "todos os itens" : its.join(", ")}</text>`;
+  });
+  ORDEM.forEach((id, k) => {
+    const f = F[id], y = T + k * LH + LH / 2, xe = x(dia(f.entrega));
+    s += `<text class="rot" x="0" y="${y + 4}">${esc(curto(id))}</text>
+      <g data-dica="<b>${esc(curto(id))}</b><br>Entrega em ${f.prazo} dias: ${dt(f.entrega)}${f.atrasa.length ? "<br>Chega depois do necessário: " + f.atrasa.join(", ") : "<br>Entrega tudo a tempo"}">
+      <rect x="${x(hoje)}" y="${y - 5}" width="${xe - x(hoje)}" height="10" rx="5" fill="${COR[id]}"/>
+      <circle cx="${xe}" cy="${y}" r="6" fill="${COR[id]}" stroke="var(--bg)" stroke-width="2"/>
+      <rect class="hit" x="${x(hoje)}" y="${y - 14}" width="${xe - x(hoje) + 14}" height="28"/></g>
+      <text x="${necs.map(n => x(dia(n))).filter(xn => xn > xe && xn - xe < 70).reduce((p, xn) => Math.max(p, xn + 6), xe + 10)}" y="${y + 4}" class="num ${f.atrasa.length ? "alerta" : ""}">${f.prazo} dias${f.atrasa.length ? " · atrasa " + f.atrasa.length : ""}</text>`;
+  });
+  s += `<text x="${x(hoje)}" y="${Hh - B + 16}" text-anchor="middle" class="rot">hoje</text>`;
+  $("g-prazo").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Prazo de entrega de cada fornecedor e data necessária">${s}</svg>`;
+}
+
+function condicoes() {
+  $("desc-vp").textContent = `Cada parcela trazida para hoje com ${num(DADOS.taxa * 100, 1)}% ao mês, o custo do capital de giro da empresa. Quanto mais tarde se paga, menos a proposta custa de verdade.`;
+  $("conds").innerHTML = ORDEM.map(id => {
+    const f = F[id];
+    return `<div class="cond" data-dica="<b>${esc(curto(id))}</b><br>Total ${brl.format(f.total)} em ${esc(f.condicao)}<br>Custo efetivo ${brl.format(f.efetivo)}">
+      ${chip(id)}<span>${esc(f.condicao)}</span><span class="v">${brl.format(100 * f.fator)}</span>
+      <span class="sub">R$ 100 nessa condição valem ${brl.format(100 * f.fator)} hoje · total ${brl0.format(f.total)} vira ${brl0.format(f.efetivo)}${f.frete ? " · frete " + brl0.format(f.frete) : " · frete incluso"}</span></div>`;
+  }).join("");
+}
+
+function mapa() {
+  const th = ORDEM.map(id => `<th class="f"><span class="ch" style="--c:${COR[id]}">${esc(id)}</span><br>${esc(curto(id))}</th>`).join("");
+  const corpo = M.itens.map(i => `<tr>
+      <td>${esc(i.d)}<span class="sub">${esc(i.c)} · precisa em ${dt(i.nec)}${i.est ? ` · estoque ${num(i.est.estoque_atual)} ${esc(i.u)}, mínimo ${num(i.est.estoque_minimo)}` : ""}</span></td>
+      <td class="n">${num(i.q)} ${esc(i.u)}</td>
+      <td class="n">${i.ult ? brl.format(i.ult.p) + `<span class="sub">${dt(i.ult.d)} · ${esc(i.ult.f)}</span>` : "—"}</td>
+      ${ORDEM.map(id => {
+        const f = F[id], l = f.linhas[i.c];
+        if (!l) return `<td class="nao">não cotou</td>`;
+        return `<td class="n ${REC.esc[i.c] === id ? "esc" : ""}">${brl.format(l.unitario)}
+          <span class="sub">${brl0.format(l.total)} no item</span>${f.atrasa.includes(i.c) ? `<span class="tarde">chega ${dt(f.entrega)}</span>` : ""}</td>`;
+      }).join("")}</tr>`).join("");
+  const linha = (rot, fn, cls = "") => `<tr class="${cls}"><td class="rot" colspan="3">${rot}</td>${ORDEM.map(id => `<td class="n">${fn(F[id])}</td>`).join("")}</tr>`;
+  $("mapa").innerHTML = `<thead><tr><th>Material</th><th class="n">Quantidade</th><th class="n">Último preço</th>${th}</tr></thead>
+    <tbody>${corpo}</tbody><tfoot>
+    ${linha("Subtotal dos itens cotados", f => brl.format(f.subtotal))}
+    ${linha("Frete", f => f.frete ? brl.format(f.frete) : "incluso (CIF)")}
+    ${linha("Total da proposta", f => brl.format(f.total), "forte")}
+    ${linha("Custo efetivo (valor presente)", f => brl.format(f.efetivo), "forte")}
+    ${linha("Pendências", f => [f.faltam.length ? `<span class="alerta">não cotou ${f.faltam.join(", ")}</span>` : "",
+      f.atrasa.length ? `<span class="alerta">atrasa ${f.atrasa.join(", ")}</span>` : ""].filter(Boolean).join("<br>") || "nenhuma")}
+    </tfoot>`;
+}
+
+function historico() {
+  const k = H.k;
+  $("kpis-hist").innerHTML = `
+    <div class="kpi"><span class="rotulo">Pedidos com cotação</span><span class="valor">${num(k.pct_cotados, 1)}%</span><span class="sub">${k.processos} de ${k.pedidos} pedidos</span></div>
+    <div class="kpi"><span class="rotulo">Comprado sem cotar</span><span class="valor">${brl0.format(k.valor_sem_cotacao)}</span><span class="sub">${k.pedidos_sem_cotacao} pedidos</span></div>
+    <div class="kpi" style="--c:var(--bad)"><span class="rotulo">Sem cotação, acima do preço da época</span><span class="valor">${brl0.format(k.excesso_sem_cot)}</span><span class="sub">${k.alertas_sem_cot} itens</span></div>
+    <div class="kpi"><span class="rotulo">Pago a mais por prazo</span><span class="valor">${brl0.format(k.premio_prazo)}</span><span class="sub">${k.por_prazo} cotações</span></div>
+    <div class="kpi"><span class="rotulo">Decisões que mudariam</span><span class="valor">${k.mudaria}</span><span class="sub">${brl0.format(k.perda_efetiva)} a valor presente</span></div>`;
+
+  const ms = H.mensal, W = 1000, E = 64, D = 8, T = 10, B = 28, Hh = 230;
+  const max = Math.max(...ms.map(m => m.com + m.sem));
+  const passo = max > 1.2e6 ? 500000 : 250000, topoY = Math.ceil(max / passo) * passo;
+  const y = v => Hh - B - v / topoY * (Hh - B - T), bw = (W - E - D) / ms.length;
+  let s = "";
+  for (let v = 0; v <= topoY; v += passo) s += `<line class="grid" x1="${E}" x2="${W - D}" y1="${y(v)}" y2="${y(v)}"/>
+    <text x="${E - 8}" y="${y(v) + 4}" text-anchor="end" class="num">${v ? num(v / 1e6, 1) + " mi" : "0"}</text>`;
+  ms.forEach((m, i) => {
+    const x0 = E + i * bw + 3, w = bw - 6, pc = m.com + m.sem ? m.com / (m.com + m.sem) * 100 : 0;
+    const yc = y(m.com), ys = y(m.com + m.sem);
+    s += `<g data-dica="<b>${nomeMes(m.mes)}</b><br>Com cotação ${brl0.format(m.com)}<br>Sem cotação ${brl0.format(m.sem)}<br>${num(pc, 0)}% cotado">
+      <rect x="${x0}" y="${yc}" width="${w}" height="${Hh - B - yc}" fill="var(--s1)"/>
+      <rect x="${x0}" y="${ys}" width="${w}" height="${Math.max(0, yc - ys - 2)}" rx="3" fill="var(--s2)"/>
+      <rect class="hit" x="${x0 - 3}" y="${T}" width="${bw}" height="${Hh - B - T}"/></g>`;
+    if (i % 2 === 0 || ms.length < 13) s += `<text x="${x0 + w / 2}" y="${Hh - B + 16}" text-anchor="middle" class="num">${nomeMes(m.mes)}</text>`;
+  });
+  $("g-mensal").innerHTML = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Valor comprado por mês com e sem cotação">${s}</svg>`;
+
+  $("txt-sem").textContent = `Itens comprados sem cotação por um preço mais de ${num(DADOS.tolerancia * 100)}% acima da mediana paga pelo mesmo material em ${DADOS.janela} dias para trás ou para frente. Os ${H.sem_cotacao.length} maiores valores.`;
+  $("sem").innerHTML = `<thead><tr><th>Pedido</th><th>Material</th><th>Fornecedor</th><th class="n">Pago</th><th class="n">Mediana da época</th><th class="n">Acima</th><th class="n">Pago a mais</th></tr></thead>
+    <tbody>${H.sem_cotacao.map(x => `<tr><td class="mono">${esc(x.pedido)}<span class="sub">${dt(x.data)}</span></td>
+      <td>${esc(x.descricao)}<span class="sub">${num(x.quantidade)} ${esc(x.unidade)}</span></td><td>${esc(x.fornecedor_nome)}</td>
+      <td class="n">${brl.format(x.preco)}</td><td class="n">${brl.format(x.referencia)}<span class="sub">${esc(x.ref_pedido)}</span></td>
+      <td class="n alerta">+${num(x.acima_pct, 1)}%</td><td class="n">${brl.format(x.excesso)}</td></tr>`).join("")}</tbody>`;
+  const ds = [...H.decisoes].sort((a, b) => (b.premio_prazo + b.perda_efetiva) - (a.premio_prazo + a.perda_efetiva));
+  $("dec").innerHTML = `<thead><tr><th>Pedido</th><th>Escolhido</th><th>Motivo</th><th class="n">Valor</th><th class="n">Pago a mais por prazo</th><th>Seria melhor a valor presente</th></tr></thead>
+    <tbody>${ds.map(d => `<tr><td class="mono">${esc(d.pedido)}<span class="sub">${dt(d.data)}</span></td>
+      <td>${esc(d.escolhido_nome)}</td><td>${esc(d.motivo)}</td><td class="n">${brl.format(d.valor)}</td>
+      <td class="n">${d.premio_prazo ? brl.format(d.premio_prazo) + `<span class="sub">${d.dias_ganhos} ${d.dias_ganhos === 1 ? "dia" : "dias"} a menos</span>` : "—"}</td>
+      <td>${d.perda_efetiva ? `${esc(d.melhor_efetivo_nome)}<span class="sub">${brl.format(d.perda_efetiva)} a menos a valor presente</span>` : "—"}</td></tr>`).join("")}</tbody>`;
+}
+
+function fornecedores() {
+  let cat = "";
+  $("forn").innerHTML = `<thead><tr><th>Fornecedor</th><th>Condição</th><th class="n">Pedidos</th><th class="n">Comprado</th><th>Pontualidade</th><th class="n">Atraso médio</th><th class="n">Vitória em cotações</th></tr></thead>
+    <tbody>${H.fornecedores.map(s => {
+      const g = s.categoria !== cat ? `<tr><td colspan="7" style="background:var(--soft);font-weight:600;font-size:12px;color:var(--muted)">${esc(s.categoria)}</td></tr>` : "";
+      cat = s.categoria;
+      const p = s.pontualidade, c = p == null ? "var(--na)" : p < 80 ? "var(--bad)" : p < 90 ? "var(--warn)" : "var(--accent)";
+      return g + `<tr><td>${esc(s.nome)}<span class="sub">${esc(s.id)} · ${esc(s.cidade)}</span></td><td>${esc(s.condicao)}</td>
+        <td class="n">${s.pedidos}</td><td class="n">${brl0.format(s.valor)}</td>
+        <td><span class="barra" style="--c:${c}"><span class="t"><i style="width:${p ?? 0}%"></i></span><span class="mono">${p == null ? "—" : num(p, 0) + "%"}</span></span>
+          <span class="sub">${s.atrasos} de ${s.entregas} entregas atrasadas</span></td>
+        <td class="n">${s.atrasos ? num(s.atraso_medio, 1) + " dias" : "—"}</td>
+        <td class="n">${s.cotou ? `${s.venceu} de ${s.cotou}<span class="sub">${num(s.taxa_vitoria, 0)}%</span>` : "não cotou"}</td></tr>`;
+    }).join("")}</tbody>`;
+}
+
+const ABAS = ["mapa", "hist", "forn"];
+function abrir(nome) {
+  ABAS.forEach(a => { $("aba-" + a).setAttribute("aria-selected", String(a === nome)); $("sec-" + a).hidden = a !== nome; });
+}
+document.querySelector(".abas").addEventListener("click", e => { const b = e.target.closest(".aba"); if (b) abrir(b.id.slice(4)); });
+topo(); kpis(); graficoItens(); cenarios(); graficoPrazo(); condicoes(); mapa(); historico(); fornecedores(); abrir("mapa");
+</script>

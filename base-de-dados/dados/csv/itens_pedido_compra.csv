@@ -1,0 +1,513 @@
+﻿numero_pedido,item,material_codigo,descricao,unidade,quantidade,preco_unitario,valor_total
+PC-25-0001,1,M002,"Chapa aço carbono 4,75 mm",kg,5350,8.62,46117.0
+PC-25-0001,2,M005,Perfil U enrijecido 100 mm,kg,3800,9.16,34808.0
+PC-25-0001,3,M008,"Barra redonda SAE 1045 2""",kg,2250,11.93,26842.5
+PC-25-0002,1,M003,"Chapa aço carbono 6,3 mm",kg,650,8.0,5200.0
+PC-25-0002,2,M031,Chapa perfurada para peneira 3 mm,m²,32,202.48,6479.36
+PC-25-0003,1,M022,Parafuso sextavado zincado (sortido),kg,1600,23.21,37136.0
+PC-25-0004,1,M006,"Cantoneira 2"" x 3/16""",kg,2650,8.34,22101.0
+PC-25-0005,1,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,3050,14.89,45414.5
+PC-25-0006,1,M007,"Tubo aço carbono 6""",m,25,160.15,4003.75
+PC-25-0006,2,M031,Chapa perfurada para peneira 3 mm,m²,17,203.83,3465.11
+PC-25-0007,1,M022,Parafuso sextavado zincado (sortido),kg,3150,25.27,79600.5
+PC-25-0008,1,M026,Célula de carga 1.000 kg,un,4,939.07,3756.28
+PC-25-0008,2,M028,CLP compacto,un,8,3737.1,29896.8
+PC-25-0009,1,M026,Célula de carga 1.000 kg,un,8,1002.77,8022.16
+PC-25-0009,2,M029,Cabo PP 4 x 4 mm²,m,140,18.93,2650.2
+PC-25-0010,1,M008,"Barra redonda SAE 1045 2""",kg,2350,11.88,27918.0
+PC-25-0011,1,M008,"Barra redonda SAE 1045 2""",kg,4700,10.87,51089.0
+PC-25-0012,1,M019,Tinta esmalte sintético verde,L,36,36.97,1330.92
+PC-25-0012,2,M021,Thinner,L,18,15.57,280.26
+PC-25-0012,3,M020,Primer anticorrosivo,L,54,28.22,1523.88
+PC-25-0013,1,M009,Motor elétrico trifásico 2 cv,un,8,1534.28,12274.24
+PC-25-0013,2,M010,Motor elétrico trifásico 5 cv,un,12,2486.6,29839.2
+PC-25-0014,1,M003,"Chapa aço carbono 6,3 mm",kg,1400,8.54,11956.0
+PC-25-0014,2,M006,"Cantoneira 2"" x 3/16""",kg,4550,8.65,39357.5
+PC-25-0014,3,M008,"Barra redonda SAE 1045 2""",kg,1200,11.53,13836.0
+PC-25-0014,4,M001,Chapa aço carbono 3 mm,kg,4050,8.13,32926.5
+PC-25-0015,1,M007,"Tubo aço carbono 6""",m,165,164.96,27218.4
+PC-25-0015,2,M001,Chapa aço carbono 3 mm,kg,1050,7.9,8295.0
+PC-25-0016,1,M014,Rolamento autocompensador 22210,un,11,356.0,3916.0
+PC-25-0016,2,M017,"Caneca plástica 6""",un,9,16.86,151.74
+PC-25-0016,3,M032,Martelo temperado para moinho,un,11,35.6,391.6
+PC-25-0016,4,M018,Correia em V B-62,un,3,43.09,129.27
+PC-25-0017,1,M017,"Caneca plástica 6""",un,2,17.99,35.98
+PC-25-0017,2,M016,"Correia para elevador 6"" lona",m,155,184.93,28664.15
+PC-25-0017,3,M032,Martelo temperado para moinho,un,6,37.98,227.88
+PC-25-0017,4,M014,Rolamento autocompensador 22210,un,4,379.85,1519.4
+PC-25-0018,1,M016,"Correia para elevador 6"" lona",m,115,187.19,21526.85
+PC-25-0018,2,M018,Correia em V B-62,un,1,46.55,46.55
+PC-25-0018,3,M017,"Caneca plástica 6""",un,6,18.21,109.26
+PC-25-0018,4,M032,Martelo temperado para moinho,un,4,38.45,153.8
+PC-25-0019,1,M010,Motor elétrico trifásico 5 cv,un,6,2434.68,14608.08
+PC-25-0019,2,M012,Motor elétrico trifásico 30 cv,un,2,10153.12,20306.24
+PC-25-0019,3,M011,Motor elétrico trifásico 15 cv,un,3,5801.78,17405.34
+PC-25-0020,1,M016,"Correia para elevador 6"" lona",m,85,188.17,15994.45
+PC-25-0021,1,M031,Chapa perfurada para peneira 3 mm,m²,27,206.58,5577.66
+PC-25-0021,2,M008,"Barra redonda SAE 1045 2""",kg,3050,11.02,33611.0
+PC-25-0021,3,M005,Perfil U enrijecido 100 mm,kg,3750,8.46,31725.0
+PC-25-0022,1,M024,Gás de solda (mistura argônio/CO2),m³,10,30.64,306.4
+PC-25-0023,1,M010,Motor elétrico trifásico 5 cv,un,8,2364.91,18919.28
+PC-25-0024,1,M020,Primer anticorrosivo,L,180,27.69,4984.2
+PC-25-0025,1,M003,"Chapa aço carbono 6,3 mm",kg,3150,8.46,26649.0
+PC-25-0025,2,M001,Chapa aço carbono 3 mm,kg,4400,8.05,35420.0
+PC-25-0026,1,M016,"Correia para elevador 6"" lona",m,200,181.64,36328.0
+PC-25-0026,2,M018,Correia em V B-62,un,1,45.16,45.16
+PC-25-0027,1,M002,"Chapa aço carbono 4,75 mm",kg,1450,8.1,11745.0
+PC-25-0028,1,M028,CLP compacto,un,6,3904.39,23426.34
+PC-25-0028,2,M029,Cabo PP 4 x 4 mm²,m,35,18.52,648.2
+PC-25-0028,3,M030,Contator 25 A,un,12,165.19,1982.28
+PC-25-0028,4,M027,Inversor de frequência 15 cv,un,9,4204.73,37842.57
+PC-25-0029,1,M026,Célula de carga 1.000 kg,un,1,1009.1,1009.1
+PC-25-0029,2,M028,CLP compacto,un,11,4015.82,44174.02
+PC-25-0029,3,M030,Contator 25 A,un,2,169.9,339.8
+PC-25-0030,1,M004,Chapa aço inox 304 2 mm,kg,2850,32.15,91627.5
+PC-25-0031,1,M017,"Caneca plástica 6""",un,7,19.21,134.47
+PC-25-0031,2,M032,Martelo temperado para moinho,un,2,40.55,81.1
+PC-25-0032,1,M030,Contator 25 A,un,9,157.96,1421.64
+PC-25-0032,2,M027,Inversor de frequência 15 cv,un,9,4020.79,36187.11
+PC-25-0032,3,M029,Cabo PP 4 x 4 mm²,m,125,17.71,2213.75
+PC-25-0033,1,M002,"Chapa aço carbono 4,75 mm",kg,3750,8.05,30187.5
+PC-25-0033,2,M007,"Tubo aço carbono 6""",m,60,163.9,9834.0
+PC-25-0033,3,M031,Chapa perfurada para peneira 3 mm,m²,12,208.6,2503.2
+PC-25-0033,4,M003,"Chapa aço carbono 6,3 mm",kg,3700,8.24,30488.0
+PC-25-0034,1,M031,Chapa perfurada para peneira 3 mm,m²,11,213.8,2351.8
+PC-25-0034,2,M007,"Tubo aço carbono 6""",m,85,167.99,14279.15
+PC-25-0034,3,M004,Chapa aço inox 304 2 mm,kg,1150,32.58,37467.0
+PC-25-0034,4,M001,Chapa aço carbono 3 mm,kg,5150,8.04,41406.0
+PC-25-0035,1,M006,"Cantoneira 2"" x 3/16""",kg,4400,9.03,39732.0
+PC-25-0035,2,M007,"Tubo aço carbono 6""",m,40,177.4,7096.0
+PC-25-0035,3,M002,"Chapa aço carbono 4,75 mm",kg,500,8.71,4355.0
+PC-25-0035,4,M008,"Barra redonda SAE 1045 2""",kg,4400,12.04,52976.0
+PC-25-0036,1,M019,Tinta esmalte sintético verde,L,180,36.0,6480.0
+PC-25-0036,2,M020,Primer anticorrosivo,L,18,27.47,494.46
+PC-25-0036,3,M021,Thinner,L,54,15.16,818.64
+PC-25-0037,1,M001,Chapa aço carbono 3 mm,kg,4750,8.47,40232.5
+PC-25-0037,2,M005,Perfil U enrijecido 100 mm,kg,3050,9.23,28151.5
+PC-25-0037,3,M031,Chapa perfurada para peneira 3 mm,m²,30,225.27,6758.1
+PC-25-0037,4,M006,"Cantoneira 2"" x 3/16""",kg,4300,9.01,38743.0
+PC-25-0038,1,M030,Contator 25 A,un,8,163.5,1308.0
+PC-25-0039,1,M007,"Tubo aço carbono 6""",m,190,163.37,31040.3
+PC-25-0040,1,M011,Motor elétrico trifásico 15 cv,un,5,5970.69,29853.45
+PC-25-0040,2,M012,Motor elétrico trifásico 30 cv,un,4,10448.71,41794.84
+PC-25-0041,1,M007,"Tubo aço carbono 6""",m,155,168.84,26170.2
+PC-25-0041,2,M006,"Cantoneira 2"" x 3/16""",kg,1650,8.6,14190.0
+PC-25-0041,3,M031,Chapa perfurada para peneira 3 mm,m²,30,214.89,6446.7
+PC-25-0041,4,M004,Chapa aço inox 304 2 mm,kg,1650,32.75,54037.5
+PC-25-0042,1,M020,Primer anticorrosivo,L,108,28.73,3102.84
+PC-25-0042,2,M021,Thinner,L,18,15.85,285.3
+PC-25-0042,3,M019,Tinta esmalte sintético verde,L,36,37.65,1355.4
+PC-25-0043,1,M001,Chapa aço carbono 3 mm,kg,500,7.52,3760.0
+PC-25-0043,2,M003,"Chapa aço carbono 6,3 mm",kg,1050,7.9,8295.0
+PC-25-0043,3,M007,"Tubo aço carbono 6""",m,25,157.09,3927.25
+PC-25-0043,4,M002,"Chapa aço carbono 4,75 mm",kg,1250,7.71,9637.5
+PC-25-0044,1,M003,"Chapa aço carbono 6,3 mm",kg,2250,7.89,17752.5
+PC-25-0044,2,M004,Chapa aço inox 304 2 mm,kg,2450,30.42,74529.0
+PC-25-0044,3,M002,"Chapa aço carbono 4,75 mm",kg,2000,7.7,15400.0
+PC-25-0045,1,M003,"Chapa aço carbono 6,3 mm",kg,2250,8.15,18337.5
+PC-25-0045,2,M008,"Barra redonda SAE 1045 2""",kg,2550,11.0,28050.0
+PC-25-0046,1,M029,Cabo PP 4 x 4 mm²,m,180,19.65,3537.0
+PC-25-0046,2,M030,Contator 25 A,un,9,175.24,1577.16
+PC-25-0047,1,M022,Parafuso sextavado zincado (sortido),kg,5950,25.36,150892.0
+PC-25-0048,1,M025,"Disco de corte 7""",un,7,6.53,45.71
+PC-25-0048,2,M024,Gás de solda (mistura argônio/CO2),m³,30,30.29,908.7
+PC-25-0048,3,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,1300,13.73,17849.0
+PC-25-0049,1,M004,Chapa aço inox 304 2 mm,kg,3000,33.99,101970.0
+PC-25-0049,2,M002,"Chapa aço carbono 4,75 mm",kg,1800,8.6,15480.0
+PC-25-0049,3,M001,Chapa aço carbono 3 mm,kg,850,8.39,7131.5
+PC-25-0050,1,M004,Chapa aço inox 304 2 mm,kg,1050,31.17,32728.5
+PC-25-0050,2,M001,Chapa aço carbono 3 mm,kg,1850,7.7,14245.0
+PC-25-0051,1,M019,Tinta esmalte sintético verde,L,36,40.74,1466.64
+PC-25-0051,2,M021,Thinner,L,36,17.15,617.4
+PC-25-0051,3,M020,Primer anticorrosivo,L,108,31.09,3357.72
+PC-25-0052,1,M031,Chapa perfurada para peneira 3 mm,m²,23,219.01,5037.23
+PC-25-0053,1,M025,"Disco de corte 7""",un,2,7.16,14.32
+PC-25-0054,1,M022,Parafuso sextavado zincado (sortido),kg,1350,25.8,34830.0
+PC-25-0055,1,M011,Motor elétrico trifásico 15 cv,un,10,5597.45,55974.5
+PC-25-0055,2,M009,Motor elétrico trifásico 2 cv,un,1,1449.34,1449.34
+PC-25-0055,3,M012,Motor elétrico trifásico 30 cv,un,11,9795.54,107750.94
+PC-25-0055,4,M013,Motorredutor 3 cv,un,4,4298.05,17192.2
+PC-25-0056,1,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,5100,15.23,77673.0
+PC-25-0057,1,M007,"Tubo aço carbono 6""",m,200,165.66,33132.0
+PC-25-0057,2,M006,"Cantoneira 2"" x 3/16""",kg,4500,8.43,37935.0
+PC-25-0057,3,M005,Perfil U enrijecido 100 mm,kg,5100,8.63,44013.0
+PC-25-0057,4,M004,Chapa aço inox 304 2 mm,kg,2250,32.13,72292.5
+PC-25-0058,1,M010,Motor elétrico trifásico 5 cv,un,5,2500.0,12500.0
+PC-25-0058,2,M011,Motor elétrico trifásico 15 cv,un,2,5957.45,11914.9
+PC-25-0059,1,M030,Contator 25 A,un,9,169.77,1527.93
+PC-25-0059,2,M026,Célula de carga 1.000 kg,un,4,1008.31,4033.24
+PC-25-0059,3,M028,CLP compacto,un,4,4012.68,16050.72
+PC-25-0060,1,M026,Célula de carga 1.000 kg,un,8,1008.66,8069.28
+PC-25-0061,1,M021,Thinner,L,54,17.13,925.02
+PC-25-0061,2,M019,Tinta esmalte sintético verde,L,180,40.69,7324.2
+PC-25-0062,1,M026,Célula de carga 1.000 kg,un,12,1020.92,12251.04
+PC-25-0062,2,M029,Cabo PP 4 x 4 mm²,m,140,19.27,2697.8
+PC-25-0062,3,M028,CLP compacto,un,4,4062.86,16251.44
+PC-25-0062,4,M030,Contator 25 A,un,3,171.89,515.67
+PC-25-0063,1,M004,Chapa aço inox 304 2 mm,kg,5750,32.33,185897.5
+PC-25-0063,2,M001,Chapa aço carbono 3 mm,kg,5850,7.98,46683.0
+PC-25-0063,3,M003,"Chapa aço carbono 6,3 mm",kg,4100,8.39,34399.0
+PC-25-0063,4,M006,"Cantoneira 2"" x 3/16""",kg,5700,8.49,48393.0
+PC-25-0064,1,M022,Parafuso sextavado zincado (sortido),kg,3700,23.62,87394.0
+PC-25-0065,1,M013,Motorredutor 3 cv,un,1,4405.84,4405.84
+PC-25-0066,1,M013,Motorredutor 3 cv,un,1,4695.36,4695.36
+PC-25-0067,1,M002,"Chapa aço carbono 4,75 mm",kg,1950,8.32,16224.0
+PC-25-0068,1,M008,"Barra redonda SAE 1045 2""",kg,2150,12.24,26316.0
+PC-25-0068,2,M003,"Chapa aço carbono 6,3 mm",kg,4800,9.07,43536.0
+PC-25-0068,3,M006,"Cantoneira 2"" x 3/16""",kg,750,9.18,6885.0
+PC-25-0069,1,M031,Chapa perfurada para peneira 3 mm,m²,31,214.65,6654.15
+PC-25-0069,2,M004,Chapa aço inox 304 2 mm,kg,5450,32.71,178269.5
+PC-25-0069,3,M002,"Chapa aço carbono 4,75 mm",kg,3150,8.28,26082.0
+PC-25-0069,4,M003,"Chapa aço carbono 6,3 mm",kg,3100,8.48,26288.0
+PC-25-0070,1,M001,Chapa aço carbono 3 mm,kg,4200,8.41,35322.0
+PC-25-0070,2,M031,Chapa perfurada para peneira 3 mm,m²,28,223.57,6259.96
+PC-25-0070,3,M006,"Cantoneira 2"" x 3/16""",kg,5850,8.94,52299.0
+PC-25-0070,4,M007,"Tubo aço carbono 6""",m,85,175.66,14931.1
+PC-25-0071,1,M026,Célula de carga 1.000 kg,un,10,978.39,9783.9
+PC-25-0071,2,M027,Inversor de frequência 15 cv,un,5,4193.09,20965.45
+PC-25-0071,3,M029,Cabo PP 4 x 4 mm²,m,170,18.47,3139.9
+PC-25-0072,1,M008,"Barra redonda SAE 1045 2""",kg,3150,12.16,38304.0
+PC-25-0072,2,M001,Chapa aço carbono 3 mm,kg,700,8.58,6006.0
+PC-25-0072,3,M031,Chapa perfurada para peneira 3 mm,m²,22,228.07,5017.54
+PC-25-0072,4,M003,"Chapa aço carbono 6,3 mm",kg,1400,9.01,12614.0
+PC-25-0073,1,M031,Chapa perfurada para peneira 3 mm,m²,35,207.61,7266.35
+PC-25-0074,1,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,5200,14.27,74204.0
+PC-25-0074,2,M025,"Disco de corte 7""",un,3,6.79,20.37
+PC-25-0075,1,M009,Motor elétrico trifásico 2 cv,un,9,1527.88,13750.92
+PC-25-0075,2,M011,Motor elétrico trifásico 15 cv,un,2,5900.79,11801.58
+PC-25-0076,1,M014,Rolamento autocompensador 22210,un,12,380.37,4564.44
+PC-25-0076,2,M017,"Caneca plástica 6""",un,10,18.02,180.2
+PC-25-0077,1,M019,Tinta esmalte sintético verde,L,180,38.05,6849.0
+PC-25-0078,1,M031,Chapa perfurada para peneira 3 mm,m²,16,214.35,3429.6
+PC-25-0078,2,M008,"Barra redonda SAE 1045 2""",kg,5900,11.43,67437.0
+PC-25-0078,3,M004,Chapa aço inox 304 2 mm,kg,4600,32.66,150236.0
+PC-25-0079,1,M009,Motor elétrico trifásico 2 cv,un,4,1549.18,6196.72
+PC-25-0080,1,M021,Thinner,L,54,15.48,835.92
+PC-25-0080,2,M020,Primer anticorrosivo,L,180,28.06,5050.8
+PC-25-0081,1,M012,Motor elétrico trifásico 30 cv,un,5,10696.08,53480.4
+PC-25-0082,1,M003,"Chapa aço carbono 6,3 mm",kg,5950,9.09,54085.5
+PC-25-0083,1,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,2700,15.34,41418.0
+PC-25-0083,2,M025,"Disco de corte 7""",un,12,7.3,87.6
+PC-25-0083,3,M024,Gás de solda (mistura argônio/CO2),m³,60,33.86,2031.6
+PC-25-0084,1,M003,"Chapa aço carbono 6,3 mm",kg,5650,8.2,46330.0
+PC-25-0084,2,M031,Chapa perfurada para peneira 3 mm,m²,13,207.44,2696.72
+PC-25-0084,3,M001,Chapa aço carbono 3 mm,kg,650,7.8,5070.0
+PC-25-0085,1,M018,Correia em V B-62,un,1,48.29,48.29
+PC-25-0085,2,M032,Martelo temperado para moinho,un,10,39.89,398.9
+PC-25-0085,3,M017,"Caneca plástica 6""",un,9,18.89,170.01
+PC-25-0086,1,M022,Parafuso sextavado zincado (sortido),kg,4950,24.77,122611.5
+PC-25-0087,1,M008,"Barra redonda SAE 1045 2""",kg,4200,11.38,47796.0
+PC-25-0087,2,M004,Chapa aço inox 304 2 mm,kg,1650,32.5,53625.0
+PC-25-0087,3,M002,"Chapa aço carbono 4,75 mm",kg,2900,8.23,23867.0
+PC-25-0087,4,M031,Chapa perfurada para peneira 3 mm,m²,39,213.29,8318.31
+PC-25-0088,1,M027,Inversor de frequência 15 cv,un,10,4441.85,44418.5
+PC-25-0088,2,M029,Cabo PP 4 x 4 mm²,m,170,19.57,3326.9
+PC-25-0088,3,M028,CLP compacto,un,11,4124.57,45370.27
+PC-25-0089,1,M007,"Tubo aço carbono 6""",m,160,166.77,26683.2
+PC-25-0089,2,M006,"Cantoneira 2"" x 3/16""",kg,4300,8.49,36507.0
+PC-25-0089,3,M004,Chapa aço inox 304 2 mm,kg,900,32.34,29106.0
+PC-25-0090,1,M012,Motor elétrico trifásico 30 cv,un,9,10433.6,93902.4
+PC-25-0090,2,M011,Motor elétrico trifásico 15 cv,un,9,5962.05,53658.45
+PC-25-0090,3,M010,Motor elétrico trifásico 5 cv,un,8,2501.93,20015.44
+PC-25-0090,4,M009,Motor elétrico trifásico 2 cv,un,4,1543.75,6175.0
+PC-25-0091,1,M003,"Chapa aço carbono 6,3 mm",kg,2300,8.55,19665.0
+PC-25-0091,2,M006,"Cantoneira 2"" x 3/16""",kg,5350,8.65,46277.5
+PC-25-0091,3,M008,"Barra redonda SAE 1045 2""",kg,950,11.54,10963.0
+PC-25-0092,1,M004,Chapa aço inox 304 2 mm,kg,2750,32.99,90722.5
+PC-25-0092,2,M007,"Tubo aço carbono 6""",m,100,170.08,17008.0
+PC-25-0093,1,M007,"Tubo aço carbono 6""",m,60,179.47,10768.2
+PC-25-0093,2,M006,"Cantoneira 2"" x 3/16""",kg,2550,9.14,23307.0
+PC-25-0093,3,M031,Chapa perfurada para peneira 3 mm,m²,40,228.42,9136.8
+PC-25-0094,1,M008,"Barra redonda SAE 1045 2""",kg,5600,11.21,62776.0
+PC-25-0094,2,M003,"Chapa aço carbono 6,3 mm",kg,2150,8.31,17866.5
+PC-25-0095,1,M018,Correia em V B-62,un,11,45.42,499.62
+PC-25-0095,2,M015,Mancal com rolamento UCP 210,un,4,143.16,572.64
+PC-25-0096,1,M020,Primer anticorrosivo,L,18,32.66,587.88
+PC-25-0096,2,M021,Thinner,L,18,18.02,324.36
+PC-25-0096,3,M019,Tinta esmalte sintético verde,L,108,42.79,4621.32
+PC-25-0097,1,M013,Motorredutor 3 cv,un,1,4286.77,4286.77
+PC-25-0098,1,M004,Chapa aço inox 304 2 mm,kg,5800,31.92,185136.0
+PC-25-0099,1,M013,Motorredutor 3 cv,un,9,4380.49,39424.41
+PC-25-0099,2,M011,Motor elétrico trifásico 15 cv,un,6,5704.82,34228.92
+PC-25-0099,3,M010,Motor elétrico trifásico 5 cv,un,3,2393.99,7181.97
+PC-25-0100,1,M005,Perfil U enrijecido 100 mm,kg,2700,9.28,25056.0
+PC-25-0100,2,M006,"Cantoneira 2"" x 3/16""",kg,2750,9.06,24915.0
+PC-25-0100,3,M003,"Chapa aço carbono 6,3 mm",kg,2200,8.95,19690.0
+PC-25-0101,1,M004,Chapa aço inox 304 2 mm,kg,3600,34.12,122832.0
+PC-25-0101,2,M002,"Chapa aço carbono 4,75 mm",kg,4200,8.64,36288.0
+PC-25-0101,3,M007,"Tubo aço carbono 6""",m,160,175.93,28148.8
+PC-25-0101,4,M003,"Chapa aço carbono 6,3 mm",kg,2050,8.85,18142.5
+PC-25-0102,1,M022,Parafuso sextavado zincado (sortido),kg,2500,24.63,61575.0
+PC-25-0103,1,M029,Cabo PP 4 x 4 mm²,m,115,19.42,2233.3
+PC-25-0104,1,M002,"Chapa aço carbono 4,75 mm",kg,2300,8.19,18837.0
+PC-25-0104,2,M031,Chapa perfurada para peneira 3 mm,m²,40,212.27,8490.8
+PC-25-0105,1,M011,Motor elétrico trifásico 15 cv,un,8,5575.25,44602.0
+PC-25-0105,2,M013,Motorredutor 3 cv,un,9,4281.0,38529.0
+PC-25-0105,3,M010,Motor elétrico trifásico 5 cv,un,6,2339.61,14037.66
+PC-25-0106,1,M018,Correia em V B-62,un,5,46.87,234.35
+PC-25-0106,2,M017,"Caneca plástica 6""",un,10,18.34,183.4
+PC-25-0106,3,M015,Mancal com rolamento UCP 210,un,7,147.73,1034.11
+PC-25-0106,4,M032,Martelo temperado para moinho,un,1,38.72,38.72
+PC-25-0107,1,M029,Cabo PP 4 x 4 mm²,m,135,19.53,2636.55
+PC-25-0107,2,M027,Inversor de frequência 15 cv,un,5,4434.11,22170.55
+PC-25-0107,3,M028,CLP compacto,un,11,4117.39,45291.29
+PC-25-0108,1,M002,"Chapa aço carbono 4,75 mm",kg,5750,8.92,51290.0
+PC-25-0108,2,M006,"Cantoneira 2"" x 3/16""",kg,5600,9.25,51800.0
+PC-25-0108,3,M003,"Chapa aço carbono 6,3 mm",kg,4200,9.14,38388.0
+PC-25-0108,4,M031,Chapa perfurada para peneira 3 mm,m²,25,231.13,5778.25
+PC-25-0109,1,M014,Rolamento autocompensador 22210,un,5,383.56,1917.8
+PC-25-0109,2,M018,Correia em V B-62,un,2,46.43,92.86
+PC-25-0110,1,M008,"Barra redonda SAE 1045 2""",kg,3000,12.41,37230.0
+PC-25-0110,2,M001,Chapa aço carbono 3 mm,kg,5500,8.75,48125.0
+PC-25-0110,3,M004,Chapa aço inox 304 2 mm,kg,2800,35.45,99260.0
+PC-25-0111,1,M027,Inversor de frequência 15 cv,un,5,4452.73,22263.65
+PC-25-0111,2,M029,Cabo PP 4 x 4 mm²,m,20,19.61,392.2
+PC-25-0111,3,M028,CLP compacto,un,1,4134.68,4134.68
+PC-26-0001,1,M016,"Correia para elevador 6"" lona",m,55,186.0,10230.0
+PC-26-0001,2,M015,Mancal com rolamento UCP 210,un,9,145.78,1312.02
+PC-26-0002,1,M001,Chapa aço carbono 3 mm,kg,4750,8.02,38095.0
+PC-26-0002,2,M007,"Tubo aço carbono 6""",m,175,167.6,29330.0
+PC-26-0003,1,M022,Parafuso sextavado zincado (sortido),kg,4750,25.89,122977.5
+PC-26-0004,1,M016,"Correia para elevador 6"" lona",m,190,200.13,38024.7
+PC-26-0004,2,M018,Correia em V B-62,un,12,49.76,597.12
+PC-26-0004,3,M017,"Caneca plástica 6""",un,2,19.47,38.94
+PC-26-0004,4,M032,Martelo temperado para moinho,un,6,41.11,246.66
+PC-26-0005,1,M029,Cabo PP 4 x 4 mm²,m,175,19.15,3351.25
+PC-26-0005,2,M027,Inversor de frequência 15 cv,un,3,4348.03,13044.09
+PC-26-0005,3,M026,Célula de carga 1.000 kg,un,10,1014.54,10145.4
+PC-26-0005,4,M028,CLP compacto,un,10,4037.46,40374.6
+PC-26-0006,1,M007,"Tubo aço carbono 6""",m,180,173.07,31152.6
+PC-26-0007,1,M012,Motor elétrico trifásico 30 cv,un,6,10935.98,65615.88
+PC-26-0007,2,M011,Motor elétrico trifásico 15 cv,un,8,6249.13,49993.04
+PC-26-0007,3,M013,Motorredutor 3 cv,un,2,4798.44,9596.88
+PC-26-0007,4,M009,Motor elétrico trifásico 2 cv,un,6,1618.08,9708.48
+PC-26-0008,1,M004,Chapa aço inox 304 2 mm,kg,550,34.99,19244.5
+PC-26-0008,2,M031,Chapa perfurada para peneira 3 mm,m²,29,229.64,6659.56
+PC-26-0008,3,M008,"Barra redonda SAE 1045 2""",kg,2100,12.25,25725.0
+PC-26-0008,4,M005,Perfil U enrijecido 100 mm,kg,4950,9.4,46530.0
+PC-26-0009,1,M008,"Barra redonda SAE 1045 2""",kg,5350,12.14,64949.0
+PC-26-0009,2,M031,Chapa perfurada para peneira 3 mm,m²,8,227.7,1821.6
+PC-26-0009,3,M004,Chapa aço inox 304 2 mm,kg,1100,34.7,38170.0
+PC-26-0009,4,M005,Perfil U enrijecido 100 mm,kg,5700,9.32,53124.0
+PC-26-0010,1,M007,"Tubo aço carbono 6""",m,160,173.76,27801.6
+PC-26-0011,1,M019,Tinta esmalte sintético verde,L,180,38.44,6919.2
+PC-26-0012,1,M031,Chapa perfurada para peneira 3 mm,m²,17,220.65,3751.05
+PC-26-0013,1,M002,"Chapa aço carbono 4,75 mm",kg,3200,8.59,27488.0
+PC-26-0013,2,M005,Perfil U enrijecido 100 mm,kg,950,9.11,8654.5
+PC-26-0014,1,M005,Perfil U enrijecido 100 mm,kg,1350,9.35,12622.5
+PC-26-0014,2,M004,Chapa aço inox 304 2 mm,kg,5900,34.79,205261.0
+PC-26-0014,3,M007,"Tubo aço carbono 6""",m,175,179.38,31391.5
+PC-26-0014,4,M002,"Chapa aço carbono 4,75 mm",kg,1750,8.81,15417.5
+PC-26-0015,1,M025,"Disco de corte 7""",un,9,7.43,66.87
+PC-26-0015,2,M024,Gás de solda (mistura argônio/CO2),m³,60,34.47,2068.2
+PC-26-0016,1,M028,CLP compacto,un,1,4083.31,4083.31
+PC-26-0017,1,M025,"Disco de corte 7""",un,10,7.15,71.5
+PC-26-0017,2,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,2950,15.02,44309.0
+PC-26-0017,3,M024,Gás de solda (mistura argônio/CO2),m³,10,33.15,331.5
+PC-26-0018,1,M024,Gás de solda (mistura argônio/CO2),m³,50,33.34,1667.0
+PC-26-0018,2,M025,"Disco de corte 7""",un,8,7.19,57.52
+PC-26-0018,3,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,5950,15.11,89904.5
+PC-26-0019,1,M018,Correia em V B-62,un,6,48.24,289.44
+PC-26-0019,2,M032,Martelo temperado para moinho,un,6,39.85,239.1
+PC-26-0020,1,M011,Motor elétrico trifásico 15 cv,un,7,5983.63,41885.41
+PC-26-0020,2,M010,Motor elétrico trifásico 5 cv,un,12,2510.99,30131.88
+PC-26-0020,3,M013,Motorredutor 3 cv,un,6,4594.57,27567.42
+PC-26-0021,1,M008,"Barra redonda SAE 1045 2""",kg,4400,11.84,52096.0
+PC-26-0021,2,M001,Chapa aço carbono 3 mm,kg,4200,8.35,35070.0
+PC-26-0022,1,M003,"Chapa aço carbono 6,3 mm",kg,1650,9.43,15559.5
+PC-26-0022,2,M031,Chapa perfurada para peneira 3 mm,m²,40,238.66,9546.4
+PC-26-0023,1,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,5250,14.57,76492.5
+PC-26-0024,1,M022,Parafuso sextavado zincado (sortido),kg,3700,25.57,94609.0
+PC-26-0025,1,M003,"Chapa aço carbono 6,3 mm",kg,3700,8.45,31265.0
+PC-26-0025,2,M007,"Tubo aço carbono 6""",m,70,167.96,11757.2
+PC-26-0025,3,M002,"Chapa aço carbono 4,75 mm",kg,3900,8.25,32175.0
+PC-26-0025,4,M031,Chapa perfurada para peneira 3 mm,m²,19,213.76,4061.44
+PC-26-0026,1,M026,Célula de carga 1.000 kg,un,6,1064.58,6387.48
+PC-26-0026,2,M028,CLP compacto,un,6,4236.61,25419.66
+PC-26-0026,3,M030,Contator 25 A,un,12,179.24,2150.88
+PC-26-0026,4,M029,Cabo PP 4 x 4 mm²,m,65,20.1,1306.5
+PC-26-0027,1,M006,"Cantoneira 2"" x 3/16""",kg,1250,9.52,11900.0
+PC-26-0028,1,M002,"Chapa aço carbono 4,75 mm",kg,5100,9.38,47838.0
+PC-26-0028,2,M004,Chapa aço inox 304 2 mm,kg,1150,37.04,42596.0
+PC-26-0028,3,M031,Chapa perfurada para peneira 3 mm,m²,27,243.07,6562.89
+PC-26-0029,1,M005,Perfil U enrijecido 100 mm,kg,5050,9.44,47672.0
+PC-26-0029,2,M001,Chapa aço carbono 3 mm,kg,4500,8.68,39060.0
+PC-26-0029,3,M002,"Chapa aço carbono 4,75 mm",kg,3800,8.89,33782.0
+PC-26-0029,4,M008,"Barra redonda SAE 1045 2""",kg,3750,12.3,46125.0
+PC-26-0030,1,M013,Motorredutor 3 cv,un,1,4594.37,4594.37
+PC-26-0031,1,M028,CLP compacto,un,6,4144.98,24869.88
+PC-26-0031,2,M030,Contator 25 A,un,1,175.36,175.36
+PC-26-0032,1,M002,"Chapa aço carbono 4,75 mm",kg,2750,8.42,23155.0
+PC-26-0032,2,M003,"Chapa aço carbono 6,3 mm",kg,5200,8.62,44824.0
+PC-26-0032,3,M031,Chapa perfurada para peneira 3 mm,m²,22,218.19,4800.18
+PC-26-0032,4,M001,Chapa aço carbono 3 mm,kg,4600,8.21,37766.0
+PC-26-0033,1,M011,Motor elétrico trifásico 15 cv,un,1,5739.74,5739.74
+PC-26-0033,2,M013,Motorredutor 3 cv,un,9,4407.3,39665.7
+PC-26-0033,3,M009,Motor elétrico trifásico 2 cv,un,10,1486.18,14861.8
+PC-26-0033,4,M010,Motor elétrico trifásico 5 cv,un,4,2408.64,9634.56
+PC-26-0034,1,M029,Cabo PP 4 x 4 mm²,m,140,18.59,2602.6
+PC-26-0034,2,M028,CLP compacto,un,8,3919.39,31355.12
+PC-26-0034,3,M026,Célula de carga 1.000 kg,un,8,984.87,7878.96
+PC-26-0035,1,M012,Motor elétrico trifásico 30 cv,un,11,10160.13,111761.43
+PC-26-0036,1,M006,"Cantoneira 2"" x 3/16""",kg,3600,8.89,32004.0
+PC-26-0036,2,M002,"Chapa aço carbono 4,75 mm",kg,2400,8.57,20568.0
+PC-26-0036,3,M005,Perfil U enrijecido 100 mm,kg,3050,9.1,27755.0
+PC-26-0037,1,M015,Mancal com rolamento UCP 210,un,6,157.41,944.46
+PC-26-0037,2,M017,"Caneca plástica 6""",un,7,19.54,136.78
+PC-26-0038,1,M001,Chapa aço carbono 3 mm,kg,3850,8.83,33995.5
+PC-26-0039,1,M008,"Barra redonda SAE 1045 2""",kg,5050,11.69,59034.5
+PC-26-0039,2,M004,Chapa aço inox 304 2 mm,kg,3800,33.41,126958.0
+PC-26-0039,3,M005,Perfil U enrijecido 100 mm,kg,5400,8.98,48492.0
+PC-26-0039,4,M001,Chapa aço carbono 3 mm,kg,4500,8.25,37125.0
+PC-26-0040,1,M003,"Chapa aço carbono 6,3 mm",kg,2050,8.73,17896.5
+PC-26-0040,2,M004,Chapa aço inox 304 2 mm,kg,1400,33.64,47096.0
+PC-26-0040,3,M001,Chapa aço carbono 3 mm,kg,3350,8.31,27838.5
+PC-26-0040,4,M031,Chapa perfurada para peneira 3 mm,m²,36,220.78,7948.08
+PC-26-0041,1,M022,Parafuso sextavado zincado (sortido),kg,4250,26.0,110500.0
+PC-26-0042,1,M011,Motor elétrico trifásico 15 cv,un,5,5668.34,28341.7
+PC-26-0042,2,M010,Motor elétrico trifásico 5 cv,un,1,2378.68,2378.68
+PC-26-0042,3,M009,Motor elétrico trifásico 2 cv,un,2,1467.69,2935.38
+PC-26-0042,4,M013,Motorredutor 3 cv,un,12,4352.47,52229.64
+PC-26-0043,1,M024,Gás de solda (mistura argônio/CO2),m³,15,34.3,514.5
+PC-26-0043,2,M025,"Disco de corte 7""",un,4,7.4,29.6
+PC-26-0043,3,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,800,15.54,12432.0
+PC-26-0044,1,M016,"Correia para elevador 6"" lona",m,150,193.48,29022.0
+PC-26-0044,2,M017,"Caneca plástica 6""",un,2,18.83,37.66
+PC-26-0044,3,M032,Martelo temperado para moinho,un,10,39.74,397.4
+PC-26-0045,1,M010,Motor elétrico trifásico 5 cv,un,10,2319.17,23191.7
+PC-26-0045,2,M011,Motor elétrico trifásico 15 cv,un,6,5526.54,33159.24
+PC-26-0046,1,M019,Tinta esmalte sintético verde,L,18,40.57,730.26
+PC-26-0046,2,M020,Primer anticorrosivo,L,54,30.96,1671.84
+PC-26-0047,1,M001,Chapa aço carbono 3 mm,kg,2500,8.3,20750.0
+PC-26-0048,1,M008,"Barra redonda SAE 1045 2""",kg,1300,11.93,15509.0
+PC-26-0049,1,M008,"Barra redonda SAE 1045 2""",kg,650,11.51,7481.5
+PC-26-0049,2,M005,Perfil U enrijecido 100 mm,kg,3750,8.84,33150.0
+PC-26-0050,1,M003,"Chapa aço carbono 6,3 mm",kg,2100,9.35,19635.0
+PC-26-0051,1,M025,"Disco de corte 7""",un,6,7.5,45.0
+PC-26-0052,1,M009,Motor elétrico trifásico 2 cv,un,4,1576.97,6307.88
+PC-26-0052,2,M010,Motor elétrico trifásico 5 cv,un,8,2555.77,20446.16
+PC-26-0052,3,M011,Motor elétrico trifásico 15 cv,un,9,6090.35,54813.15
+PC-26-0053,1,M002,"Chapa aço carbono 4,75 mm",kg,2450,8.49,20800.5
+PC-26-0053,2,M001,Chapa aço carbono 3 mm,kg,2150,8.28,17802.0
+PC-26-0053,3,M003,"Chapa aço carbono 6,3 mm",kg,4800,8.7,41760.0
+PC-26-0053,4,M007,"Tubo aço carbono 6""",m,30,172.89,5186.7
+PC-26-0054,1,M001,Chapa aço carbono 3 mm,kg,1400,9.14,12796.0
+PC-26-0054,2,M005,Perfil U enrijecido 100 mm,kg,4250,9.95,42287.5
+PC-26-0055,1,M030,Contator 25 A,un,9,176.72,1590.48
+PC-26-0055,2,M029,Cabo PP 4 x 4 mm²,m,105,19.81,2080.05
+PC-26-0055,3,M028,CLP compacto,un,5,4176.93,20884.65
+PC-26-0056,1,M002,"Chapa aço carbono 4,75 mm",kg,5200,9.17,47684.0
+PC-26-0056,2,M006,"Cantoneira 2"" x 3/16""",kg,4300,9.51,40893.0
+PC-26-0056,3,M007,"Tubo aço carbono 6""",m,100,186.81,18681.0
+PC-26-0057,1,M003,"Chapa aço carbono 6,3 mm",kg,3100,8.99,27869.0
+PC-26-0057,2,M005,Perfil U enrijecido 100 mm,kg,2900,9.32,27028.0
+PC-26-0058,1,M003,"Chapa aço carbono 6,3 mm",kg,3250,8.82,28665.0
+PC-26-0058,2,M001,Chapa aço carbono 3 mm,kg,2300,8.39,19297.0
+PC-26-0058,3,M007,"Tubo aço carbono 6""",m,170,175.25,29792.5
+PC-26-0059,1,M022,Parafuso sextavado zincado (sortido),kg,3250,25.36,82420.0
+PC-26-0060,1,M025,"Disco de corte 7""",un,4,6.93,27.72
+PC-26-0061,1,M008,"Barra redonda SAE 1045 2""",kg,1050,12.2,12810.0
+PC-26-0061,2,M005,Perfil U enrijecido 100 mm,kg,4500,9.37,42165.0
+PC-26-0061,3,M006,"Cantoneira 2"" x 3/16""",kg,5450,9.15,49867.5
+PC-26-0062,1,M026,Célula de carga 1.000 kg,un,9,1021.76,9195.84
+PC-26-0062,2,M029,Cabo PP 4 x 4 mm²,m,135,19.29,2604.15
+PC-26-0062,3,M027,Inversor de frequência 15 cv,un,11,4378.96,48168.56
+PC-26-0062,4,M030,Contator 25 A,un,7,172.03,1204.21
+PC-26-0063,1,M004,Chapa aço inox 304 2 mm,kg,4800,36.95,177360.0
+PC-26-0063,2,M001,Chapa aço carbono 3 mm,kg,4250,9.12,38760.0
+PC-26-0063,3,M031,Chapa perfurada para peneira 3 mm,m²,13,242.51,3152.63
+PC-26-0064,1,M009,Motor elétrico trifásico 2 cv,un,1,1482.34,1482.34
+PC-26-0064,2,M011,Motor elétrico trifásico 15 cv,un,5,5724.91,28624.55
+PC-26-0065,1,M012,Motor elétrico trifásico 30 cv,un,4,11145.6,44582.4
+PC-26-0065,2,M009,Motor elétrico trifásico 2 cv,un,5,1649.09,8245.45
+PC-26-0065,3,M011,Motor elétrico trifásico 15 cv,un,4,6368.91,25475.64
+PC-26-0065,4,M013,Motorredutor 3 cv,un,4,4890.41,19561.64
+PC-26-0066,1,M027,Inversor de frequência 15 cv,un,10,4396.46,43964.6
+PC-26-0066,2,M028,CLP compacto,un,7,4082.42,28576.94
+PC-26-0066,3,M026,Célula de carga 1.000 kg,un,8,1025.84,8206.72
+PC-26-0066,4,M029,Cabo PP 4 x 4 mm²,m,45,19.37,871.65
+PC-26-0067,1,M002,"Chapa aço carbono 4,75 mm",kg,2400,9.05,21720.0
+PC-26-0067,2,M005,Perfil U enrijecido 100 mm,kg,600,9.61,5766.0
+PC-26-0068,1,M005,Perfil U enrijecido 100 mm,kg,5800,9.55,55390.0
+PC-26-0069,1,M031,Chapa perfurada para peneira 3 mm,m²,34,217.59,7398.06
+PC-26-0069,2,M008,"Barra redonda SAE 1045 2""",kg,2650,11.6,30740.0
+PC-26-0069,3,M003,"Chapa aço carbono 6,3 mm",kg,1250,8.6,10750.0
+PC-26-0070,1,M006,"Cantoneira 2"" x 3/16""",kg,1600,9.77,15632.0
+PC-26-0070,2,M031,Chapa perfurada para peneira 3 mm,m²,39,244.35,9529.65
+PC-26-0071,1,M030,Contator 25 A,un,6,175.13,1050.78
+PC-26-0071,2,M027,Inversor de frequência 15 cv,un,7,4457.77,31204.39
+PC-26-0072,1,M005,Perfil U enrijecido 100 mm,kg,2300,9.85,22655.0
+PC-26-0072,2,M007,"Tubo aço carbono 6""",m,160,189.06,30249.6
+PC-26-0072,3,M031,Chapa perfurada para peneira 3 mm,m²,31,240.63,7459.53
+PC-26-0072,4,M004,Chapa aço inox 304 2 mm,kg,2700,36.67,99009.0
+PC-26-0073,1,M028,CLP compacto,un,12,4036.09,48433.08
+PC-26-0073,2,M026,Célula de carga 1.000 kg,un,10,1014.2,10142.0
+PC-26-0073,3,M029,Cabo PP 4 x 4 mm²,m,120,19.15,2298.0
+PC-26-0074,1,M006,"Cantoneira 2"" x 3/16""",kg,1700,9.41,15997.0
+PC-26-0075,1,M021,Thinner,L,36,16.33,587.88
+PC-26-0075,2,M019,Tinta esmalte sintético verde,L,54,38.78,2094.12
+PC-26-0075,3,M020,Primer anticorrosivo,L,108,29.59,3195.72
+PC-26-0076,1,M022,Parafuso sextavado zincado (sortido),kg,4800,24.6,118080.0
+PC-26-0077,1,M031,Chapa perfurada para peneira 3 mm,m²,6,234.72,1408.32
+PC-26-0077,2,M004,Chapa aço inox 304 2 mm,kg,2000,35.77,71540.0
+PC-26-0077,3,M006,"Cantoneira 2"" x 3/16""",kg,5600,9.39,52584.0
+PC-26-0077,4,M005,Perfil U enrijecido 100 mm,kg,1950,9.61,18739.5
+PC-26-0078,1,M005,Perfil U enrijecido 100 mm,kg,2050,9.64,19762.0
+PC-26-0078,2,M031,Chapa perfurada para peneira 3 mm,m²,14,235.47,3296.58
+PC-26-0078,3,M007,"Tubo aço carbono 6""",m,130,185.01,24051.3
+PC-26-0079,1,M031,Chapa perfurada para peneira 3 mm,m²,18,237.7,4278.6
+PC-26-0080,1,M024,Gás de solda (mistura argônio/CO2),m³,55,34.96,1922.8
+PC-26-0080,2,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,5950,15.84,94248.0
+PC-26-0080,3,M025,"Disco de corte 7""",un,7,7.54,52.78
+PC-26-0081,1,M012,Motor elétrico trifásico 30 cv,un,7,9936.09,69552.63
+PC-26-0081,2,M009,Motor elétrico trifásico 2 cv,un,1,1470.14,1470.14
+PC-26-0081,3,M013,Motorredutor 3 cv,un,9,4359.71,39237.39
+PC-26-0081,4,M011,Motor elétrico trifásico 15 cv,un,12,5677.76,68133.12
+PC-26-0082,1,M004,Chapa aço inox 304 2 mm,kg,1550,35.59,55164.5
+PC-26-0082,2,M008,"Barra redonda SAE 1045 2""",kg,5400,12.46,67284.0
+PC-26-0083,1,M004,Chapa aço inox 304 2 mm,kg,5450,35.97,196036.5
+PC-26-0083,2,M031,Chapa perfurada para peneira 3 mm,m²,13,236.05,3068.65
+PC-26-0083,3,M003,"Chapa aço carbono 6,3 mm",kg,4500,9.33,41985.0
+PC-26-0083,4,M005,Perfil U enrijecido 100 mm,kg,2500,9.67,24175.0
+PC-26-0084,1,M008,"Barra redonda SAE 1045 2""",kg,4900,12.14,59486.0
+PC-26-0084,2,M006,"Cantoneira 2"" x 3/16""",kg,2850,9.1,25935.0
+PC-26-0084,3,M002,"Chapa aço carbono 4,75 mm",kg,2600,8.78,22828.0
+PC-26-0084,4,M007,"Tubo aço carbono 6""",m,95,178.83,16988.85
+PC-26-0085,1,M008,"Barra redonda SAE 1045 2""",kg,5100,12.51,63801.0
+PC-26-0085,2,M031,Chapa perfurada para peneira 3 mm,m²,10,234.61,2346.1
+PC-26-0085,3,M004,Chapa aço inox 304 2 mm,kg,4400,35.75,157300.0
+PC-26-0086,1,M003,"Chapa aço carbono 6,3 mm",kg,3350,8.73,29245.5
+PC-26-0086,2,M002,"Chapa aço carbono 4,75 mm",kg,3900,8.52,33228.0
+PC-26-0086,3,M007,"Tubo aço carbono 6""",m,40,173.61,6944.4
+PC-26-0086,4,M001,Chapa aço carbono 3 mm,kg,4800,8.31,39888.0
+PC-26-0087,1,M010,Motor elétrico trifásico 5 cv,un,7,2464.82,17253.74
+PC-26-0087,2,M009,Motor elétrico trifásico 2 cv,un,8,1520.84,12166.72
+PC-26-0088,1,M008,"Barra redonda SAE 1045 2""",kg,6000,12.04,72240.0
+PC-26-0089,1,M003,"Chapa aço carbono 6,3 mm",kg,3100,9.55,29605.0
+PC-26-0089,2,M031,Chapa perfurada para peneira 3 mm,m²,13,241.72,3142.36
+PC-26-0089,3,M001,Chapa aço carbono 3 mm,kg,1700,9.09,15453.0
+PC-26-0089,4,M006,"Cantoneira 2"" x 3/16""",kg,3800,9.67,36746.0
+PC-26-0090,1,M010,Motor elétrico trifásico 5 cv,un,3,2483.2,7449.6
+PC-26-0091,1,M006,"Cantoneira 2"" x 3/16""",kg,5750,9.3,53475.0
+PC-26-0091,2,M008,"Barra redonda SAE 1045 2""",kg,3000,12.4,37200.0
+PC-26-0092,1,M001,Chapa aço carbono 3 mm,kg,4450,8.81,39204.5
+PC-26-0092,2,M003,"Chapa aço carbono 6,3 mm",kg,2250,9.26,20835.0
+PC-26-0093,1,M014,Rolamento autocompensador 22210,un,9,389.07,3501.63
+PC-26-0094,1,M025,"Disco de corte 7""",un,7,7.8,54.6
+PC-26-0094,2,M024,Gás de solda (mistura argônio/CO2),m³,10,36.19,361.9
+PC-26-0094,3,M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,4200,16.4,68880.0
+PC-26-0095,1,M017,"Caneca plástica 6""",un,1,20.14,20.14
+PC-26-0096,1,M015,Mancal com rolamento UCP 210,un,8,162.3,1298.4
+PC-26-0096,2,M032,Martelo temperado para moinho,un,1,42.53,42.53
+PC-26-0097,1,M009,Motor elétrico trifásico 2 cv,un,8,1507.4,12059.2
+PC-26-0097,2,M011,Motor elétrico trifásico 15 cv,un,1,5821.67,5821.67
+PC-26-0097,3,M012,Motor elétrico trifásico 30 cv,un,4,10187.91,40751.64
+PC-26-0097,4,M010,Motor elétrico trifásico 5 cv,un,2,2443.02,4886.04
+PC-26-0098,1,M015,Mancal com rolamento UCP 210,un,4,146.07,584.28
+PC-26-0098,2,M018,Correia em V B-62,un,10,46.34,463.4
+PC-26-0098,3,M014,Rolamento autocompensador 22210,un,11,382.8,4210.8
+PC-26-0098,4,M016,"Correia para elevador 6"" lona",m,50,186.36,9318.0
+PC-26-0099,1,M031,Chapa perfurada para peneira 3 mm,m²,36,236.8,8524.8
+PC-26-0099,2,M004,Chapa aço inox 304 2 mm,kg,4000,36.08,144320.0
+PC-26-0099,3,M007,"Tubo aço carbono 6""",m,110,186.05,20465.5
+PC-26-0099,4,M008,"Barra redonda SAE 1045 2""",kg,1550,12.63,19576.5

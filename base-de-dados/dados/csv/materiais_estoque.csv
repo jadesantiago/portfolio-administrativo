@@ -1,0 +1,33 @@
+﻿material_codigo,descricao,unidade,categoria,custo_medio,estoque_minimo,estoque_atual,consumo_medio_mensal
+M001,Chapa aço carbono 3 mm,kg,Aço,8.96,3227.8,9005.4,4034.8
+M002,"Chapa aço carbono 4,75 mm",kg,Aço,9.18,2636.5,3420.8,3295.7
+M003,"Chapa aço carbono 6,3 mm",kg,Aço,9.41,3222.6,9223.8,4028.3
+M004,Chapa aço inox 304 2 mm,kg,Aço,36.28,3008.7,4365.1,3760.9
+M005,Perfil U enrijecido 100 mm,kg,Aço,9.75,2624.3,807.0,3280.4
+M006,"Cantoneira 2"" x 3/16""",kg,Aço,9.52,3158.3,2825.0,3947.8
+M007,"Tubo aço carbono 6""",m,Aço,187.09,108.0,26.6,135.0
+M008,"Barra redonda SAE 1045 2""",kg,Aço,12.7,3398.3,4743.4,4247.8
+M009,Motor elétrico trifásico 2 cv,un,Motores,1560.92,2.0,3.2,3.1
+M010,Motor elétrico trifásico 5 cv,un,Motores,2529.76,3.0,2.6,4.1
+M011,Motor elétrico trifásico 15 cv,un,Motores,6028.36,4.0,8.6,4.5
+M012,Motor elétrico trifásico 30 cv,un,Motores,10549.63,2.0,2.2,2.7
+M013,Motorredutor 3 cv,un,Motores,4628.92,2.0,2.6,3.0
+M014,Rolamento autocompensador 22210,un,Transmissão,409.07,2.0,4.1,2.3
+M015,Mancal com rolamento UCP 210,un,Transmissão,156.09,1.0,1.3,1.7
+M016,"Correia para elevador 6"" lona",m,Transmissão,199.15,34.8,78.8,43.5
+M017,"Caneca plástica 6""",un,Transmissão,19.38,2.0,1.5,2.8
+M018,Correia em V B-62,un,Transmissão,49.52,2.0,5.6,2.3
+M019,Tinta esmalte sintético verde,L,Tintas,40.91,35.1,35.5,43.8
+M020,Primer anticorrosivo,L,Tintas,31.22,28.8,54.3,36.0
+M021,Thinner,L,Tintas,17.22,10.0,11.9,12.5
+M022,Parafuso sextavado zincado (sortido),kg,Fixação,25.84,1528.7,3652.0,1910.9
+M023,"Arame de solda MIG ER70S-6 1,0 mm",kg,Consumíveis,15.61,1476.5,3837.5,1845.7
+M024,Gás de solda (mistura argônio/CO2),m³,Consumíveis,34.45,10.4,16.8,13.0
+M025,"Disco de corte 7""",un,Consumíveis,7.43,3.0,3.8,3.4
+M026,Célula de carga 1.000 kg,un,Elétrica,1054.96,3.0,1.3,4.3
+M027,Inversor de frequência 15 cv,un,Elétrica,4521.27,3.0,8.5,3.2
+M028,CLP compacto,un,Elétrica,4198.32,4.0,11.0,4.8
+M029,Cabo PP 4 x 4 mm²,m,Elétrica,19.92,70.1,114.1,87.6
+M030,Contator 25 A,un,Elétrica,177.62,3.0,8.2,3.8
+M031,Chapa perfurada para peneira 3 mm,m²,Aço,238.11,31.2,12.3,39.0
+M032,Martelo temperado para moinho,un,Transmissão,40.91,2.0,5.2,2.5
