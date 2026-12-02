@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio de automação administrativa</title>
+<meta name="description" content="Sete projetos em Python que automatizam rotinas administrativas de uma indústria: fiscal, financeiro, comercial, RH e segurança do trabalho, compras e PCP.">
+<link rel="icon" href="base-de-dados/logo_metalurgica_modelo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --soft: #f5f8f6; --ink: #17221b; --muted: #5b685f; --line: #dfe6e0;
+  --brand: #1f5130; --accent: #2a8550;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); margin: 0; }
+.pagina { max-width: 1120px; margin: 0 auto; padding: 40px 16px 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+header { display: grid; gap: 14px; border-bottom: 3px solid var(--brand); padding-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.15; margin: 0; letter-spacing: -.015em; text-wrap: balance; max-width: 22ch; }
+.lead { font-size: 18px; color: var(--muted); margin: 0; max-width: 68ch; }
+.empresa { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--muted); }
+.empresa img { height: 36px; width: auto; }
+.fluxo { background: var(--soft); border-radius: 10px; padding: 16px 20px; font-size: 15px; display: grid; gap: 6px; }
+.fluxo b { font-weight: 600; }
+.fluxo .passos { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-family: var(--mono); font-size: 13px; }
+.fluxo .passos span { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; }
+.projetos { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.proj { border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: grid; gap: 10px; align-content: start; }
+.proj:hover { border-color: var(--accent); }
+.num { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+.proj h2 { font-size: 19px; line-height: 1.3; margin: 0; text-wrap: balance; }
+.proj p { margin: 0; color: var(--muted); font-size: 15px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: 12px; background: var(--soft); border-radius: 999px; padding: 2px 10px; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.links a { font-size: 14px; text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; }
+.links a.principal { background: var(--brand); border-color: var(--brand); color: #fff; }
+.links a:hover { border-color: var(--accent); }
+.links a.principal:hover { background: var(--accent); }
+h3 { font-size: 15px; margin: 0 0 6px; }
+.sobre { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; font-size: 15px; color: var(--muted); }
+.sobre p { margin: 0; }
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+
+<div class="pagina">
+  <header>
+    <div class="eyebrow">Portfólio · automação administrativa</div>
+    <h1>Rotinas de escritório de uma indústria, automatizadas e testadas</h1>
+    <p class="lead">Sete projetos em Python para fiscal, financeiro, comercial, RH e segurança do trabalho, compras e PCP. Cada um resolve um problema do dia a dia, entrega uma planilha e um painel, e vem com testes que provam que as contas estão certas.</p>
+    <div class="empresa"><img src="base-de-dados/logo_metalurgica_modelo.svg" alt="">Todos usam a mesma empresa fictícia: a Metalúrgica Modelo Ltda., de Pará de Minas (MG).</div>
+  </header>
+
+  <div class="fluxo">
+    <b>Os projetos se ligam como numa empresa de verdade</b>
+    <div class="passos"><span>06 MRP</span>→<span>07 leitura de PDF</span>→<span>05 mapa de cotações</span>→<span>01 conferência de NF-e</span>→<span>02 conciliação bancária</span></div>
+  </div>
+
+  <main class="projetos">
+    <article class="proj">
+      <span class="num">01</span>
+      <h2>Conferência automática de NF-e de entrada</h2>
+      <p>Lê os XML das notas dos fornecedores, confere com o cadastro e com o pedido de compra, e só libera para o contas a pagar o que está certo.</p>
+      <div class="tags"><span>Fiscal</span><span>XML NF-e</span><span>Excel</span></div>
+      <div class="links"><a class="principal" href="projetos/01-conferencia-nfe/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/01-conferencia-nfe">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">02</span>
+      <h2>Contas a pagar com conciliação bancária</h2>
+      <p>Casa cada lançamento do extrato com o título certo e aponta o que não fechou: pagamento em dobro, conta esquecida, tarifa que ninguém lançou.</p>
+      <div class="tags"><span>Financeiro</span><span>Extrato OFX</span><span>Excel</span></div>
+      <div class="links"><a class="principal" href="projetos/02-contas-a-pagar-conciliacao/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/02-contas-a-pagar-conciliacao">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">03</span>
+      <h2>Relatório comercial para a diretoria</h2>
+      <p>Relatório mensal que se escreve sozinho: indicadores, gráficos e um texto que muda conforme os números do mês.</p>
+      <div class="tags"><span>Comercial</span><span>PDF</span><span>Excel</span></div>
+      <div class="links"><a class="principal" href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.html">Abrir o relatório</a><a href="projetos/03-relatorio-comercial/saida/relatorio_comercial_2026-11.pdf">PDF</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/03-relatorio-comercial">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">04</span>
+      <h2>Vencimentos de RH e segurança do trabalho</h2>
+      <p>ASO e treinamentos de NR de cada funcionário: quem está impedido hoje, agenda de 90 dias com turmas agrupadas, avisos por setor e arquivo para o Outlook.</p>
+      <div class="tags"><span>RH</span><span>SST</span><span>Agenda ICS</span></div>
+      <div class="links"><a class="principal" href="projetos/04-vencimentos-rh-sst/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/04-vencimentos-rh-sst">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">05</span>
+      <h2>Mapa comparativo de cotações</h2>
+      <p>Compara propostas pelo custo de verdade (condição de pagamento, frete e prazo de entrega), testa todas as divisões da compra e recomenda a melhor.</p>
+      <div class="tags"><span>Compras</span><span>Valor presente</span><span>Excel</span></div>
+      <div class="links"><a class="principal" href="projetos/05-mapa-cotacoes/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/05-mapa-cotacoes">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">06</span>
+      <h2>Previsão de compras pela estrutura do produto (MRP)</h2>
+      <p>Da carteira de pedidos até o que comprar, quanto e em que dia pedir. O painel mostra cada equipamento em 3D, com as peças pintadas pela situação de compra.</p>
+      <div class="tags"><span>PCP</span><span>MRP</span><span>Three.js</span></div>
+      <div class="links"><a class="principal" href="projetos/06-mrp-previsao-compras/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/06-mrp-previsao-compras">Código e explicação</a></div>
+    </article>
+    <article class="proj">
+      <span class="num">07</span>
+      <h2>Leitura de propostas de fornecedores em PDF</h2>
+      <p>Lê propostas em qualquer layout, converte unidades, confere as contas e lança no mapa de cotações sem digitação. Cada valor lido aparece marcado na página.</p>
+      <div class="tags"><span>Compras</span><span>PDF</span><span>Extração de dados</span></div>
+      <div class="links"><a class="principal" href="projetos/07-leitura-propostas-pdf/saida/painel.html">Abrir o painel</a><a href="https://github.com/Jadokih/portfolio-administrativo/tree/main/projetos/07-leitura-propostas-pdf">Código e explicação</a></div>
+    </article>
+  </main>
+
+  <section class="sobre">
+    <div><h3>Testado</h3><p>Cada projeto tem um script de testes que confere os resultados por outro caminho: consultas SQL independentes, força bruta, contas feitas à mão.</p></div>
+    <div><h3>Problemas reais plantados</h3><p>A base fictícia traz de propósito nota com preço errado, boleto pago duas vezes, exame vencido e compra sem cotação. O <a href="https://github.com/Jadokih/portfolio-administrativo/blob/main/base-de-dados/GABARITO_ARMADILHAS.md">gabarito</a> lista todos.</p></div>
+    <div><h3>Tecnologias</h3><p>Python (sqlite3, openpyxl, pypdf), HTML, CSS e SVG nos painéis, Three.js no 3D. Formatos: Excel, PDF, CSV, OFX, ICS e XML de NF-e.</p></div>
+  </section>
+
+  <footer>Dados fictícios: nomes, CNPJs e CPFs foram gerados por script e não identificam ninguém. · <a href="https://github.com/Jadokih/portfolio-administrativo">Repositório no GitHub</a></footer>
+</div>

@@ -732,7 +732,10 @@ def main():
     T = escrever(R)
     args.saida.mkdir(parents=True, exist_ok=True)
     pagina = args.saida / f"relatorio_comercial_{args.mes}.html"
-    pagina.write_text(montar_html(R, T), encoding="utf-8")
+    # página completa: abre direto no navegador ou no GitHub Pages, com acentos e celular certos
+    pagina.write_text('<!doctype html>\n<html lang="pt-BR">\n<meta charset="utf-8">\n'
+                      '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+                      + montar_html(R, T), encoding="utf-8")
     gerar_excel(args.saida / f"relatorio_comercial_{args.mes}.xlsx", R)
     pdf = gerar_pdf(R, T, args.saida / f"relatorio_comercial_{args.mes}.pdf")
     print(f"Relatório de {T['periodo']}: {pagina}")

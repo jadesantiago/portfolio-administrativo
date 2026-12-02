@@ -2,6 +2,8 @@
 
 Sete projetos que automatizam rotinas administrativas de uma indústria: fiscal, financeiro, comercial, RH e segurança do trabalho, compras e PCP. Cada projeto resolve um problema real do dia a dia de um escritório, mostra o resultado numa planilha e num painel, e vem com testes que provam que as contas estão certas.
 
+**Veja os painéis funcionando:** https://jadokih.github.io/portfolio-administrativo/
+
 Todos usam a mesma empresa fictícia, a **Metalúrgica Modelo Ltda.**, de Pará de Minas (MG), que fabrica equipamentos e fábricas de ração animal. A base de dados foi gerada por script e inclui de propósito os problemas que aparecem numa empresa de verdade: nota com preço diferente do pedido, boleto pago duas vezes, exame médico vencido, compra sem cotação, cadastro incompleto.
 
 ## Os projetos
@@ -30,7 +32,7 @@ projetos/NN-nome/
   saida/               o que o programa gerou: planilhas Excel, painel HTML, PDF, avisos
 ```
 
-As saídas já geradas estão na pasta `saida/` de cada projeto. Para ver um painel, baixe o `painel.html` e abra no navegador.
+As saídas já geradas estão na pasta `saida/` de cada projeto. Os painéis podem ser abertos direto no [site do portfólio](https://jadokih.github.io/portfolio-administrativo/).
 
 ## Como rodar
 
